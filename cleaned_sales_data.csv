@@ -1,0 +1,1001 @@
+order_id,order_date,order_month,order_month_name,order_quarter,order_year,customer_id,customer_name,age,age_group,age_missing_flag,gender,city,city_missing_flag,product,category,quantity,unit_price,price_tier,total_sales,revenue_bucket,is_high_value
+ORD100002,2025-02-25,2,Feb,1,2025,CUST5529,Customer_227,30,Young Adult (25-34),0,Female,Bengaluru,0,Rice,Grocery,7,2829.77,Budget,19808.39,Medium (10K-50K),0
+ORD100003,2025-10-14,10,Oct,4,2025,CUST3127,Customer_182,63,Senior (55+),0,Male,Bengaluru,0,Book,Education,5,27906.16,Premium,139530.8,Premium (>100K),0
+ORD100004,2025-05-13,5,May,2,2025,CUST8887,Customer_487,62,Senior (55+),0,Female,Bengaluru,0,Book,Education,8,37491.06,Premium,299928.48,Premium (>100K),1
+ORD100005,2025-12-02,12,Dec,4,2025,CUST2515,Customer_470,65,Senior (55+),0,Female,Kolkata,0,Mobile,Electronics,9,28541.36,Premium,256872.24,Premium (>100K),1
+ORD100006,2025-11-20,11,Nov,4,2025,CUST4796,Customer_380,44,Adult (35-44),0,Male,Bengaluru,0,Rice,Grocery,10,14036.59,Mid-Range,140365.9,Premium (>100K),0
+ORD100007,2025-12-31,12,Dec,4,2025,CUST3952,Customer_71,40,Adult (35-44),0,Female,Hyderabad,0,Laptop,Electronics,9,35947.47,Premium,323527.23,Premium (>100K),1
+ORD100008,2025-10-14,10,Oct,4,2025,CUST1758,Customer_335,61,Senior (55+),0,Male,Patna,0,Mobile,Electronics,6,49997.53,Luxury,299985.18,Premium (>100K),1
+ORD100009,2025-12-05,12,Dec,4,2025,CUST9622,Customer_224,35,Adult (35-44),0,Male,Kolkata,0,Laptop,Electronics,3,9488.83,Mid-Range,28466.49,Medium (10K-50K),0
+ORD100010,2025-11-21,11,Nov,4,2025,CUST9770,Customer_494,41,Adult (35-44),0,Female,Mumbai,0,Book,Education,6,19488.23,Mid-Range,116929.38,Premium (>100K),0
+ORD100011,2025-04-16,4,Apr,2,2025,CUST1312,Customer_40,30,Young Adult (25-34),0,Male,Kolkata,0,Mobile,Electronics,8,18024.34,Mid-Range,144194.72,Premium (>100K),0
+ORD100012,2025-05-05,5,May,2,2025,CUST9642,Customer_162,51,Middle Age (45-54),0,Male,Delhi,0,Shoes,Fashion,3,14151.42,Mid-Range,42454.26,Medium (10K-50K),0
+ORD100013,2025-05-02,5,May,2,2025,CUST3228,Customer_209,55,Senior (55+),0,Female,Patna,0,Chair,Furniture,6,47175.43,Luxury,283052.58,Premium (>100K),1
+ORD100014,2025-05-06,5,May,2,2025,CUST1038,Customer_454,32,Young Adult (25-34),0,Male,Patna,0,Rice,Grocery,5,7413.68,Mid-Range,37068.4,Medium (10K-50K),0
+ORD100015,2025-04-24,4,Apr,2,2025,CUST6413,Customer_490,50,Middle Age (45-54),0,Female,Patna,0,Shoes,Fashion,8,12042.52,Mid-Range,96340.16,High (50K-100K),0
+ORD100016,2025-03-12,3,Mar,1,2025,CUST8660,Customer_213,42,Adult (35-44),0,Female,Patna,0,Mobile,Electronics,8,25465.31,Premium,203722.48,Premium (>100K),0
+ORD100017,2025-08-30,8,Aug,3,2025,CUST9307,Customer_313,36,Adult (35-44),0,Female,Delhi,0,Shoes,Fashion,10,20111.09,Premium,201110.9,Premium (>100K),0
+ORD100018,2025-11-30,11,Nov,4,2025,CUST4363,Customer_161,30,Young Adult (25-34),0,Female,Delhi,0,Book,Education,10,40109.12,Luxury,401091.2,Premium (>100K),1
+ORD100019,2025-10-19,10,Oct,4,2025,CUST3508,Customer_67,31,Young Adult (25-34),0,Male,Gaya,0,Shoes,Fashion,1,7280.64,Mid-Range,7280.64,Low (<10K),0
+ORD100020,2025-07-24,7,Jul,3,2025,CUST5806,Customer_103,57,Senior (55+),0,Female,Mumbai,0,Chair,Furniture,5,6122.59,Mid-Range,30612.95,Medium (10K-50K),0
+ORD100021,2025-03-20,3,Mar,1,2025,CUST6504,Customer_357,34,Young Adult (25-34),0,Male,Kolkata,0,Laptop,Electronics,8,23770.36,Premium,190162.88,Premium (>100K),0
+ORD100022,2025-03-18,3,Mar,1,2025,CUST8908,Customer_190,65,Senior (55+),0,Male,Pune,0,Shoes,Fashion,1,2344.98,Budget,2344.98,Low (<10K),0
+ORD100023,2025-10-04,10,Oct,4,2025,CUST2903,Customer_122,31,Young Adult (25-34),0,Female,Mumbai,0,Book,Education,7,15396.37,Mid-Range,107774.59,Premium (>100K),0
+ORD100024,2025-11-23,11,Nov,4,2025,CUST1406,Customer_499,52,Middle Age (45-54),0,Male,Gaya,0,Shoes,Fashion,10,31576.5,Premium,315765.0,Premium (>100K),1
+ORD100025,2025-09-14,9,Sep,3,2025,CUST8036,Customer_173,44,Adult (35-44),0,Male,Patna,0,Laptop,Electronics,2,11127.06,Mid-Range,22254.12,Medium (10K-50K),0
+ORD100026,2025-03-16,3,Mar,1,2025,CUST6532,Customer_348,30,Young Adult (25-34),0,Male,Pune,0,Rice,Grocery,7,36069.86,Premium,252489.02,Premium (>100K),1
+ORD100027,2025-04-10,4,Apr,2,2025,CUST2482,Customer_183,65,Senior (55+),0,Male,Mumbai,0,Book,Education,9,39414.46,Premium,354730.14,Premium (>100K),1
+ORD100028,2025-08-01,8,Aug,3,2025,CUST2003,Customer_48,35,Adult (35-44),0,Female,Mumbai,0,Rice,Grocery,2,23837.41,Premium,47674.82,Medium (10K-50K),0
+ORD100029,2025-08-10,8,Aug,3,2025,CUST6149,Customer_181,32,Young Adult (25-34),0,Female,Patna,0,Laptop,Electronics,5,14534.79,Mid-Range,72673.95,High (50K-100K),0
+ORD100030,2025-02-05,2,Feb,1,2025,CUST3688,Customer_205,38,Adult (35-44),0,Female,Bengaluru,0,Mobile,Electronics,10,21393.69,Premium,213936.9,Premium (>100K),1
+ORD100031,2025-08-09,8,Aug,3,2025,CUST3212,Customer_415,33,Young Adult (25-34),0,Male,Gaya,0,Rice,Grocery,2,21382.16,Premium,42764.32,Medium (10K-50K),0
+ORD100032,2025-05-13,5,May,2,2025,CUST5063,Customer_50,33,Young Adult (25-34),0,Female,Mumbai,0,Mobile,Electronics,1,15831.03,Mid-Range,15831.03,Medium (10K-50K),0
+ORD100033,2025-10-22,10,Oct,4,2025,CUST9565,Customer_350,21,Youth (18-24),0,Female,Mumbai,0,Book,Education,8,21791.66,Premium,174333.28,Premium (>100K),0
+ORD100034,2025-12-04,12,Dec,4,2025,CUST9325,Customer_352,44,Adult (35-44),0,Female,Mumbai,0,Laptop,Electronics,5,17556.08,Mid-Range,87780.4,High (50K-100K),0
+ORD100035,2025-05-03,5,May,2,2025,CUST4002,Customer_388,18,Youth (18-24),0,Female,Gaya,0,Laptop,Electronics,5,46822.84,Luxury,234114.2,Premium (>100K),1
+ORD100036,2025-03-08,3,Mar,1,2025,CUST8975,Customer_315,36,Adult (35-44),0,Female,Gaya,0,Mobile,Electronics,4,47896.7,Luxury,191586.8,Premium (>100K),0
+ORD100037,2025-02-07,2,Feb,1,2025,CUST2669,Customer_151,46,Middle Age (45-54),0,Male,Bengaluru,0,Laptop,Electronics,8,44911.49,Luxury,359291.92,Premium (>100K),1
+ORD100038,2025-02-20,2,Feb,1,2025,CUST5869,Customer_415,23,Youth (18-24),0,Male,Delhi,0,Chair,Furniture,7,40746.79,Luxury,285227.53,Premium (>100K),1
+ORD100039,2025-10-20,10,Oct,4,2025,CUST7249,Customer_144,29,Young Adult (25-34),0,Male,Kolkata,0,Rice,Grocery,4,4794.08,Budget,19176.32,Medium (10K-50K),0
+ORD100040,2025-03-07,3,Mar,1,2025,CUST7465,Customer_345,58,Senior (55+),0,Female,Bengaluru,0,Shoes,Fashion,8,29270.98,Premium,234167.84,Premium (>100K),1
+ORD100041,2025-04-21,4,Apr,2,2025,CUST7988,Customer_383,39,Adult (35-44),0,Female,Mumbai,0,Shoes,Fashion,1,3992.85,Budget,3992.85,Low (<10K),0
+ORD100042,2025-05-31,5,May,2,2025,CUST9953,Customer_484,50,Middle Age (45-54),0,Female,Hyderabad,0,Mobile,Electronics,5,44365.94,Luxury,221829.7,Premium (>100K),1
+ORD100043,2025-04-20,4,Apr,2,2025,CUST6938,Customer_344,43,Adult (35-44),0,Female,Kolkata,0,Mobile,Electronics,4,29915.72,Premium,119662.88,Premium (>100K),0
+ORD100044,2025-09-22,9,Sep,3,2025,CUST3006,Customer_256,58,Senior (55+),0,Male,Patna,0,Chair,Furniture,6,16521.44,Mid-Range,99128.64,High (50K-100K),0
+ORD100045,2025-07-04,7,Jul,3,2025,CUST5151,Customer_409,55,Senior (55+),0,Female,Bengaluru,0,Rice,Grocery,6,14399.11,Mid-Range,86394.66,High (50K-100K),0
+ORD100046,2025-04-26,4,Apr,2,2025,CUST5903,Customer_396,27,Young Adult (25-34),0,Female,Hyderabad,0,Shoes,Fashion,9,1491.63,Budget,13424.67,Medium (10K-50K),0
+ORD100047,2025-05-11,5,May,2,2025,CUST4943,Customer_198,34,Young Adult (25-34),0,Male,Mumbai,0,Rice,Grocery,2,6210.24,Mid-Range,12420.48,Medium (10K-50K),0
+ORD100048,2025-09-02,9,Sep,3,2025,CUST4750,Customer_78,42,Adult (35-44),0,Female,Delhi,0,Mobile,Electronics,2,47649.61,Luxury,95299.22,High (50K-100K),0
+ORD100049,2025-10-25,10,Oct,4,2025,CUST2705,Customer_117,55,Senior (55+),0,Male,Kolkata,0,Mobile,Electronics,5,24854.05,Premium,124270.25,Premium (>100K),0
+ORD100050,2025-10-03,10,Oct,4,2025,CUST5523,Customer_432,41,Adult (35-44),1,Male,Pune,0,Chair,Furniture,9,30834.87,Premium,277513.83,Premium (>100K),1
+ORD100051,2025-02-27,2,Feb,1,2025,CUST1557,Customer_87,39,Adult (35-44),0,Female,Mumbai,0,Chair,Furniture,6,20561.97,Premium,123371.82,Premium (>100K),0
+ORD100052,2025-09-09,9,Sep,3,2025,CUST2062,Customer_254,58,Senior (55+),0,Male,Patna,0,Book,Education,10,49367.75,Luxury,493677.5,Premium (>100K),1
+ORD100053,2025-06-08,6,Jun,2,2025,CUST9203,Customer_70,33,Young Adult (25-34),0,Male,Delhi,0,Laptop,Electronics,6,4656.1,Budget,27936.6,Medium (10K-50K),0
+ORD100054,2025-07-07,7,Jul,3,2025,CUST8053,Customer_408,58,Senior (55+),0,Male,Delhi,0,Rice,Grocery,7,42345.82,Luxury,296420.74,Premium (>100K),1
+ORD100055,2025-04-16,4,Apr,2,2025,CUST1017,Customer_387,42,Adult (35-44),0,Female,Pune,0,Shoes,Fashion,7,37747.24,Premium,264230.68,Premium (>100K),1
+ORD100056,2025-11-16,11,Nov,4,2025,CUST2690,Customer_11,26,Young Adult (25-34),0,Male,Delhi,0,Book,Education,2,33304.17,Premium,66608.34,High (50K-100K),0
+ORD100057,2025-12-07,12,Dec,4,2025,CUST2791,Customer_20,58,Senior (55+),0,Female,Bengaluru,0,Laptop,Electronics,6,41157.44,Luxury,246944.64,Premium (>100K),1
+ORD100058,2025-03-12,3,Mar,1,2025,CUST4496,Customer_53,18,Youth (18-24),0,Female,Bengaluru,0,Chair,Furniture,7,47669.63,Luxury,333687.41,Premium (>100K),1
+ORD100059,2025-12-12,12,Dec,4,2025,CUST8811,Customer_115,50,Middle Age (45-54),0,Female,Bengaluru,0,Chair,Furniture,1,44708.5,Luxury,44708.5,Medium (10K-50K),0
+ORD100060,2025-01-15,1,Jan,1,2025,CUST2411,Customer_292,47,Middle Age (45-54),0,Female,Mumbai,0,Mobile,Electronics,5,36809.08,Premium,184045.4,Premium (>100K),0
+ORD100061,2025-11-08,11,Nov,4,2025,CUST2350,Customer_205,46,Middle Age (45-54),0,Male,Pune,0,Mobile,Electronics,4,25292.97,Premium,101171.88,Premium (>100K),0
+ORD100062,2025-07-06,7,Jul,3,2025,CUST9745,Customer_48,27,Young Adult (25-34),0,Male,Mumbai,0,Shoes,Fashion,1,29263.26,Premium,29263.26,Medium (10K-50K),0
+ORD100063,2025-07-15,7,Jul,3,2025,CUST6236,Customer_312,43,Adult (35-44),0,Female,Kolkata,0,Laptop,Electronics,3,5679.91,Mid-Range,17039.73,Medium (10K-50K),0
+ORD100064,2025-09-26,9,Sep,3,2025,CUST1887,Customer_209,21,Youth (18-24),0,Male,Hyderabad,0,Chair,Furniture,6,46235.96,Luxury,277415.76,Premium (>100K),1
+ORD100065,2025-05-16,5,May,2,2025,CUST5386,Customer_125,47,Middle Age (45-54),0,Male,Gaya,0,Rice,Grocery,9,27164.06,Premium,244476.54,Premium (>100K),1
+ORD100066,2025-07-25,7,Jul,3,2025,CUST8065,Customer_92,53,Middle Age (45-54),0,Male,Kolkata,0,Mobile,Electronics,10,8905.49,Mid-Range,89054.9,High (50K-100K),0
+ORD100067,2025-01-30,1,Jan,1,2025,CUST8841,Customer_407,36,Adult (35-44),0,Female,Patna,0,Book,Education,10,17406.52,Mid-Range,174065.2,Premium (>100K),0
+ORD100068,2025-02-25,2,Feb,1,2025,CUST5871,Customer_335,39,Adult (35-44),0,Female,Delhi,0,Chair,Furniture,5,27366.58,Premium,136832.9,Premium (>100K),0
+ORD100069,2025-06-24,6,Jun,2,2025,CUST9869,Customer_394,40,Adult (35-44),0,Female,Hyderabad,0,Book,Education,5,41282.63,Luxury,206413.15,Premium (>100K),1
+ORD100070,2025-08-15,8,Aug,3,2025,CUST9017,Customer_51,26,Young Adult (25-34),0,Female,Delhi,0,Book,Education,8,13645.41,Mid-Range,109163.28,Premium (>100K),0
+ORD100071,2025-10-21,10,Oct,4,2025,CUST1808,Customer_150,56,Senior (55+),0,Male,Patna,0,Chair,Furniture,8,27337.64,Premium,218701.12,Premium (>100K),1
+ORD100072,2025-08-25,8,Aug,3,2025,CUST2565,Customer_360,52,Middle Age (45-54),0,Female,Hyderabad,0,Shoes,Fashion,5,29219.72,Premium,146098.6,Premium (>100K),0
+ORD100073,2025-06-19,6,Jun,2,2025,CUST4958,Customer_160,45,Middle Age (45-54),0,Male,Gaya,0,Rice,Grocery,3,8572.65,Mid-Range,25717.95,Medium (10K-50K),0
+ORD100074,2025-12-04,12,Dec,4,2025,CUST7587,Customer_223,27,Young Adult (25-34),0,Male,Pune,0,Laptop,Electronics,9,45419.62,Luxury,408776.58,Premium (>100K),1
+ORD100075,2025-03-30,3,Mar,1,2025,CUST2157,Customer_31,58,Senior (55+),0,Male,Unknown,1,Mobile,Electronics,4,21599.26,Premium,86397.04,High (50K-100K),0
+ORD100076,2025-12-30,12,Dec,4,2025,CUST8430,Customer_277,45,Middle Age (45-54),0,Male,Gaya,0,Laptop,Electronics,2,8883.45,Mid-Range,17766.9,Medium (10K-50K),0
+ORD100077,2025-12-27,12,Dec,4,2025,CUST1956,Customer_317,22,Youth (18-24),0,Female,Bengaluru,0,Shoes,Fashion,9,12290.45,Mid-Range,110614.05,Premium (>100K),0
+ORD100078,2025-04-14,4,Apr,2,2025,CUST9846,Customer_298,58,Senior (55+),0,Female,Patna,0,Book,Education,6,10784.64,Mid-Range,64707.84,High (50K-100K),0
+ORD100079,2026-01-01,1,Jan,1,2026,CUST4706,Customer_34,62,Senior (55+),0,Female,Delhi,0,Rice,Grocery,1,35862.34,Premium,35862.34,Medium (10K-50K),0
+ORD100080,2025-08-21,8,Aug,3,2025,CUST5607,Customer_265,61,Senior (55+),0,Female,Gaya,0,Rice,Grocery,1,13129.64,Mid-Range,13129.64,Medium (10K-50K),0
+ORD100081,2025-03-05,3,Mar,1,2025,CUST8211,Customer_62,19,Youth (18-24),0,Female,Gaya,0,Chair,Furniture,9,45747.37,Luxury,411726.33,Premium (>100K),1
+ORD100082,2025-09-01,9,Sep,3,2025,CUST5367,Customer_499,25,Young Adult (25-34),0,Female,Hyderabad,0,Book,Education,6,5849.89,Mid-Range,35099.34,Medium (10K-50K),0
+ORD100083,2025-01-06,1,Jan,1,2025,CUST8346,Customer_384,30,Young Adult (25-34),0,Male,Hyderabad,0,Laptop,Electronics,9,48845.5,Luxury,439609.5,Premium (>100K),1
+ORD100084,2025-10-24,10,Oct,4,2025,CUST7484,Customer_478,36,Adult (35-44),0,Male,Gaya,0,Book,Education,9,24828.05,Premium,223452.45,Premium (>100K),1
+ORD100085,2025-03-07,3,Mar,1,2025,CUST7911,Customer_7,59,Senior (55+),0,Male,Delhi,0,Mobile,Electronics,8,17841.4,Mid-Range,142731.2,Premium (>100K),0
+ORD100086,2025-08-24,8,Aug,3,2025,CUST4229,Customer_234,51,Middle Age (45-54),0,Male,Hyderabad,0,Book,Education,10,13662.66,Mid-Range,136626.6,Premium (>100K),0
+ORD100087,2025-03-17,3,Mar,1,2025,CUST2290,Customer_195,56,Senior (55+),0,Male,Mumbai,0,Book,Education,4,12169.49,Mid-Range,48677.96,Medium (10K-50K),0
+ORD100088,2025-12-17,12,Dec,4,2025,CUST1246,Customer_165,59,Senior (55+),0,Female,Kolkata,0,Mobile,Electronics,6,349.06,Budget,2094.36,Low (<10K),0
+ORD100089,2025-04-16,4,Apr,2,2025,CUST3689,Customer_179,44,Adult (35-44),0,Female,Delhi,0,Laptop,Electronics,8,20498.74,Premium,163989.92,Premium (>100K),0
+ORD100090,2025-10-29,10,Oct,4,2025,CUST7476,Customer_45,21,Youth (18-24),0,Female,Hyderabad,0,Book,Education,9,13111.39,Mid-Range,118002.51,Premium (>100K),0
+ORD100091,2025-12-15,12,Dec,4,2025,CUST7037,Customer_45,34,Young Adult (25-34),0,Male,Mumbai,0,Rice,Grocery,9,45000.49,Luxury,405004.41,Premium (>100K),1
+ORD100092,2025-12-24,12,Dec,4,2025,CUST8578,Customer_154,48,Middle Age (45-54),0,Male,Kolkata,0,Laptop,Electronics,2,3455.06,Budget,6910.12,Low (<10K),0
+ORD100093,2025-04-28,4,Apr,2,2025,CUST6618,Customer_311,19,Youth (18-24),0,Male,Pune,0,Shoes,Fashion,8,28874.64,Premium,230997.12,Premium (>100K),1
+ORD100094,2025-11-07,11,Nov,4,2025,CUST4650,Customer_370,32,Young Adult (25-34),0,Male,Delhi,0,Shoes,Fashion,3,47917.49,Luxury,143752.47,Premium (>100K),0
+ORD100095,2025-02-19,2,Feb,1,2025,CUST5091,Customer_375,47,Middle Age (45-54),0,Male,Bengaluru,0,Rice,Grocery,10,21399.51,Premium,213995.1,Premium (>100K),1
+ORD100096,2025-05-31,5,May,2,2025,CUST2190,Customer_318,38,Adult (35-44),0,Male,Hyderabad,0,Rice,Grocery,5,15127.88,Mid-Range,75639.4,High (50K-100K),0
+ORD100097,2025-11-12,11,Nov,4,2025,CUST7277,Customer_320,62,Senior (55+),0,Female,Mumbai,0,Shoes,Fashion,7,41677.34,Luxury,291741.38,Premium (>100K),1
+ORD100098,2025-01-22,1,Jan,1,2025,CUST8623,Customer_84,32,Young Adult (25-34),0,Male,Hyderabad,0,Mobile,Electronics,10,40745.55,Luxury,407455.5,Premium (>100K),1
+ORD100099,2025-02-13,2,Feb,1,2025,CUST5232,Customer_395,54,Middle Age (45-54),0,Male,Gaya,0,Mobile,Electronics,2,31217.12,Premium,62434.24,High (50K-100K),0
+ORD100100,2025-11-02,11,Nov,4,2025,CUST7462,Customer_379,41,Adult (35-44),1,Male,Patna,0,Laptop,Electronics,5,553.62,Budget,2768.1,Low (<10K),0
+ORD100101,2025-10-05,10,Oct,4,2025,CUST7588,Customer_67,47,Middle Age (45-54),0,Male,Pune,0,Rice,Grocery,4,6974.66,Mid-Range,27898.64,Medium (10K-50K),0
+ORD100102,2025-12-19,12,Dec,4,2025,CUST5005,Customer_176,20,Youth (18-24),0,Female,Kolkata,0,Book,Education,9,19437.88,Mid-Range,174940.92,Premium (>100K),0
+ORD100103,2025-01-14,1,Jan,1,2025,CUST3210,Customer_15,43,Adult (35-44),0,Female,Mumbai,0,Laptop,Electronics,9,13617.93,Mid-Range,122561.37,Premium (>100K),0
+ORD100104,2025-12-12,12,Dec,4,2025,CUST5926,Customer_308,54,Middle Age (45-54),0,Male,Gaya,0,Chair,Furniture,8,38897.58,Premium,311180.64,Premium (>100K),1
+ORD100105,2025-11-23,11,Nov,4,2025,CUST3809,Customer_394,44,Adult (35-44),0,Female,Gaya,0,Book,Education,6,8547.07,Mid-Range,51282.42,High (50K-100K),0
+ORD100106,2025-10-26,10,Oct,4,2025,CUST2079,Customer_35,44,Adult (35-44),0,Male,Mumbai,0,Chair,Furniture,7,46263.01,Luxury,323841.07,Premium (>100K),1
+ORD100107,2025-08-09,8,Aug,3,2025,CUST4881,Customer_389,32,Young Adult (25-34),0,Male,Patna,0,Book,Education,2,2814.55,Budget,5629.1,Low (<10K),0
+ORD100108,2025-03-20,3,Mar,1,2025,CUST6707,Customer_420,33,Young Adult (25-34),0,Male,Pune,0,Mobile,Electronics,8,41112.05,Luxury,328896.4,Premium (>100K),1
+ORD100109,2025-09-18,9,Sep,3,2025,CUST2796,Customer_471,29,Young Adult (25-34),0,Male,Patna,0,Book,Education,4,36826.88,Premium,147307.52,Premium (>100K),0
+ORD100110,2025-10-15,10,Oct,4,2025,CUST5524,Customer_154,44,Adult (35-44),0,Male,Hyderabad,0,Chair,Furniture,3,42806.52,Luxury,128419.56,Premium (>100K),0
+ORD100111,2025-09-04,9,Sep,3,2025,CUST9882,Customer_103,28,Young Adult (25-34),0,Female,Kolkata,0,Laptop,Electronics,6,5533.0,Mid-Range,33198.0,Medium (10K-50K),0
+ORD100112,2025-03-01,3,Mar,1,2025,CUST3001,Customer_341,32,Young Adult (25-34),0,Male,Gaya,0,Laptop,Electronics,3,2638.97,Budget,7916.91,Low (<10K),0
+ORD100113,2025-01-17,1,Jan,1,2025,CUST5433,Customer_355,49,Middle Age (45-54),0,Male,Delhi,0,Book,Education,4,25002.72,Premium,100010.88,Premium (>100K),0
+ORD100114,2025-07-11,7,Jul,3,2025,CUST3794,Customer_315,35,Adult (35-44),0,Female,Hyderabad,0,Book,Education,10,10391.75,Mid-Range,103917.5,Premium (>100K),0
+ORD100115,2025-09-09,9,Sep,3,2025,CUST2345,Customer_302,48,Middle Age (45-54),0,Male,Bengaluru,0,Book,Education,10,22437.16,Premium,224371.6,Premium (>100K),1
+ORD100116,2025-02-13,2,Feb,1,2025,CUST8316,Customer_121,63,Senior (55+),0,Female,Hyderabad,0,Laptop,Electronics,9,41053.56,Luxury,369482.04,Premium (>100K),1
+ORD100117,2025-03-27,3,Mar,1,2025,CUST9354,Customer_241,46,Middle Age (45-54),0,Female,Patna,0,Rice,Grocery,2,21391.19,Premium,42782.38,Medium (10K-50K),0
+ORD100118,2025-09-18,9,Sep,3,2025,CUST2871,Customer_8,33,Young Adult (25-34),0,Female,Delhi,0,Chair,Furniture,4,36875.19,Premium,147500.76,Premium (>100K),0
+ORD100119,2025-04-10,4,Apr,2,2025,CUST7341,Customer_457,49,Middle Age (45-54),0,Female,Hyderabad,0,Mobile,Electronics,4,41640.74,Luxury,166562.96,Premium (>100K),0
+ORD100050,2025-01-22,1,Jan,1,2025,CUST3194,Customer_114,34,Young Adult (25-34),0,Male,Kolkata,0,Book,Education,2,25795.55,Premium,51591.1,High (50K-100K),0
+ORD100121,2025-05-19,5,May,2,2025,CUST9563,Customer_166,24,Youth (18-24),0,Male,Gaya,0,Book,Education,8,4391.72,Budget,35133.76,Medium (10K-50K),0
+ORD100122,2025-12-22,12,Dec,4,2025,CUST2286,Customer_298,39,Adult (35-44),0,Female,Patna,0,Laptop,Electronics,2,18152.14,Mid-Range,36304.28,Medium (10K-50K),0
+ORD100123,2025-11-20,11,Nov,4,2025,CUST2423,Customer_376,23,Youth (18-24),0,Male,Hyderabad,0,Mobile,Electronics,7,16254.12,Mid-Range,113778.84,Premium (>100K),0
+ORD100124,2025-07-08,7,Jul,3,2025,CUST2378,Customer_95,53,Middle Age (45-54),0,Male,Hyderabad,0,Shoes,Fashion,5,3805.27,Budget,19026.35,Medium (10K-50K),0
+ORD100125,2025-01-14,1,Jan,1,2025,CUST6995,Customer_374,33,Young Adult (25-34),0,Male,Hyderabad,0,Book,Education,7,46489.41,Luxury,325425.87,Premium (>100K),1
+ORD100126,2025-06-13,6,Jun,2,2025,CUST3677,Customer_459,34,Young Adult (25-34),0,Female,Patna,0,Shoes,Fashion,1,17041.21,Mid-Range,17041.21,Medium (10K-50K),0
+ORD100127,2025-01-14,1,Jan,1,2025,CUST6627,Customer_353,57,Senior (55+),0,Male,Patna,0,Rice,Grocery,6,41494.43,Luxury,248966.58,Premium (>100K),1
+ORD100128,2025-12-04,12,Dec,4,2025,CUST6238,Customer_258,55,Senior (55+),0,Male,Gaya,0,Rice,Grocery,10,25930.1,Premium,259301.0,Premium (>100K),1
+ORD100129,2025-03-04,3,Mar,1,2025,CUST8352,Customer_400,44,Adult (35-44),0,Male,Gaya,0,Laptop,Electronics,8,26281.83,Premium,210254.64,Premium (>100K),1
+ORD100130,2025-03-09,3,Mar,1,2025,CUST2870,Customer_495,33,Young Adult (25-34),0,Male,Patna,0,Mobile,Electronics,8,21833.32,Premium,174666.56,Premium (>100K),0
+ORD100131,2025-11-29,11,Nov,4,2025,CUST4751,Customer_260,20,Youth (18-24),0,Male,Patna,0,Rice,Grocery,6,40577.1,Luxury,243462.6,Premium (>100K),1
+ORD100132,2025-01-17,1,Jan,1,2025,CUST7031,Customer_224,37,Adult (35-44),0,Female,Gaya,0,Shoes,Fashion,5,39039.96,Premium,195199.8,Premium (>100K),0
+ORD100133,2025-03-25,3,Mar,1,2025,CUST8366,Customer_355,65,Senior (55+),0,Female,Bengaluru,0,Book,Education,10,29902.97,Premium,299029.7,Premium (>100K),1
+ORD100134,2025-02-10,2,Feb,1,2025,CUST2863,Customer_375,34,Young Adult (25-34),0,Female,Patna,0,Mobile,Electronics,7,18967.46,Mid-Range,132772.22,Premium (>100K),0
+ORD100135,2025-03-10,3,Mar,1,2025,CUST8298,Customer_489,45,Middle Age (45-54),0,Female,Delhi,0,Mobile,Electronics,10,42943.17,Luxury,429431.7,Premium (>100K),1
+ORD100136,2025-03-21,3,Mar,1,2025,CUST9577,Customer_302,46,Middle Age (45-54),0,Male,Mumbai,0,Laptop,Electronics,6,24216.91,Premium,145301.46,Premium (>100K),0
+ORD100137,2025-05-30,5,May,2,2025,CUST3054,Customer_96,28,Young Adult (25-34),0,Female,Mumbai,0,Chair,Furniture,9,7093.9,Mid-Range,63845.1,High (50K-100K),0
+ORD100138,2025-11-27,11,Nov,4,2025,CUST6791,Customer_430,22,Youth (18-24),0,Female,Pune,0,Chair,Furniture,5,29748.17,Premium,148740.85,Premium (>100K),0
+ORD100139,2025-09-18,9,Sep,3,2025,CUST7062,Customer_92,52,Middle Age (45-54),0,Male,Bengaluru,0,Laptop,Electronics,8,22563.72,Premium,180509.76,Premium (>100K),0
+ORD100140,2025-04-04,4,Apr,2,2025,CUST6625,Customer_121,18,Youth (18-24),0,Male,Hyderabad,0,Mobile,Electronics,7,17321.68,Mid-Range,121251.76,Premium (>100K),0
+ORD100141,2025-01-25,1,Jan,1,2025,CUST4824,Customer_98,24,Youth (18-24),0,Male,Gaya,0,Laptop,Electronics,9,25138.42,Premium,226245.78,Premium (>100K),1
+ORD100142,2025-07-31,7,Jul,3,2025,CUST1339,Customer_107,54,Middle Age (45-54),0,Male,Kolkata,0,Book,Education,6,33887.35,Premium,203324.1,Premium (>100K),0
+ORD100143,2025-03-05,3,Mar,1,2025,CUST1113,Customer_104,33,Young Adult (25-34),0,Female,Gaya,0,Shoes,Fashion,6,30177.21,Premium,181063.26,Premium (>100K),0
+ORD100144,2025-06-30,6,Jun,2,2025,CUST4034,Customer_271,32,Young Adult (25-34),0,Female,Kolkata,0,Mobile,Electronics,3,28572.4,Premium,85717.2,High (50K-100K),0
+ORD100145,2025-12-06,12,Dec,4,2025,CUST6997,Customer_244,28,Young Adult (25-34),0,Male,Gaya,0,Mobile,Electronics,4,6898.4,Mid-Range,27593.6,Medium (10K-50K),0
+ORD100146,2025-03-12,3,Mar,1,2025,CUST2480,Customer_491,59,Senior (55+),0,Female,Gaya,0,Shoes,Fashion,1,20740.93,Premium,20740.93,Medium (10K-50K),0
+ORD100147,2025-06-08,6,Jun,2,2025,CUST9450,Customer_230,18,Youth (18-24),0,Male,Bengaluru,0,Laptop,Electronics,3,37576.35,Premium,112729.05,Premium (>100K),0
+ORD100148,2025-07-07,7,Jul,3,2025,CUST8408,Customer_249,51,Middle Age (45-54),0,Female,Delhi,0,Mobile,Electronics,6,20416.04,Premium,122496.24,Premium (>100K),0
+ORD100149,2025-09-17,9,Sep,3,2025,CUST7178,Customer_478,64,Senior (55+),0,Male,Bengaluru,0,Chair,Furniture,2,8092.78,Mid-Range,16185.56,Medium (10K-50K),0
+ORD100150,2025-04-01,4,Apr,2,2025,CUST4132,Customer_47,41,Adult (35-44),1,Female,Unknown,1,Chair,Furniture,4,1973.64,Budget,7894.56,Low (<10K),0
+ORD100151,2025-09-13,9,Sep,3,2025,CUST4829,Customer_202,19,Youth (18-24),0,Female,Mumbai,0,Shoes,Fashion,8,41749.55,Luxury,333996.4,Premium (>100K),1
+ORD100152,2025-02-08,2,Feb,1,2025,CUST5188,Customer_286,53,Middle Age (45-54),0,Male,Gaya,0,Laptop,Electronics,9,48833.27,Luxury,439499.43,Premium (>100K),1
+ORD100153,2025-06-26,6,Jun,2,2025,CUST1928,Customer_17,30,Young Adult (25-34),0,Female,Mumbai,0,Mobile,Electronics,7,48642.53,Luxury,340497.71,Premium (>100K),1
+ORD100154,2025-10-26,10,Oct,4,2025,CUST3887,Customer_371,56,Senior (55+),0,Female,Mumbai,0,Laptop,Electronics,4,42299.16,Luxury,169196.64,Premium (>100K),0
+ORD100155,2025-03-18,3,Mar,1,2025,CUST5211,Customer_215,53,Middle Age (45-54),0,Female,Patna,0,Book,Education,5,38233.51,Premium,191167.55,Premium (>100K),0
+ORD100156,2025-07-22,7,Jul,3,2025,CUST2236,Customer_173,64,Senior (55+),0,Male,Pune,0,Mobile,Electronics,4,6502.53,Mid-Range,26010.12,Medium (10K-50K),0
+ORD100157,2025-03-11,3,Mar,1,2025,CUST5375,Customer_265,60,Senior (55+),0,Male,Bengaluru,0,Book,Education,2,18293.96,Mid-Range,36587.92,Medium (10K-50K),0
+ORD100158,2025-08-31,8,Aug,3,2025,CUST4137,Customer_221,36,Adult (35-44),0,Male,Gaya,0,Mobile,Electronics,2,40810.01,Luxury,81620.02,High (50K-100K),0
+ORD100159,2025-02-16,2,Feb,1,2025,CUST5113,Customer_271,30,Young Adult (25-34),0,Female,Kolkata,0,Mobile,Electronics,7,28469.0,Premium,199283.0,Premium (>100K),0
+ORD100160,2025-09-20,9,Sep,3,2025,CUST7263,Customer_120,55,Senior (55+),0,Male,Hyderabad,0,Chair,Furniture,10,1085.13,Budget,10851.3,Medium (10K-50K),0
+ORD100161,2025-10-22,10,Oct,4,2025,CUST2562,Customer_280,65,Senior (55+),0,Male,Bengaluru,0,Rice,Grocery,3,145.78,Budget,437.34,Low (<10K),0
+ORD100162,2025-06-03,6,Jun,2,2025,CUST9297,Customer_488,27,Young Adult (25-34),0,Female,Kolkata,0,Mobile,Electronics,9,22636.01,Premium,203724.09,Premium (>100K),1
+ORD100163,2025-11-04,11,Nov,4,2025,CUST2295,Customer_319,57,Senior (55+),0,Male,Mumbai,0,Book,Education,6,39830.65,Premium,238983.9,Premium (>100K),1
+ORD100164,2025-01-07,1,Jan,1,2025,CUST3839,Customer_274,61,Senior (55+),0,Male,Bengaluru,0,Mobile,Electronics,10,41054.72,Luxury,410547.2,Premium (>100K),1
+ORD100165,2026-01-01,1,Jan,1,2026,CUST8010,Customer_187,41,Adult (35-44),0,Female,Hyderabad,0,Rice,Grocery,4,35300.11,Premium,141200.44,Premium (>100K),0
+ORD100166,2025-10-20,10,Oct,4,2025,CUST9008,Customer_279,54,Middle Age (45-54),0,Female,Hyderabad,0,Book,Education,5,25053.25,Premium,125266.25,Premium (>100K),0
+ORD100167,2025-09-04,9,Sep,3,2025,CUST3714,Customer_295,37,Adult (35-44),0,Female,Patna,0,Rice,Grocery,7,23674.97,Premium,165724.79,Premium (>100K),0
+ORD100168,2025-03-03,3,Mar,1,2025,CUST5036,Customer_468,32,Young Adult (25-34),0,Male,Patna,0,Chair,Furniture,8,37436.26,Premium,299490.08,Premium (>100K),1
+ORD100169,2025-08-06,8,Aug,3,2025,CUST1479,Customer_375,35,Adult (35-44),0,Female,Bengaluru,0,Chair,Furniture,10,31730.57,Premium,317305.7,Premium (>100K),1
+ORD100170,2025-04-04,4,Apr,2,2025,CUST9875,Customer_6,49,Middle Age (45-54),0,Male,Bengaluru,0,Laptop,Electronics,4,30139.27,Premium,120557.08,Premium (>100K),0
+ORD100171,2025-01-20,1,Jan,1,2025,CUST3522,Customer_67,24,Youth (18-24),0,Male,Bengaluru,0,Chair,Furniture,3,10289.67,Mid-Range,30869.01,Medium (10K-50K),0
+ORD100172,2025-05-10,5,May,2,2025,CUST4062,Customer_23,56,Senior (55+),0,Female,Mumbai,0,Chair,Furniture,1,8906.18,Mid-Range,8906.18,Low (<10K),0
+ORD100173,2025-01-26,1,Jan,1,2025,CUST4009,Customer_273,18,Youth (18-24),0,Male,Hyderabad,0,Rice,Grocery,2,21856.64,Premium,43713.28,Medium (10K-50K),0
+ORD100174,2025-04-08,4,Apr,2,2025,CUST4685,Customer_22,35,Adult (35-44),0,Male,Gaya,0,Rice,Grocery,9,26781.39,Premium,241032.51,Premium (>100K),1
+ORD100175,2025-06-07,6,Jun,2,2025,CUST3564,Customer_267,41,Adult (35-44),0,Male,Patna,0,Rice,Grocery,9,49390.42,Luxury,444513.78,Premium (>100K),1
+ORD100176,2025-01-11,1,Jan,1,2025,CUST8722,Customer_475,21,Youth (18-24),0,Male,Mumbai,0,Laptop,Electronics,9,21792.76,Premium,196134.84,Premium (>100K),0
+ORD100177,2025-06-04,6,Jun,2,2025,CUST3602,Customer_295,54,Middle Age (45-54),0,Male,Pune,0,Mobile,Electronics,4,16850.46,Mid-Range,67401.84,High (50K-100K),0
+ORD100178,2025-06-21,6,Jun,2,2025,CUST9812,Customer_333,20,Youth (18-24),0,Female,Pune,0,Mobile,Electronics,2,14098.13,Mid-Range,28196.26,Medium (10K-50K),0
+ORD100179,2025-07-01,7,Jul,3,2025,CUST4747,Customer_193,44,Adult (35-44),0,Male,Gaya,0,Mobile,Electronics,3,34033.11,Premium,102099.33,Premium (>100K),0
+ORD100180,2025-03-05,3,Mar,1,2025,CUST1766,Customer_319,27,Young Adult (25-34),0,Male,Kolkata,0,Laptop,Electronics,5,1423.81,Budget,7119.05,Low (<10K),0
+ORD100181,2025-10-31,10,Oct,4,2025,CUST3366,Customer_363,55,Senior (55+),0,Male,Delhi,0,Rice,Grocery,8,29735.57,Premium,237884.56,Premium (>100K),1
+ORD100182,2025-01-26,1,Jan,1,2025,CUST1215,Customer_19,35,Adult (35-44),0,Male,Gaya,0,Chair,Furniture,7,1481.0,Budget,10367.0,Medium (10K-50K),0
+ORD100183,2025-11-14,11,Nov,4,2025,CUST3508,Customer_163,60,Senior (55+),0,Female,Pune,0,Laptop,Electronics,8,23129.36,Premium,185034.88,Premium (>100K),0
+ORD100184,2025-10-24,10,Oct,4,2025,CUST5988,Customer_266,43,Adult (35-44),0,Male,Kolkata,0,Chair,Furniture,2,44336.38,Luxury,88672.76,High (50K-100K),0
+ORD100185,2025-01-15,1,Jan,1,2025,CUST3662,Customer_223,34,Young Adult (25-34),0,Female,Hyderabad,0,Laptop,Electronics,5,2983.97,Budget,14919.85,Medium (10K-50K),0
+ORD100186,2025-03-08,3,Mar,1,2025,CUST3397,Customer_101,44,Adult (35-44),0,Male,Gaya,0,Chair,Furniture,3,8820.55,Mid-Range,26461.65,Medium (10K-50K),0
+ORD100187,2025-05-13,5,May,2,2025,CUST4777,Customer_233,60,Senior (55+),0,Female,Gaya,0,Laptop,Electronics,1,21001.73,Premium,21001.73,Medium (10K-50K),0
+ORD100188,2025-04-27,4,Apr,2,2025,CUST9059,Customer_288,33,Young Adult (25-34),0,Male,Delhi,0,Laptop,Electronics,9,16767.5,Mid-Range,150907.5,Premium (>100K),0
+ORD100189,2025-06-26,6,Jun,2,2025,CUST5600,Customer_176,27,Young Adult (25-34),0,Male,Bengaluru,0,Rice,Grocery,3,47959.38,Luxury,143878.14,Premium (>100K),0
+ORD100190,2025-09-08,9,Sep,3,2025,CUST7574,Customer_66,43,Adult (35-44),0,Female,Delhi,0,Chair,Furniture,5,7642.84,Mid-Range,38214.2,Medium (10K-50K),0
+ORD100191,2025-11-27,11,Nov,4,2025,CUST1436,Customer_144,60,Senior (55+),0,Female,Delhi,0,Laptop,Electronics,10,1959.05,Budget,19590.5,Medium (10K-50K),0
+ORD100192,2025-02-26,2,Feb,1,2025,CUST3625,Customer_382,55,Senior (55+),0,Female,Kolkata,0,Mobile,Electronics,4,26460.39,Premium,105841.56,Premium (>100K),0
+ORD100193,2025-06-05,6,Jun,2,2025,CUST5168,Customer_295,25,Young Adult (25-34),0,Male,Hyderabad,0,Laptop,Electronics,6,9132.85,Mid-Range,54797.1,High (50K-100K),0
+ORD100194,2025-06-13,6,Jun,2,2025,CUST6821,Customer_73,24,Youth (18-24),0,Male,Pune,0,Book,Education,8,34260.45,Premium,274083.6,Premium (>100K),1
+ORD100195,2025-08-06,8,Aug,3,2025,CUST6228,Customer_466,41,Adult (35-44),0,Female,Pune,0,Book,Education,4,22321.8,Premium,89287.2,High (50K-100K),0
+ORD100196,2025-11-19,11,Nov,4,2025,CUST3002,Customer_57,61,Senior (55+),0,Male,Mumbai,0,Book,Education,8,27492.16,Premium,219937.28,Premium (>100K),1
+ORD100197,2025-10-26,10,Oct,4,2025,CUST3685,Customer_94,23,Youth (18-24),0,Female,Delhi,0,Chair,Furniture,1,35489.21,Premium,35489.21,Medium (10K-50K),0
+ORD100198,2025-02-08,2,Feb,1,2025,CUST3417,Customer_102,36,Adult (35-44),0,Male,Patna,0,Laptop,Electronics,8,31510.55,Premium,252084.4,Premium (>100K),1
+ORD100199,2025-01-04,1,Jan,1,2025,CUST7187,Customer_149,38,Adult (35-44),0,Male,Patna,0,Mobile,Electronics,1,16633.85,Mid-Range,16633.85,Medium (10K-50K),0
+ORD100200,2025-02-24,2,Feb,1,2025,CUST2953,Customer_435,41,Adult (35-44),1,Female,Kolkata,0,Rice,Grocery,8,27608.55,Premium,220868.4,Premium (>100K),1
+ORD100201,2025-12-23,12,Dec,4,2025,CUST2779,Customer_336,44,Adult (35-44),0,Female,Patna,0,Rice,Grocery,7,25521.26,Premium,178648.82,Premium (>100K),0
+ORD100202,2025-02-26,2,Feb,1,2025,CUST6564,Customer_216,59,Senior (55+),0,Female,Patna,0,Mobile,Electronics,4,35658.89,Premium,142635.56,Premium (>100K),0
+ORD100203,2025-03-10,3,Mar,1,2025,CUST4996,Customer_449,61,Senior (55+),0,Female,Hyderabad,0,Laptop,Electronics,8,18088.02,Mid-Range,144704.16,Premium (>100K),0
+ORD100204,2025-12-16,12,Dec,4,2025,CUST2428,Customer_127,52,Middle Age (45-54),0,Female,Mumbai,0,Book,Education,3,16041.29,Mid-Range,48123.87,Medium (10K-50K),0
+ORD100205,2025-02-26,2,Feb,1,2025,CUST2448,Customer_444,59,Senior (55+),0,Female,Kolkata,0,Chair,Furniture,9,16533.74,Mid-Range,148803.66,Premium (>100K),0
+ORD100206,2025-03-09,3,Mar,1,2025,CUST1049,Customer_243,55,Senior (55+),0,Female,Hyderabad,0,Book,Education,1,16714.64,Mid-Range,16714.64,Medium (10K-50K),0
+ORD100207,2025-08-30,8,Aug,3,2025,CUST9728,Customer_338,45,Middle Age (45-54),0,Male,Gaya,0,Rice,Grocery,4,46356.08,Luxury,185424.32,Premium (>100K),0
+ORD100208,2025-02-25,2,Feb,1,2025,CUST6932,Customer_304,31,Young Adult (25-34),0,Male,Kolkata,0,Shoes,Fashion,8,2636.28,Budget,21090.24,Medium (10K-50K),0
+ORD100209,2025-04-05,4,Apr,2,2025,CUST9159,Customer_12,40,Adult (35-44),0,Female,Kolkata,0,Mobile,Electronics,6,34808.76,Premium,208852.56,Premium (>100K),1
+ORD100210,2025-08-25,8,Aug,3,2025,CUST6518,Customer_410,44,Adult (35-44),0,Female,Hyderabad,0,Shoes,Fashion,10,17713.87,Mid-Range,177138.7,Premium (>100K),0
+ORD100211,2025-04-16,4,Apr,2,2025,CUST4756,Customer_15,55,Senior (55+),0,Female,Bengaluru,0,Book,Education,3,4421.33,Budget,13263.99,Medium (10K-50K),0
+ORD100212,2025-04-10,4,Apr,2,2025,CUST7659,Customer_445,20,Youth (18-24),0,Male,Patna,0,Chair,Furniture,1,49067.82,Luxury,49067.82,Medium (10K-50K),0
+ORD100213,2025-11-09,11,Nov,4,2025,CUST6727,Customer_452,34,Young Adult (25-34),0,Female,Mumbai,0,Mobile,Electronics,6,18644.18,Mid-Range,111865.08,Premium (>100K),0
+ORD100214,2025-08-25,8,Aug,3,2025,CUST8049,Customer_384,37,Adult (35-44),0,Female,Delhi,0,Laptop,Electronics,9,14462.81,Mid-Range,130165.29,Premium (>100K),0
+ORD100215,2025-07-18,7,Jul,3,2025,CUST4705,Customer_53,43,Adult (35-44),0,Female,Hyderabad,0,Shoes,Fashion,1,29838.32,Premium,29838.32,Medium (10K-50K),0
+ORD100216,2025-03-20,3,Mar,1,2025,CUST5355,Customer_108,23,Youth (18-24),0,Male,Delhi,0,Rice,Grocery,5,9508.4,Mid-Range,47542.0,Medium (10K-50K),0
+ORD100217,2025-03-23,3,Mar,1,2025,CUST3186,Customer_412,60,Senior (55+),0,Female,Delhi,0,Mobile,Electronics,4,39054.95,Premium,156219.8,Premium (>100K),0
+ORD100218,2025-10-07,10,Oct,4,2025,CUST1822,Customer_174,39,Adult (35-44),0,Male,Kolkata,0,Mobile,Electronics,6,20308.85,Premium,121853.1,Premium (>100K),0
+ORD100219,2025-01-13,1,Jan,1,2025,CUST9645,Customer_341,25,Young Adult (25-34),0,Female,Hyderabad,0,Rice,Grocery,4,15549.95,Mid-Range,62199.8,High (50K-100K),0
+ORD100220,2025-09-14,9,Sep,3,2025,CUST2997,Customer_181,23,Youth (18-24),0,Female,Hyderabad,0,Laptop,Electronics,1,34192.3,Premium,34192.3,Medium (10K-50K),0
+ORD100221,2025-04-27,4,Apr,2,2025,CUST2088,Customer_382,65,Senior (55+),0,Female,Hyderabad,0,Book,Education,2,12214.1,Mid-Range,24428.2,Medium (10K-50K),0
+ORD100222,2025-07-13,7,Jul,3,2025,CUST1711,Customer_36,20,Youth (18-24),0,Female,Bengaluru,0,Shoes,Fashion,10,49086.64,Luxury,490866.4,Premium (>100K),1
+ORD100223,2025-01-10,1,Jan,1,2025,CUST9840,Customer_347,38,Adult (35-44),0,Female,Bengaluru,0,Mobile,Electronics,8,20404.62,Premium,163236.96,Premium (>100K),0
+ORD100224,2025-12-06,12,Dec,4,2025,CUST7613,Customer_432,22,Youth (18-24),0,Male,Mumbai,0,Laptop,Electronics,8,49347.28,Luxury,394778.24,Premium (>100K),1
+ORD100225,2025-12-07,12,Dec,4,2025,CUST1443,Customer_315,37,Adult (35-44),0,Female,Unknown,1,Rice,Grocery,1,25336.7,Premium,25336.7,Medium (10K-50K),0
+ORD100226,2025-02-08,2,Feb,1,2025,CUST9319,Customer_434,54,Middle Age (45-54),0,Female,Pune,0,Rice,Grocery,5,7361.11,Mid-Range,36805.55,Medium (10K-50K),0
+ORD100227,2025-04-07,4,Apr,2,2025,CUST6773,Customer_200,22,Youth (18-24),0,Male,Hyderabad,0,Laptop,Electronics,4,33205.94,Premium,132823.76,Premium (>100K),0
+ORD100228,2025-06-19,6,Jun,2,2025,CUST5214,Customer_142,63,Senior (55+),0,Female,Patna,0,Chair,Furniture,4,21609.52,Premium,86438.08,High (50K-100K),0
+ORD100229,2025-07-08,7,Jul,3,2025,CUST3618,Customer_131,28,Young Adult (25-34),0,Male,Pune,0,Laptop,Electronics,10,33072.39,Premium,330723.9,Premium (>100K),1
+ORD100230,2025-11-01,11,Nov,4,2025,CUST3668,Customer_415,63,Senior (55+),0,Male,Patna,0,Mobile,Electronics,6,46679.69,Luxury,280078.14,Premium (>100K),1
+ORD100231,2025-05-16,5,May,2,2025,CUST7315,Customer_283,45,Middle Age (45-54),0,Female,Mumbai,0,Book,Education,3,17931.34,Mid-Range,53794.02,High (50K-100K),0
+ORD100232,2025-04-11,4,Apr,2,2025,CUST9158,Customer_297,61,Senior (55+),0,Male,Gaya,0,Chair,Furniture,4,5518.32,Mid-Range,22073.28,Medium (10K-50K),0
+ORD100233,2025-06-21,6,Jun,2,2025,CUST6522,Customer_468,61,Senior (55+),0,Male,Mumbai,0,Book,Education,7,15331.09,Mid-Range,107317.63,Premium (>100K),0
+ORD100234,2025-09-05,9,Sep,3,2025,CUST3760,Customer_360,63,Senior (55+),0,Female,Bengaluru,0,Shoes,Fashion,1,41626.11,Luxury,41626.11,Medium (10K-50K),0
+ORD100235,2025-10-22,10,Oct,4,2025,CUST5079,Customer_348,41,Adult (35-44),0,Female,Bengaluru,0,Chair,Furniture,8,33479.62,Premium,267836.96,Premium (>100K),1
+ORD100236,2025-05-19,5,May,2,2025,CUST6082,Customer_301,62,Senior (55+),0,Male,Mumbai,0,Laptop,Electronics,9,44135.66,Luxury,397220.94,Premium (>100K),1
+ORD100237,2025-06-25,6,Jun,2,2025,CUST8311,Customer_225,32,Young Adult (25-34),0,Male,Bengaluru,0,Mobile,Electronics,10,4504.89,Budget,45048.9,Medium (10K-50K),0
+ORD100238,2025-02-04,2,Feb,1,2025,CUST5945,Customer_49,40,Adult (35-44),0,Female,Kolkata,0,Shoes,Fashion,7,28710.98,Premium,200976.86,Premium (>100K),0
+ORD100239,2025-02-23,2,Feb,1,2025,CUST9191,Customer_323,38,Adult (35-44),0,Male,Hyderabad,0,Book,Education,6,25562.3,Premium,153373.8,Premium (>100K),0
+ORD100050,2025-03-01,3,Mar,1,2025,CUST8467,Customer_104,23,Youth (18-24),0,Male,Bengaluru,0,Book,Education,3,2860.83,Budget,8582.49,Low (<10K),0
+ORD100241,2025-02-12,2,Feb,1,2025,CUST1197,Customer_419,36,Adult (35-44),0,Male,Pune,0,Book,Education,4,1486.03,Budget,5944.12,Low (<10K),0
+ORD100242,2025-12-22,12,Dec,4,2025,CUST6111,Customer_204,34,Young Adult (25-34),0,Female,Hyderabad,0,Laptop,Electronics,8,4159.17,Budget,33273.36,Medium (10K-50K),0
+ORD100243,2025-05-04,5,May,2,2025,CUST1367,Customer_48,21,Youth (18-24),0,Female,Bengaluru,0,Book,Education,7,6218.47,Mid-Range,43529.29,Medium (10K-50K),0
+ORD100244,2025-03-27,3,Mar,1,2025,CUST6584,Customer_449,21,Youth (18-24),0,Male,Mumbai,0,Mobile,Electronics,10,29646.26,Premium,296462.6,Premium (>100K),1
+ORD100245,2025-09-21,9,Sep,3,2025,CUST2862,Customer_122,25,Young Adult (25-34),0,Male,Bengaluru,0,Rice,Grocery,7,10674.88,Mid-Range,74724.16,High (50K-100K),0
+ORD100246,2025-05-31,5,May,2,2025,CUST4094,Customer_382,51,Middle Age (45-54),0,Male,Hyderabad,0,Rice,Grocery,4,44577.29,Luxury,178309.16,Premium (>100K),0
+ORD100247,2025-09-17,9,Sep,3,2025,CUST5129,Customer_404,54,Middle Age (45-54),0,Male,Bengaluru,0,Book,Education,6,36587.03,Premium,219522.18,Premium (>100K),1
+ORD100248,2025-02-09,2,Feb,1,2025,CUST4629,Customer_167,40,Adult (35-44),0,Female,Patna,0,Mobile,Electronics,3,25277.79,Premium,75833.37,High (50K-100K),0
+ORD100249,2025-01-23,1,Jan,1,2025,CUST5454,Customer_368,19,Youth (18-24),0,Female,Hyderabad,0,Chair,Furniture,10,30855.5,Premium,308555.0,Premium (>100K),1
+ORD100250,2025-12-20,12,Dec,4,2025,CUST3169,Customer_138,41,Adult (35-44),1,Female,Delhi,0,Mobile,Electronics,7,19829.73,Mid-Range,138808.11,Premium (>100K),0
+ORD100251,2025-04-02,4,Apr,2,2025,CUST9047,Customer_363,42,Adult (35-44),0,Male,Patna,0,Laptop,Electronics,7,46461.17,Luxury,325228.19,Premium (>100K),1
+ORD100252,2025-08-28,8,Aug,3,2025,CUST9097,Customer_384,26,Young Adult (25-34),0,Male,Hyderabad,0,Book,Education,2,32168.36,Premium,64336.72,High (50K-100K),0
+ORD100253,2025-04-16,4,Apr,2,2025,CUST2006,Customer_131,50,Middle Age (45-54),0,Male,Kolkata,0,Book,Education,2,1655.36,Budget,3310.72,Low (<10K),0
+ORD100254,2025-08-17,8,Aug,3,2025,CUST5418,Customer_491,41,Adult (35-44),0,Female,Kolkata,0,Book,Education,4,44463.18,Luxury,177852.72,Premium (>100K),0
+ORD100255,2025-05-02,5,May,2,2025,CUST8067,Customer_283,47,Middle Age (45-54),0,Female,Patna,0,Chair,Furniture,6,43576.14,Luxury,261456.84,Premium (>100K),1
+ORD100256,2025-05-03,5,May,2,2025,CUST3080,Customer_378,41,Adult (35-44),0,Female,Pune,0,Chair,Furniture,1,43789.89,Luxury,43789.89,Medium (10K-50K),0
+ORD100257,2025-12-15,12,Dec,4,2025,CUST6728,Customer_413,64,Senior (55+),0,Male,Bengaluru,0,Mobile,Electronics,1,34757.71,Premium,34757.71,Medium (10K-50K),0
+ORD100258,2025-09-10,9,Sep,3,2025,CUST7801,Customer_150,41,Adult (35-44),0,Male,Pune,0,Chair,Furniture,7,6196.22,Mid-Range,43373.54,Medium (10K-50K),0
+ORD100259,2025-06-18,6,Jun,2,2025,CUST4686,Customer_473,27,Young Adult (25-34),0,Male,Pune,0,Rice,Grocery,8,36364.84,Premium,290918.72,Premium (>100K),1
+ORD100260,2025-01-20,1,Jan,1,2025,CUST6345,Customer_420,32,Young Adult (25-34),0,Male,Hyderabad,0,Chair,Furniture,3,15948.34,Mid-Range,47845.02,Medium (10K-50K),0
+ORD100261,2025-07-09,7,Jul,3,2025,CUST6927,Customer_165,23,Youth (18-24),0,Male,Gaya,0,Chair,Furniture,5,17292.4,Mid-Range,86462.0,High (50K-100K),0
+ORD100262,2025-10-28,10,Oct,4,2025,CUST8686,Customer_404,56,Senior (55+),0,Female,Patna,0,Chair,Furniture,6,29255.02,Premium,175530.12,Premium (>100K),0
+ORD100263,2025-06-22,6,Jun,2,2025,CUST6585,Customer_214,21,Youth (18-24),0,Male,Hyderabad,0,Rice,Grocery,4,25906.46,Premium,103625.84,Premium (>100K),0
+ORD100264,2025-04-18,4,Apr,2,2025,CUST7176,Customer_434,33,Young Adult (25-34),0,Male,Bengaluru,0,Chair,Furniture,9,6110.1,Mid-Range,54990.9,High (50K-100K),0
+ORD100265,2025-05-04,5,May,2,2025,CUST9233,Customer_485,35,Adult (35-44),0,Male,Hyderabad,0,Chair,Furniture,10,36331.75,Premium,363317.5,Premium (>100K),1
+ORD100266,2025-11-26,11,Nov,4,2025,CUST7501,Customer_2,40,Adult (35-44),0,Female,Gaya,0,Rice,Grocery,8,6459.95,Mid-Range,51679.6,High (50K-100K),0
+ORD100267,2025-05-06,5,May,2,2025,CUST7082,Customer_492,21,Youth (18-24),0,Female,Bengaluru,0,Book,Education,4,25164.5,Premium,100658.0,Premium (>100K),0
+ORD100268,2025-04-04,4,Apr,2,2025,CUST2463,Customer_390,25,Young Adult (25-34),0,Male,Bengaluru,0,Laptop,Electronics,5,49665.71,Luxury,248328.55,Premium (>100K),1
+ORD100269,2025-08-01,8,Aug,3,2025,CUST1662,Customer_365,31,Young Adult (25-34),0,Female,Pune,0,Book,Education,7,13789.53,Mid-Range,96526.71,High (50K-100K),0
+ORD100270,2025-10-25,10,Oct,4,2025,CUST7413,Customer_4,54,Middle Age (45-54),0,Male,Kolkata,0,Laptop,Electronics,5,16404.25,Mid-Range,82021.25,High (50K-100K),0
+ORD100271,2025-12-26,12,Dec,4,2025,CUST1994,Customer_390,48,Middle Age (45-54),0,Male,Pune,0,Book,Education,3,32373.88,Premium,97121.64,High (50K-100K),0
+ORD100272,2025-08-03,8,Aug,3,2025,CUST6173,Customer_51,22,Youth (18-24),0,Male,Pune,0,Mobile,Electronics,7,21466.96,Premium,150268.72,Premium (>100K),0
+ORD100273,2025-01-10,1,Jan,1,2025,CUST7374,Customer_375,62,Senior (55+),0,Female,Patna,0,Book,Education,5,47201.84,Luxury,236009.2,Premium (>100K),1
+ORD100274,2025-09-11,9,Sep,3,2025,CUST4737,Customer_367,22,Youth (18-24),0,Female,Patna,0,Book,Education,5,36171.66,Premium,180858.3,Premium (>100K),0
+ORD100275,2025-06-07,6,Jun,2,2025,CUST3689,Customer_335,34,Young Adult (25-34),0,Female,Patna,0,Laptop,Electronics,8,47311.77,Luxury,378494.16,Premium (>100K),1
+ORD100276,2025-09-06,9,Sep,3,2025,CUST6444,Customer_251,23,Youth (18-24),0,Female,Mumbai,0,Book,Education,9,28865.26,Premium,259787.34,Premium (>100K),1
+ORD100277,2025-09-13,9,Sep,3,2025,CUST2152,Customer_99,63,Senior (55+),0,Female,Bengaluru,0,Mobile,Electronics,2,48433.7,Luxury,96867.4,High (50K-100K),0
+ORD100278,2025-09-14,9,Sep,3,2025,CUST1636,Customer_243,63,Senior (55+),0,Female,Patna,0,Chair,Furniture,7,7528.42,Mid-Range,52698.94,High (50K-100K),0
+ORD100279,2025-09-30,9,Sep,3,2025,CUST3341,Customer_263,54,Middle Age (45-54),0,Male,Gaya,0,Mobile,Electronics,4,46629.93,Luxury,186519.72,Premium (>100K),0
+ORD100280,2025-08-19,8,Aug,3,2025,CUST1463,Customer_397,21,Youth (18-24),0,Female,Bengaluru,0,Shoes,Fashion,3,32403.32,Premium,97209.96,High (50K-100K),0
+ORD100281,2025-12-26,12,Dec,4,2025,CUST3877,Customer_133,18,Youth (18-24),0,Male,Delhi,0,Mobile,Electronics,6,14220.63,Mid-Range,85323.78,High (50K-100K),0
+ORD100282,2025-12-28,12,Dec,4,2025,CUST6407,Customer_157,26,Young Adult (25-34),0,Female,Delhi,0,Laptop,Electronics,6,5810.2,Mid-Range,34861.2,Medium (10K-50K),0
+ORD100283,2025-01-09,1,Jan,1,2025,CUST4381,Customer_324,39,Adult (35-44),0,Female,Kolkata,0,Laptop,Electronics,6,22627.46,Premium,135764.76,Premium (>100K),0
+ORD100284,2025-05-09,5,May,2,2025,CUST5097,Customer_302,65,Senior (55+),0,Female,Mumbai,0,Mobile,Electronics,9,20619.08,Premium,185571.72,Premium (>100K),0
+ORD100285,2025-10-17,10,Oct,4,2025,CUST9910,Customer_110,18,Youth (18-24),0,Male,Hyderabad,0,Shoes,Fashion,2,45034.12,Luxury,90068.24,High (50K-100K),0
+ORD100286,2025-10-23,10,Oct,4,2025,CUST7806,Customer_4,64,Senior (55+),0,Female,Hyderabad,0,Rice,Grocery,2,40768.5,Luxury,81537.0,High (50K-100K),0
+ORD100287,2025-01-11,1,Jan,1,2025,CUST8105,Customer_385,52,Middle Age (45-54),0,Male,Delhi,0,Mobile,Electronics,3,35888.63,Premium,107665.89,Premium (>100K),0
+ORD100288,2025-11-04,11,Nov,4,2025,CUST6002,Customer_83,46,Middle Age (45-54),0,Male,Delhi,0,Laptop,Electronics,9,23875.09,Premium,214875.81,Premium (>100K),1
+ORD100289,2025-11-07,11,Nov,4,2025,CUST1334,Customer_364,31,Young Adult (25-34),0,Male,Kolkata,0,Shoes,Fashion,2,17100.29,Mid-Range,34200.58,Medium (10K-50K),0
+ORD100290,2025-04-06,4,Apr,2,2025,CUST9248,Customer_451,51,Middle Age (45-54),0,Male,Mumbai,0,Chair,Furniture,7,15202.84,Mid-Range,106419.88,Premium (>100K),0
+ORD100291,2025-08-31,8,Aug,3,2025,CUST7152,Customer_423,22,Youth (18-24),0,Female,Patna,0,Mobile,Electronics,6,17696.96,Mid-Range,106181.76,Premium (>100K),0
+ORD100292,2025-02-20,2,Feb,1,2025,CUST8650,Customer_384,23,Youth (18-24),0,Male,Gaya,0,Rice,Grocery,6,13138.1,Mid-Range,78828.6,High (50K-100K),0
+ORD100293,2025-04-16,4,Apr,2,2025,CUST9284,Customer_212,44,Adult (35-44),0,Female,Kolkata,0,Book,Education,5,3842.06,Budget,19210.3,Medium (10K-50K),0
+ORD100294,2025-03-02,3,Mar,1,2025,CUST4169,Customer_307,41,Adult (35-44),0,Female,Hyderabad,0,Rice,Grocery,4,6495.5,Mid-Range,25982.0,Medium (10K-50K),0
+ORD100295,2025-05-04,5,May,2,2025,CUST3464,Customer_1,18,Youth (18-24),0,Female,Bengaluru,0,Book,Education,4,43207.48,Luxury,172829.92,Premium (>100K),0
+ORD100296,2025-07-04,7,Jul,3,2025,CUST8294,Customer_103,30,Young Adult (25-34),0,Female,Hyderabad,0,Book,Education,4,49876.67,Luxury,199506.68,Premium (>100K),0
+ORD100297,2025-11-18,11,Nov,4,2025,CUST4845,Customer_401,18,Youth (18-24),0,Male,Mumbai,0,Chair,Furniture,1,2599.12,Budget,2599.12,Low (<10K),0
+ORD100298,2025-07-28,7,Jul,3,2025,CUST6538,Customer_365,37,Adult (35-44),0,Female,Pune,0,Mobile,Electronics,4,6652.95,Mid-Range,26611.8,Medium (10K-50K),0
+ORD100299,2025-03-25,3,Mar,1,2025,CUST6028,Customer_58,39,Adult (35-44),0,Male,Delhi,0,Laptop,Electronics,4,20533.23,Premium,82132.92,High (50K-100K),0
+ORD100300,2025-07-01,7,Jul,3,2025,CUST7944,Customer_282,41,Adult (35-44),1,Male,Unknown,1,Chair,Furniture,6,28595.31,Premium,171571.86,Premium (>100K),0
+ORD100301,2025-09-12,9,Sep,3,2025,CUST5406,Customer_164,30,Young Adult (25-34),0,Male,Kolkata,0,Mobile,Electronics,5,9509.13,Mid-Range,47545.65,Medium (10K-50K),0
+ORD100302,2025-08-09,8,Aug,3,2025,CUST9552,Customer_340,30,Young Adult (25-34),0,Male,Patna,0,Chair,Furniture,7,1106.55,Budget,7745.85,Low (<10K),0
+ORD100303,2025-03-27,3,Mar,1,2025,CUST3059,Customer_104,36,Adult (35-44),0,Male,Patna,0,Shoes,Fashion,6,39075.07,Premium,234450.42,Premium (>100K),1
+ORD100304,2025-07-06,7,Jul,3,2025,CUST1183,Customer_189,20,Youth (18-24),0,Female,Gaya,0,Chair,Furniture,7,7046.4,Mid-Range,49324.8,Medium (10K-50K),0
+ORD100305,2025-08-27,8,Aug,3,2025,CUST1088,Customer_1,40,Adult (35-44),0,Male,Patna,0,Shoes,Fashion,5,40763.95,Luxury,203819.75,Premium (>100K),1
+ORD100306,2025-08-02,8,Aug,3,2025,CUST8195,Customer_388,52,Middle Age (45-54),0,Female,Patna,0,Shoes,Fashion,1,3727.43,Budget,3727.43,Low (<10K),0
+ORD100307,2026-01-01,1,Jan,1,2026,CUST1231,Customer_339,53,Middle Age (45-54),0,Male,Patna,0,Rice,Grocery,4,46771.94,Luxury,187087.76,Premium (>100K),0
+ORD100308,2025-12-12,12,Dec,4,2025,CUST6206,Customer_18,50,Middle Age (45-54),0,Male,Kolkata,0,Book,Education,7,43207.91,Luxury,302455.37,Premium (>100K),1
+ORD100309,2025-03-23,3,Mar,1,2025,CUST7625,Customer_251,50,Middle Age (45-54),0,Female,Patna,0,Book,Education,3,5803.11,Mid-Range,17409.33,Medium (10K-50K),0
+ORD100310,2025-07-29,7,Jul,3,2025,CUST1762,Customer_141,27,Young Adult (25-34),0,Male,Delhi,0,Book,Education,4,30974.95,Premium,123899.8,Premium (>100K),0
+ORD100311,2025-09-08,9,Sep,3,2025,CUST1743,Customer_222,56,Senior (55+),0,Male,Hyderabad,0,Shoes,Fashion,4,40276.76,Luxury,161107.04,Premium (>100K),0
+ORD100312,2025-11-12,11,Nov,4,2025,CUST9788,Customer_229,64,Senior (55+),0,Male,Hyderabad,0,Mobile,Electronics,8,17270.72,Mid-Range,138165.76,Premium (>100K),0
+ORD100313,2025-10-23,10,Oct,4,2025,CUST2687,Customer_190,64,Senior (55+),0,Female,Hyderabad,0,Book,Education,6,8249.36,Mid-Range,49496.16,Medium (10K-50K),0
+ORD100314,2025-07-22,7,Jul,3,2025,CUST3094,Customer_47,49,Middle Age (45-54),0,Female,Bengaluru,0,Mobile,Electronics,8,42935.06,Luxury,343480.48,Premium (>100K),1
+ORD100315,2025-06-08,6,Jun,2,2025,CUST7059,Customer_224,51,Middle Age (45-54),0,Female,Delhi,0,Laptop,Electronics,8,1722.06,Budget,13776.48,Medium (10K-50K),0
+ORD100316,2025-04-21,4,Apr,2,2025,CUST8229,Customer_161,32,Young Adult (25-34),0,Male,Pune,0,Mobile,Electronics,5,25857.91,Premium,129289.55,Premium (>100K),0
+ORD100317,2025-02-25,2,Feb,1,2025,CUST9307,Customer_274,37,Adult (35-44),0,Female,Hyderabad,0,Book,Education,4,47319.13,Luxury,189276.52,Premium (>100K),0
+ORD100318,2025-01-30,1,Jan,1,2025,CUST2457,Customer_462,51,Middle Age (45-54),0,Male,Kolkata,0,Mobile,Electronics,2,21816.67,Premium,43633.34,Medium (10K-50K),0
+ORD100319,2025-06-08,6,Jun,2,2025,CUST5057,Customer_158,52,Middle Age (45-54),0,Female,Patna,0,Shoes,Fashion,3,10075.98,Mid-Range,30227.94,Medium (10K-50K),0
+ORD100320,2025-05-07,5,May,2,2025,CUST1516,Customer_148,52,Middle Age (45-54),0,Male,Mumbai,0,Laptop,Electronics,9,22182.44,Premium,199641.96,Premium (>100K),0
+ORD100321,2025-06-22,6,Jun,2,2025,CUST4527,Customer_359,54,Middle Age (45-54),0,Male,Mumbai,0,Book,Education,6,35006.3,Premium,210037.8,Premium (>100K),1
+ORD100322,2025-08-15,8,Aug,3,2025,CUST2650,Customer_276,56,Senior (55+),0,Female,Kolkata,0,Chair,Furniture,10,16222.64,Mid-Range,162226.4,Premium (>100K),0
+ORD100323,2025-09-20,9,Sep,3,2025,CUST1932,Customer_369,35,Adult (35-44),0,Male,Delhi,0,Mobile,Electronics,4,1935.28,Budget,7741.12,Low (<10K),0
+ORD100324,2025-07-20,7,Jul,3,2025,CUST2094,Customer_165,54,Middle Age (45-54),0,Female,Hyderabad,0,Book,Education,4,28385.87,Premium,113543.48,Premium (>100K),0
+ORD100325,2025-08-26,8,Aug,3,2025,CUST7196,Customer_286,40,Adult (35-44),0,Male,Delhi,0,Chair,Furniture,8,33388.11,Premium,267104.88,Premium (>100K),1
+ORD100326,2025-05-27,5,May,2,2025,CUST2537,Customer_32,30,Young Adult (25-34),0,Female,Bengaluru,0,Mobile,Electronics,1,1005.21,Budget,1005.21,Low (<10K),0
+ORD100327,2025-03-30,3,Mar,1,2025,CUST9627,Customer_444,47,Middle Age (45-54),0,Male,Gaya,0,Rice,Grocery,5,27900.36,Premium,139501.8,Premium (>100K),0
+ORD100328,2025-05-06,5,May,2,2025,CUST3044,Customer_27,65,Senior (55+),0,Female,Bengaluru,0,Rice,Grocery,10,31855.44,Premium,318554.4,Premium (>100K),1
+ORD100329,2025-04-12,4,Apr,2,2025,CUST9693,Customer_343,48,Middle Age (45-54),0,Male,Patna,0,Book,Education,9,45988.02,Luxury,413892.18,Premium (>100K),1
+ORD100330,2025-10-14,10,Oct,4,2025,CUST5621,Customer_427,62,Senior (55+),0,Female,Delhi,0,Shoes,Fashion,7,19261.81,Mid-Range,134832.67,Premium (>100K),0
+ORD100331,2025-04-28,4,Apr,2,2025,CUST6067,Customer_316,55,Senior (55+),0,Male,Patna,0,Laptop,Electronics,8,22233.15,Premium,177865.2,Premium (>100K),0
+ORD100332,2025-02-03,2,Feb,1,2025,CUST9465,Customer_470,44,Adult (35-44),0,Male,Kolkata,0,Shoes,Fashion,4,2247.11,Budget,8988.44,Low (<10K),0
+ORD100333,2025-07-23,7,Jul,3,2025,CUST3773,Customer_336,41,Adult (35-44),0,Female,Pune,0,Chair,Furniture,6,27965.93,Premium,167795.58,Premium (>100K),0
+ORD100334,2025-01-29,1,Jan,1,2025,CUST5933,Customer_92,29,Young Adult (25-34),0,Male,Mumbai,0,Chair,Furniture,5,13013.63,Mid-Range,65068.15,High (50K-100K),0
+ORD100335,2025-10-16,10,Oct,4,2025,CUST8904,Customer_152,28,Young Adult (25-34),0,Female,Kolkata,0,Rice,Grocery,2,31943.19,Premium,63886.38,High (50K-100K),0
+ORD100336,2025-02-24,2,Feb,1,2025,CUST2599,Customer_390,35,Adult (35-44),0,Male,Mumbai,0,Laptop,Electronics,5,26823.14,Premium,134115.7,Premium (>100K),0
+ORD100337,2025-12-05,12,Dec,4,2025,CUST5249,Customer_236,57,Senior (55+),0,Male,Pune,0,Shoes,Fashion,10,11637.38,Mid-Range,116373.8,Premium (>100K),0
+ORD100338,2025-09-21,9,Sep,3,2025,CUST9849,Customer_264,53,Middle Age (45-54),0,Female,Delhi,0,Chair,Furniture,5,38518.95,Premium,192594.75,Premium (>100K),0
+ORD100339,2025-03-02,3,Mar,1,2025,CUST3891,Customer_453,65,Senior (55+),0,Male,Mumbai,0,Laptop,Electronics,6,25123.86,Premium,150743.16,Premium (>100K),0
+ORD100340,2025-10-28,10,Oct,4,2025,CUST8154,Customer_224,47,Middle Age (45-54),0,Female,Pune,0,Mobile,Electronics,9,47289.86,Luxury,425608.74,Premium (>100K),1
+ORD100341,2025-02-13,2,Feb,1,2025,CUST1614,Customer_267,52,Middle Age (45-54),0,Female,Bengaluru,0,Book,Education,4,18655.09,Mid-Range,74620.36,High (50K-100K),0
+ORD100342,2025-01-28,1,Jan,1,2025,CUST9557,Customer_475,47,Middle Age (45-54),0,Male,Mumbai,0,Book,Education,3,45718.65,Luxury,137155.95,Premium (>100K),0
+ORD100343,2025-10-29,10,Oct,4,2025,CUST9253,Customer_371,50,Middle Age (45-54),0,Female,Pune,0,Rice,Grocery,10,21580.33,Premium,215803.3,Premium (>100K),1
+ORD100344,2025-12-18,12,Dec,4,2025,CUST2794,Customer_98,31,Young Adult (25-34),0,Female,Patna,0,Shoes,Fashion,5,10932.32,Mid-Range,54661.6,High (50K-100K),0
+ORD100345,2025-05-01,5,May,2,2025,CUST1463,Customer_257,56,Senior (55+),0,Female,Gaya,0,Mobile,Electronics,6,12740.73,Mid-Range,76444.38,High (50K-100K),0
+ORD100346,2025-02-09,2,Feb,1,2025,CUST2051,Customer_103,31,Young Adult (25-34),0,Male,Bengaluru,0,Rice,Grocery,9,12137.54,Mid-Range,109237.86,Premium (>100K),0
+ORD100347,2025-02-16,2,Feb,1,2025,CUST1577,Customer_59,37,Adult (35-44),0,Male,Delhi,0,Shoes,Fashion,1,36943.51,Premium,36943.51,Medium (10K-50K),0
+ORD100348,2025-07-16,7,Jul,3,2025,CUST7654,Customer_172,42,Adult (35-44),0,Male,Delhi,0,Rice,Grocery,2,33566.2,Premium,67132.4,High (50K-100K),0
+ORD100349,2025-03-27,3,Mar,1,2025,CUST9304,Customer_216,38,Adult (35-44),0,Female,Bengaluru,0,Shoes,Fashion,2,32332.27,Premium,64664.54,High (50K-100K),0
+ORD100350,2025-07-11,7,Jul,3,2025,CUST9709,Customer_409,41,Adult (35-44),1,Male,Pune,0,Laptop,Electronics,8,47254.7,Luxury,378037.6,Premium (>100K),1
+ORD100351,2025-03-26,3,Mar,1,2025,CUST6828,Customer_222,50,Middle Age (45-54),0,Male,Bengaluru,0,Chair,Furniture,3,42538.14,Luxury,127614.42,Premium (>100K),0
+ORD100352,2025-02-24,2,Feb,1,2025,CUST1170,Customer_67,37,Adult (35-44),0,Male,Mumbai,0,Mobile,Electronics,4,25840.34,Premium,103361.36,Premium (>100K),0
+ORD100353,2025-02-13,2,Feb,1,2025,CUST3075,Customer_249,55,Senior (55+),0,Male,Bengaluru,0,Laptop,Electronics,1,8162.84,Mid-Range,8162.84,Low (<10K),0
+ORD100354,2025-11-08,11,Nov,4,2025,CUST7104,Customer_498,34,Young Adult (25-34),0,Male,Mumbai,0,Chair,Furniture,5,49012.25,Luxury,245061.25,Premium (>100K),1
+ORD100355,2025-10-20,10,Oct,4,2025,CUST3265,Customer_256,29,Young Adult (25-34),0,Male,Gaya,0,Rice,Grocery,5,19538.67,Mid-Range,97693.35,High (50K-100K),0
+ORD100356,2025-08-17,8,Aug,3,2025,CUST4601,Customer_82,55,Senior (55+),0,Female,Hyderabad,0,Book,Education,1,5053.68,Mid-Range,5053.68,Low (<10K),0
+ORD100357,2025-07-15,7,Jul,3,2025,CUST5743,Customer_248,28,Young Adult (25-34),0,Male,Gaya,0,Laptop,Electronics,6,14400.18,Mid-Range,86401.08,High (50K-100K),0
+ORD100358,2025-08-11,8,Aug,3,2025,CUST8871,Customer_345,43,Adult (35-44),0,Female,Kolkata,0,Chair,Furniture,4,28464.26,Premium,113857.04,Premium (>100K),0
+ORD100359,2025-01-26,1,Jan,1,2025,CUST3763,Customer_221,32,Young Adult (25-34),0,Female,Delhi,0,Shoes,Fashion,5,40682.5,Luxury,203412.5,Premium (>100K),0
+ORD100050,2025-02-11,2,Feb,1,2025,CUST6467,Customer_181,24,Youth (18-24),0,Female,Pune,0,Rice,Grocery,7,45480.39,Luxury,318362.73,Premium (>100K),1
+ORD100361,2025-04-26,4,Apr,2,2025,CUST7309,Customer_266,52,Middle Age (45-54),0,Female,Delhi,0,Book,Education,6,42742.96,Luxury,256457.76,Premium (>100K),1
+ORD100362,2025-10-01,10,Oct,4,2025,CUST3281,Customer_243,64,Senior (55+),0,Female,Pune,0,Laptop,Electronics,10,19010.69,Mid-Range,190106.9,Premium (>100K),0
+ORD100363,2025-04-30,4,Apr,2,2025,CUST9724,Customer_220,35,Adult (35-44),0,Male,Pune,0,Laptop,Electronics,5,31244.32,Premium,156221.6,Premium (>100K),0
+ORD100364,2025-11-16,11,Nov,4,2025,CUST5468,Customer_463,32,Young Adult (25-34),0,Male,Bengaluru,0,Laptop,Electronics,7,42733.08,Luxury,299131.56,Premium (>100K),1
+ORD100365,2025-12-30,12,Dec,4,2025,CUST7621,Customer_375,61,Senior (55+),0,Female,Gaya,0,Shoes,Fashion,1,44751.42,Luxury,44751.42,Medium (10K-50K),0
+ORD100366,2025-03-13,3,Mar,1,2025,CUST9551,Customer_230,18,Youth (18-24),0,Male,Bengaluru,0,Mobile,Electronics,10,47493.59,Luxury,474935.9,Premium (>100K),1
+ORD100367,2025-09-07,9,Sep,3,2025,CUST3023,Customer_223,43,Adult (35-44),0,Female,Gaya,0,Shoes,Fashion,8,46122.45,Luxury,368979.6,Premium (>100K),1
+ORD100368,2025-06-06,6,Jun,2,2025,CUST5318,Customer_376,61,Senior (55+),0,Male,Bengaluru,0,Shoes,Fashion,3,31028.12,Premium,93084.36,High (50K-100K),0
+ORD100369,2025-06-12,6,Jun,2,2025,CUST9900,Customer_496,26,Young Adult (25-34),0,Male,Bengaluru,0,Shoes,Fashion,2,48986.48,Luxury,97972.96,High (50K-100K),0
+ORD100370,2025-01-26,1,Jan,1,2025,CUST6142,Customer_410,37,Adult (35-44),0,Male,Patna,0,Mobile,Electronics,10,12839.38,Mid-Range,128393.8,Premium (>100K),0
+ORD100371,2025-09-25,9,Sep,3,2025,CUST8318,Customer_189,29,Young Adult (25-34),0,Female,Kolkata,0,Mobile,Electronics,1,6050.27,Mid-Range,6050.27,Low (<10K),0
+ORD100372,2025-06-15,6,Jun,2,2025,CUST9485,Customer_43,57,Senior (55+),0,Male,Mumbai,0,Mobile,Electronics,2,42518.8,Luxury,85037.6,High (50K-100K),0
+ORD100373,2025-06-04,6,Jun,2,2025,CUST9022,Customer_131,49,Middle Age (45-54),0,Female,Mumbai,0,Rice,Grocery,4,22806.21,Premium,91224.84,High (50K-100K),0
+ORD100374,2025-01-18,1,Jan,1,2025,CUST4041,Customer_433,32,Young Adult (25-34),0,Female,Bengaluru,0,Laptop,Electronics,4,39453.46,Premium,157813.84,Premium (>100K),0
+ORD100375,2025-05-06,5,May,2,2025,CUST5835,Customer_362,20,Youth (18-24),0,Male,Unknown,1,Laptop,Electronics,2,28311.58,Premium,56623.16,High (50K-100K),0
+ORD100376,2025-02-28,2,Feb,1,2025,CUST9776,Customer_345,54,Middle Age (45-54),0,Female,Delhi,0,Rice,Grocery,3,11513.96,Mid-Range,34541.88,Medium (10K-50K),0
+ORD100377,2025-10-25,10,Oct,4,2025,CUST9292,Customer_89,33,Young Adult (25-34),0,Male,Bengaluru,0,Shoes,Fashion,8,16079.7,Mid-Range,128637.6,Premium (>100K),0
+ORD100378,2025-09-29,9,Sep,3,2025,CUST3607,Customer_266,64,Senior (55+),0,Female,Patna,0,Book,Education,5,21152.92,Premium,105764.6,Premium (>100K),0
+ORD100379,2025-04-28,4,Apr,2,2025,CUST1032,Customer_20,22,Youth (18-24),0,Female,Pune,0,Mobile,Electronics,7,20998.7,Premium,146990.9,Premium (>100K),0
+ORD100380,2025-04-04,4,Apr,2,2025,CUST6531,Customer_218,57,Senior (55+),0,Male,Kolkata,0,Rice,Grocery,6,13054.61,Mid-Range,78327.66,High (50K-100K),0
+ORD100381,2025-06-07,6,Jun,2,2025,CUST4482,Customer_139,53,Middle Age (45-54),0,Male,Pune,0,Mobile,Electronics,9,46780.58,Luxury,421025.22,Premium (>100K),1
+ORD100382,2025-10-16,10,Oct,4,2025,CUST4655,Customer_167,35,Adult (35-44),0,Male,Kolkata,0,Shoes,Fashion,7,34258.83,Premium,239811.81,Premium (>100K),1
+ORD100383,2025-08-25,8,Aug,3,2025,CUST3365,Customer_80,23,Youth (18-24),0,Male,Delhi,0,Mobile,Electronics,7,17055.84,Mid-Range,119390.88,Premium (>100K),0
+ORD100384,2025-10-15,10,Oct,4,2025,CUST1481,Customer_40,40,Adult (35-44),0,Female,Patna,0,Chair,Furniture,10,7876.48,Mid-Range,78764.8,High (50K-100K),0
+ORD100385,2025-11-24,11,Nov,4,2025,CUST2242,Customer_331,53,Middle Age (45-54),0,Female,Delhi,0,Mobile,Electronics,10,34976.79,Premium,349767.9,Premium (>100K),1
+ORD100386,2025-06-30,6,Jun,2,2025,CUST8164,Customer_156,34,Young Adult (25-34),0,Female,Delhi,0,Chair,Furniture,8,38672.34,Premium,309378.72,Premium (>100K),1
+ORD100387,2025-06-17,6,Jun,2,2025,CUST9469,Customer_426,18,Youth (18-24),0,Female,Kolkata,0,Shoes,Fashion,1,48695.59,Luxury,48695.59,Medium (10K-50K),0
+ORD100388,2025-10-04,10,Oct,4,2025,CUST3129,Customer_138,39,Adult (35-44),0,Male,Hyderabad,0,Book,Education,9,41871.43,Luxury,376842.87,Premium (>100K),1
+ORD100389,2025-08-30,8,Aug,3,2025,CUST6180,Customer_73,64,Senior (55+),0,Male,Patna,0,Mobile,Electronics,6,26179.81,Premium,157078.86,Premium (>100K),0
+ORD100390,2025-03-23,3,Mar,1,2025,CUST2671,Customer_58,52,Middle Age (45-54),0,Male,Delhi,0,Shoes,Fashion,1,23398.57,Premium,23398.57,Medium (10K-50K),0
+ORD100391,2025-03-30,3,Mar,1,2025,CUST6111,Customer_388,20,Youth (18-24),0,Male,Kolkata,0,Laptop,Electronics,5,24596.56,Premium,122982.8,Premium (>100K),0
+ORD100392,2025-08-11,8,Aug,3,2025,CUST9927,Customer_357,37,Adult (35-44),0,Female,Bengaluru,0,Shoes,Fashion,1,35804.49,Premium,35804.49,Medium (10K-50K),0
+ORD100393,2025-09-09,9,Sep,3,2025,CUST3393,Customer_175,24,Youth (18-24),0,Female,Hyderabad,0,Mobile,Electronics,3,36239.15,Premium,108717.45,Premium (>100K),0
+ORD100394,2025-11-22,11,Nov,4,2025,CUST5569,Customer_188,27,Young Adult (25-34),0,Female,Pune,0,Shoes,Fashion,5,21143.07,Premium,105715.35,Premium (>100K),0
+ORD100395,2025-04-01,4,Apr,2,2025,CUST5128,Customer_192,47,Middle Age (45-54),0,Male,Bengaluru,0,Rice,Grocery,8,30277.06,Premium,242216.48,Premium (>100K),1
+ORD100396,2025-10-26,10,Oct,4,2025,CUST8053,Customer_159,53,Middle Age (45-54),0,Female,Mumbai,0,Laptop,Electronics,4,41264.56,Luxury,165058.24,Premium (>100K),0
+ORD100397,2025-02-12,2,Feb,1,2025,CUST3345,Customer_202,35,Adult (35-44),0,Female,Gaya,0,Book,Education,5,11761.9,Mid-Range,58809.5,High (50K-100K),0
+ORD100398,2025-03-07,3,Mar,1,2025,CUST6600,Customer_242,58,Senior (55+),0,Female,Bengaluru,0,Mobile,Electronics,9,48807.37,Luxury,439266.33,Premium (>100K),1
+ORD100399,2025-06-14,6,Jun,2,2025,CUST5615,Customer_56,63,Senior (55+),0,Female,Bengaluru,0,Rice,Grocery,4,1895.99,Budget,7583.96,Low (<10K),0
+ORD100400,2025-04-20,4,Apr,2,2025,CUST5102,Customer_416,41,Adult (35-44),1,Female,Hyderabad,0,Book,Education,3,26269.62,Premium,78808.86,High (50K-100K),0
+ORD100401,2025-01-13,1,Jan,1,2025,CUST6037,Customer_121,28,Young Adult (25-34),0,Male,Patna,0,Mobile,Electronics,2,1793.29,Budget,3586.58,Low (<10K),0
+ORD100402,2025-04-05,4,Apr,2,2025,CUST2137,Customer_57,40,Adult (35-44),0,Female,Mumbai,0,Shoes,Fashion,5,18223.06,Mid-Range,91115.3,High (50K-100K),0
+ORD100403,2025-02-22,2,Feb,1,2025,CUST4625,Customer_296,25,Young Adult (25-34),0,Female,Gaya,0,Book,Education,7,43850.91,Luxury,306956.37,Premium (>100K),1
+ORD100404,2025-01-10,1,Jan,1,2025,CUST4414,Customer_194,53,Middle Age (45-54),0,Female,Delhi,0,Book,Education,1,15617.29,Mid-Range,15617.29,Medium (10K-50K),0
+ORD100405,2025-04-05,4,Apr,2,2025,CUST5778,Customer_346,37,Adult (35-44),0,Male,Patna,0,Shoes,Fashion,2,36062.36,Premium,72124.72,High (50K-100K),0
+ORD100406,2025-03-21,3,Mar,1,2025,CUST1528,Customer_170,46,Middle Age (45-54),0,Male,Patna,0,Mobile,Electronics,2,24194.96,Premium,48389.92,Medium (10K-50K),0
+ORD100407,2025-06-29,6,Jun,2,2025,CUST5430,Customer_333,48,Middle Age (45-54),0,Male,Mumbai,0,Shoes,Fashion,3,46253.94,Luxury,138761.82,Premium (>100K),0
+ORD100408,2025-02-28,2,Feb,1,2025,CUST8759,Customer_20,64,Senior (55+),0,Female,Hyderabad,0,Chair,Furniture,1,22534.47,Premium,22534.47,Medium (10K-50K),0
+ORD100409,2025-01-23,1,Jan,1,2025,CUST9421,Customer_355,64,Senior (55+),0,Female,Bengaluru,0,Shoes,Fashion,5,23003.28,Premium,115016.4,Premium (>100K),0
+ORD100410,2025-07-07,7,Jul,3,2025,CUST3440,Customer_28,32,Young Adult (25-34),0,Female,Pune,0,Laptop,Electronics,5,6619.66,Mid-Range,33098.3,Medium (10K-50K),0
+ORD100411,2025-07-11,7,Jul,3,2025,CUST6631,Customer_141,58,Senior (55+),0,Male,Kolkata,0,Book,Education,4,7231.17,Mid-Range,28924.68,Medium (10K-50K),0
+ORD100412,2025-12-16,12,Dec,4,2025,CUST9089,Customer_177,24,Youth (18-24),0,Male,Patna,0,Book,Education,10,14441.39,Mid-Range,144413.9,Premium (>100K),0
+ORD100413,2025-12-03,12,Dec,4,2025,CUST4703,Customer_394,58,Senior (55+),0,Male,Patna,0,Laptop,Electronics,4,39636.15,Premium,158544.6,Premium (>100K),0
+ORD100414,2025-07-18,7,Jul,3,2025,CUST4598,Customer_96,33,Young Adult (25-34),0,Female,Patna,0,Shoes,Fashion,10,6633.6,Mid-Range,66336.0,High (50K-100K),0
+ORD100415,2025-01-16,1,Jan,1,2025,CUST3277,Customer_148,46,Middle Age (45-54),0,Female,Gaya,0,Mobile,Electronics,6,31722.52,Premium,190335.12,Premium (>100K),0
+ORD100416,2025-06-30,6,Jun,2,2025,CUST5932,Customer_183,62,Senior (55+),0,Female,Gaya,0,Rice,Grocery,3,24990.09,Premium,74970.27,High (50K-100K),0
+ORD100417,2025-03-25,3,Mar,1,2025,CUST7628,Customer_120,56,Senior (55+),0,Male,Bengaluru,0,Chair,Furniture,6,26716.59,Premium,160299.54,Premium (>100K),0
+ORD100418,2025-06-04,6,Jun,2,2025,CUST9942,Customer_466,29,Young Adult (25-34),0,Female,Kolkata,0,Mobile,Electronics,8,28813.93,Premium,230511.44,Premium (>100K),1
+ORD100419,2025-08-21,8,Aug,3,2025,CUST6436,Customer_288,52,Middle Age (45-54),0,Male,Bengaluru,0,Shoes,Fashion,2,2209.43,Budget,4418.86,Low (<10K),0
+ORD100420,2025-05-12,5,May,2,2025,CUST2231,Customer_38,51,Middle Age (45-54),0,Male,Delhi,0,Mobile,Electronics,2,572.39,Budget,1144.78,Low (<10K),0
+ORD100421,2025-10-04,10,Oct,4,2025,CUST2956,Customer_177,39,Adult (35-44),0,Male,Patna,0,Chair,Furniture,5,26522.29,Premium,132611.45,Premium (>100K),0
+ORD100422,2025-12-23,12,Dec,4,2025,CUST1764,Customer_47,24,Youth (18-24),0,Male,Hyderabad,0,Laptop,Electronics,2,25875.53,Premium,51751.06,High (50K-100K),0
+ORD100423,2025-04-03,4,Apr,2,2025,CUST9649,Customer_322,58,Senior (55+),0,Male,Gaya,0,Mobile,Electronics,9,37176.15,Premium,334585.35,Premium (>100K),1
+ORD100424,2025-10-03,10,Oct,4,2025,CUST6655,Customer_192,31,Young Adult (25-34),0,Female,Pune,0,Laptop,Electronics,10,315.67,Budget,3156.7,Low (<10K),0
+ORD100425,2025-02-28,2,Feb,1,2025,CUST4284,Customer_270,46,Middle Age (45-54),0,Male,Patna,0,Mobile,Electronics,1,30640.69,Premium,30640.69,Medium (10K-50K),0
+ORD100426,2025-06-21,6,Jun,2,2025,CUST4269,Customer_268,65,Senior (55+),0,Female,Gaya,0,Laptop,Electronics,8,23432.88,Premium,187463.04,Premium (>100K),0
+ORD100427,2025-05-31,5,May,2,2025,CUST1253,Customer_334,32,Young Adult (25-34),0,Female,Gaya,0,Laptop,Electronics,3,29297.53,Premium,87892.59,High (50K-100K),0
+ORD100428,2025-02-14,2,Feb,1,2025,CUST9754,Customer_304,19,Youth (18-24),0,Male,Delhi,0,Chair,Furniture,6,33928.27,Premium,203569.62,Premium (>100K),0
+ORD100429,2025-08-08,8,Aug,3,2025,CUST2697,Customer_155,49,Middle Age (45-54),0,Male,Hyderabad,0,Book,Education,6,13857.45,Mid-Range,83144.7,High (50K-100K),0
+ORD100430,2025-10-24,10,Oct,4,2025,CUST9209,Customer_233,21,Youth (18-24),0,Female,Mumbai,0,Laptop,Electronics,9,29804.26,Premium,268238.34,Premium (>100K),1
+ORD100431,2025-07-21,7,Jul,3,2025,CUST4215,Customer_103,28,Young Adult (25-34),0,Male,Delhi,0,Shoes,Fashion,9,12279.11,Mid-Range,110511.99,Premium (>100K),0
+ORD100432,2025-02-04,2,Feb,1,2025,CUST2935,Customer_26,28,Young Adult (25-34),0,Male,Delhi,0,Mobile,Electronics,6,5060.75,Mid-Range,30364.5,Medium (10K-50K),0
+ORD100433,2025-05-11,5,May,2,2025,CUST9381,Customer_352,45,Middle Age (45-54),0,Male,Kolkata,0,Laptop,Electronics,2,42427.93,Luxury,84855.86,High (50K-100K),0
+ORD100434,2025-06-10,6,Jun,2,2025,CUST4982,Customer_370,33,Young Adult (25-34),0,Male,Delhi,0,Mobile,Electronics,10,43997.22,Luxury,439972.2,Premium (>100K),1
+ORD100435,2025-01-05,1,Jan,1,2025,CUST4849,Customer_209,28,Young Adult (25-34),0,Male,Patna,0,Rice,Grocery,1,28812.06,Premium,28812.06,Medium (10K-50K),0
+ORD100436,2025-05-28,5,May,2,2025,CUST3418,Customer_499,33,Young Adult (25-34),0,Female,Gaya,0,Mobile,Electronics,1,1229.02,Budget,1229.02,Low (<10K),0
+ORD100437,2025-08-01,8,Aug,3,2025,CUST3459,Customer_320,19,Youth (18-24),0,Male,Pune,0,Mobile,Electronics,3,29528.77,Premium,88586.31,High (50K-100K),0
+ORD100438,2025-11-29,11,Nov,4,2025,CUST7937,Customer_158,43,Adult (35-44),0,Female,Mumbai,0,Chair,Furniture,9,24864.11,Premium,223776.99,Premium (>100K),1
+ORD100439,2025-12-13,12,Dec,4,2025,CUST8269,Customer_104,34,Young Adult (25-34),0,Female,Bengaluru,0,Book,Education,8,11693.63,Mid-Range,93549.04,High (50K-100K),0
+ORD100440,2025-05-26,5,May,2,2025,CUST9209,Customer_173,49,Middle Age (45-54),0,Female,Gaya,0,Shoes,Fashion,2,5988.17,Mid-Range,11976.34,Medium (10K-50K),0
+ORD100441,2025-01-22,1,Jan,1,2025,CUST9619,Customer_491,30,Young Adult (25-34),0,Male,Pune,0,Mobile,Electronics,1,3839.04,Budget,3839.04,Low (<10K),0
+ORD100442,2025-08-30,8,Aug,3,2025,CUST6887,Customer_423,21,Youth (18-24),0,Male,Delhi,0,Chair,Furniture,5,3146.73,Budget,15733.65,Medium (10K-50K),0
+ORD100443,2025-07-24,7,Jul,3,2025,CUST8515,Customer_445,22,Youth (18-24),0,Male,Mumbai,0,Chair,Furniture,7,33771.26,Premium,236398.82,Premium (>100K),1
+ORD100444,2025-10-01,10,Oct,4,2025,CUST9942,Customer_227,47,Middle Age (45-54),0,Male,Delhi,0,Mobile,Electronics,3,28342.81,Premium,85028.43,High (50K-100K),0
+ORD100445,2025-06-16,6,Jun,2,2025,CUST1256,Customer_279,34,Young Adult (25-34),0,Male,Kolkata,0,Mobile,Electronics,5,48457.94,Luxury,242289.7,Premium (>100K),1
+ORD100446,2025-02-23,2,Feb,1,2025,CUST1841,Customer_129,45,Middle Age (45-54),0,Male,Kolkata,0,Book,Education,2,41096.75,Luxury,82193.5,High (50K-100K),0
+ORD100447,2025-02-28,2,Feb,1,2025,CUST2777,Customer_417,49,Middle Age (45-54),0,Male,Gaya,0,Mobile,Electronics,9,19415.21,Mid-Range,174736.89,Premium (>100K),0
+ORD100448,2025-02-08,2,Feb,1,2025,CUST2031,Customer_309,45,Middle Age (45-54),0,Female,Gaya,0,Shoes,Fashion,4,8654.13,Mid-Range,34616.52,Medium (10K-50K),0
+ORD100449,2025-02-02,2,Feb,1,2025,CUST9219,Customer_132,30,Young Adult (25-34),0,Female,Gaya,0,Laptop,Electronics,5,26337.15,Premium,131685.75,Premium (>100K),0
+ORD100450,2025-02-13,2,Feb,1,2025,CUST6714,Customer_31,41,Adult (35-44),1,Female,Unknown,1,Book,Education,10,43946.96,Luxury,439469.6,Premium (>100K),1
+ORD100451,2025-02-28,2,Feb,1,2025,CUST3773,Customer_181,27,Young Adult (25-34),0,Male,Patna,0,Chair,Furniture,8,30576.0,Premium,244608.0,Premium (>100K),1
+ORD100452,2025-01-22,1,Jan,1,2025,CUST5766,Customer_85,27,Young Adult (25-34),0,Male,Gaya,0,Shoes,Fashion,7,32289.77,Premium,226028.39,Premium (>100K),1
+ORD100453,2025-08-30,8,Aug,3,2025,CUST1189,Customer_490,39,Adult (35-44),0,Female,Pune,0,Shoes,Fashion,2,18153.87,Mid-Range,36307.74,Medium (10K-50K),0
+ORD100454,2025-09-15,9,Sep,3,2025,CUST4756,Customer_104,57,Senior (55+),0,Female,Delhi,0,Laptop,Electronics,1,5815.69,Mid-Range,5815.69,Low (<10K),0
+ORD100455,2025-08-10,8,Aug,3,2025,CUST9125,Customer_19,21,Youth (18-24),0,Female,Mumbai,0,Chair,Furniture,1,47927.36,Luxury,47927.36,Medium (10K-50K),0
+ORD100456,2025-04-16,4,Apr,2,2025,CUST6806,Customer_316,46,Middle Age (45-54),0,Male,Pune,0,Laptop,Electronics,8,30816.21,Premium,246529.68,Premium (>100K),1
+ORD100457,2025-02-17,2,Feb,1,2025,CUST9543,Customer_448,45,Middle Age (45-54),0,Female,Bengaluru,0,Chair,Furniture,2,45809.09,Luxury,91618.18,High (50K-100K),0
+ORD100458,2025-03-20,3,Mar,1,2025,CUST6136,Customer_328,22,Youth (18-24),0,Male,Hyderabad,0,Chair,Furniture,10,7127.33,Mid-Range,71273.3,High (50K-100K),0
+ORD100459,2025-04-28,4,Apr,2,2025,CUST9131,Customer_249,38,Adult (35-44),0,Female,Delhi,0,Book,Education,9,41434.83,Luxury,372913.47,Premium (>100K),1
+ORD100460,2025-04-17,4,Apr,2,2025,CUST4317,Customer_498,50,Middle Age (45-54),0,Female,Delhi,0,Book,Education,4,36242.41,Premium,144969.64,Premium (>100K),0
+ORD100461,2025-07-11,7,Jul,3,2025,CUST5702,Customer_381,48,Middle Age (45-54),0,Female,Pune,0,Book,Education,10,13908.48,Mid-Range,139084.8,Premium (>100K),0
+ORD100462,2025-03-22,3,Mar,1,2025,CUST9379,Customer_263,38,Adult (35-44),0,Female,Kolkata,0,Laptop,Electronics,1,9009.36,Mid-Range,9009.36,Low (<10K),0
+ORD100463,2025-04-25,4,Apr,2,2025,CUST7664,Customer_376,43,Adult (35-44),0,Female,Delhi,0,Shoes,Fashion,6,36021.08,Premium,216126.48,Premium (>100K),1
+ORD100464,2025-09-17,9,Sep,3,2025,CUST1710,Customer_355,46,Middle Age (45-54),0,Female,Hyderabad,0,Book,Education,10,44045.66,Luxury,440456.6,Premium (>100K),1
+ORD100465,2025-07-30,7,Jul,3,2025,CUST2680,Customer_90,65,Senior (55+),0,Female,Patna,0,Book,Education,3,41596.85,Luxury,124790.55,Premium (>100K),0
+ORD100466,2025-08-25,8,Aug,3,2025,CUST6783,Customer_7,30,Young Adult (25-34),0,Male,Kolkata,0,Book,Education,9,21020.37,Premium,189183.33,Premium (>100K),0
+ORD100467,2025-05-27,5,May,2,2025,CUST8039,Customer_391,55,Senior (55+),0,Female,Kolkata,0,Book,Education,6,28483.33,Premium,170899.98,Premium (>100K),0
+ORD100468,2025-12-23,12,Dec,4,2025,CUST7564,Customer_478,20,Youth (18-24),0,Female,Patna,0,Book,Education,8,22060.38,Premium,176483.04,Premium (>100K),0
+ORD100469,2025-04-15,4,Apr,2,2025,CUST8899,Customer_482,30,Young Adult (25-34),0,Male,Delhi,0,Mobile,Electronics,9,17074.46,Mid-Range,153670.14,Premium (>100K),0
+ORD100470,2025-05-05,5,May,2,2025,CUST1453,Customer_60,51,Middle Age (45-54),0,Male,Gaya,0,Shoes,Fashion,6,7136.1,Mid-Range,42816.6,Medium (10K-50K),0
+ORD100471,2025-11-18,11,Nov,4,2025,CUST5363,Customer_423,56,Senior (55+),0,Male,Delhi,0,Rice,Grocery,4,33964.14,Premium,135856.56,Premium (>100K),0
+ORD100472,2025-03-19,3,Mar,1,2025,CUST8325,Customer_16,62,Senior (55+),0,Female,Bengaluru,0,Chair,Furniture,7,46331.16,Luxury,324318.12,Premium (>100K),1
+ORD100473,2025-02-23,2,Feb,1,2025,CUST7374,Customer_382,21,Youth (18-24),0,Male,Mumbai,0,Rice,Grocery,10,27530.02,Premium,275300.2,Premium (>100K),1
+ORD100474,2025-12-08,12,Dec,4,2025,CUST3741,Customer_461,57,Senior (55+),0,Female,Mumbai,0,Laptop,Electronics,2,24291.74,Premium,48583.48,Medium (10K-50K),0
+ORD100475,2025-07-24,7,Jul,3,2025,CUST4758,Customer_372,63,Senior (55+),0,Male,Pune,0,Laptop,Electronics,5,13257.79,Mid-Range,66288.95,High (50K-100K),0
+ORD100476,2025-08-22,8,Aug,3,2025,CUST1940,Customer_40,48,Middle Age (45-54),0,Male,Gaya,0,Shoes,Fashion,10,16360.67,Mid-Range,163606.7,Premium (>100K),0
+ORD100477,2025-05-27,5,May,2,2025,CUST3024,Customer_332,22,Youth (18-24),0,Female,Patna,0,Laptop,Electronics,6,40480.73,Luxury,242884.38,Premium (>100K),1
+ORD100478,2025-10-09,10,Oct,4,2025,CUST7981,Customer_196,46,Middle Age (45-54),0,Male,Mumbai,0,Chair,Furniture,2,747.57,Budget,1495.14,Low (<10K),0
+ORD100479,2025-08-22,8,Aug,3,2025,CUST9259,Customer_276,30,Young Adult (25-34),0,Male,Hyderabad,0,Laptop,Electronics,2,35420.46,Premium,70840.92,High (50K-100K),0
+ORD100050,2025-11-22,11,Nov,4,2025,CUST8225,Customer_468,64,Senior (55+),0,Male,Bengaluru,0,Rice,Grocery,8,38957.59,Premium,311660.72,Premium (>100K),1
+ORD100481,2025-08-26,8,Aug,3,2025,CUST4966,Customer_367,47,Middle Age (45-54),0,Female,Bengaluru,0,Chair,Furniture,3,2762.18,Budget,8286.54,Low (<10K),0
+ORD100482,2025-01-07,1,Jan,1,2025,CUST2632,Customer_321,56,Senior (55+),0,Male,Kolkata,0,Laptop,Electronics,2,33800.83,Premium,67601.66,High (50K-100K),0
+ORD100483,2025-02-16,2,Feb,1,2025,CUST3723,Customer_208,52,Middle Age (45-54),0,Male,Kolkata,0,Laptop,Electronics,4,4113.4,Budget,16453.6,Medium (10K-50K),0
+ORD100484,2025-06-24,6,Jun,2,2025,CUST8322,Customer_429,28,Young Adult (25-34),0,Male,Hyderabad,0,Chair,Furniture,10,24297.48,Premium,242974.8,Premium (>100K),1
+ORD100485,2025-12-25,12,Dec,4,2025,CUST9464,Customer_357,39,Adult (35-44),0,Male,Gaya,0,Book,Education,9,5037.6,Mid-Range,45338.4,Medium (10K-50K),0
+ORD100486,2025-11-15,11,Nov,4,2025,CUST4264,Customer_304,26,Young Adult (25-34),0,Female,Patna,0,Mobile,Electronics,8,34803.41,Premium,278427.28,Premium (>100K),1
+ORD100487,2025-08-24,8,Aug,3,2025,CUST8691,Customer_252,27,Young Adult (25-34),0,Male,Patna,0,Shoes,Fashion,9,9123.43,Mid-Range,82110.87,High (50K-100K),0
+ORD100488,2025-02-22,2,Feb,1,2025,CUST7117,Customer_6,53,Middle Age (45-54),0,Female,Gaya,0,Chair,Furniture,6,6567.81,Mid-Range,39406.86,Medium (10K-50K),0
+ORD100489,2025-08-24,8,Aug,3,2025,CUST4167,Customer_113,41,Adult (35-44),0,Female,Kolkata,0,Mobile,Electronics,9,27766.56,Premium,249899.04,Premium (>100K),1
+ORD100490,2025-04-16,4,Apr,2,2025,CUST6969,Customer_83,41,Adult (35-44),0,Female,Hyderabad,0,Rice,Grocery,5,33535.53,Premium,167677.65,Premium (>100K),0
+ORD100491,2025-04-18,4,Apr,2,2025,CUST9486,Customer_19,29,Young Adult (25-34),0,Male,Hyderabad,0,Shoes,Fashion,9,48011.48,Luxury,432103.32,Premium (>100K),1
+ORD100492,2025-03-21,3,Mar,1,2025,CUST2708,Customer_57,52,Middle Age (45-54),0,Male,Delhi,0,Book,Education,9,21084.4,Premium,189759.6,Premium (>100K),0
+ORD100493,2025-12-28,12,Dec,4,2025,CUST1833,Customer_357,63,Senior (55+),0,Male,Gaya,0,Book,Education,3,37002.06,Premium,111006.18,Premium (>100K),0
+ORD100494,2025-05-29,5,May,2,2025,CUST8425,Customer_254,47,Middle Age (45-54),0,Male,Delhi,0,Laptop,Electronics,3,33382.46,Premium,100147.38,Premium (>100K),0
+ORD100495,2025-07-28,7,Jul,3,2025,CUST3911,Customer_304,26,Young Adult (25-34),0,Female,Gaya,0,Shoes,Fashion,5,16321.45,Mid-Range,81607.25,High (50K-100K),0
+ORD100496,2025-05-29,5,May,2,2025,CUST2812,Customer_249,55,Senior (55+),0,Male,Gaya,0,Chair,Furniture,1,767.61,Budget,767.61,Low (<10K),0
+ORD100497,2025-04-07,4,Apr,2,2025,CUST8000,Customer_275,51,Middle Age (45-54),0,Male,Kolkata,0,Rice,Grocery,8,18862.36,Mid-Range,150898.88,Premium (>100K),0
+ORD100498,2025-12-31,12,Dec,4,2025,CUST6862,Customer_257,45,Middle Age (45-54),0,Female,Patna,0,Chair,Furniture,2,47693.33,Luxury,95386.66,High (50K-100K),0
+ORD100499,2025-08-24,8,Aug,3,2025,CUST1616,Customer_288,44,Adult (35-44),0,Female,Delhi,0,Mobile,Electronics,3,33234.99,Premium,99704.97,High (50K-100K),0
+ORD100500,2025-06-26,6,Jun,2,2025,CUST2835,Customer_468,41,Adult (35-44),1,Male,Kolkata,0,Chair,Furniture,9,7268.14,Mid-Range,65413.26,High (50K-100K),0
+ORD100501,2025-06-18,6,Jun,2,2025,CUST7494,Customer_188,30,Young Adult (25-34),0,Female,Mumbai,0,Mobile,Electronics,10,10702.89,Mid-Range,107028.9,Premium (>100K),0
+ORD100502,2025-12-07,12,Dec,4,2025,CUST8789,Customer_4,52,Middle Age (45-54),0,Female,Delhi,0,Book,Education,2,13323.8,Mid-Range,26647.6,Medium (10K-50K),0
+ORD100503,2025-04-30,4,Apr,2,2025,CUST4457,Customer_212,31,Young Adult (25-34),0,Female,Hyderabad,0,Laptop,Electronics,4,27565.01,Premium,110260.04,Premium (>100K),0
+ORD100504,2025-07-15,7,Jul,3,2025,CUST6258,Customer_229,52,Middle Age (45-54),0,Male,Pune,0,Mobile,Electronics,1,40225.63,Luxury,40225.63,Medium (10K-50K),0
+ORD100505,2025-09-06,9,Sep,3,2025,CUST9324,Customer_58,61,Senior (55+),0,Female,Hyderabad,0,Chair,Furniture,1,12494.97,Mid-Range,12494.97,Medium (10K-50K),0
+ORD100506,2025-06-02,6,Jun,2,2025,CUST2027,Customer_458,32,Young Adult (25-34),0,Male,Gaya,0,Rice,Grocery,3,40440.72,Luxury,121322.16,Premium (>100K),0
+ORD100507,2025-11-06,11,Nov,4,2025,CUST9966,Customer_199,44,Adult (35-44),0,Male,Kolkata,0,Laptop,Electronics,10,25386.4,Premium,253864.0,Premium (>100K),1
+ORD100508,2025-03-08,3,Mar,1,2025,CUST3747,Customer_322,47,Middle Age (45-54),0,Female,Mumbai,0,Laptop,Electronics,3,7991.06,Mid-Range,23973.18,Medium (10K-50K),0
+ORD100509,2025-08-25,8,Aug,3,2025,CUST9303,Customer_321,44,Adult (35-44),0,Female,Kolkata,0,Mobile,Electronics,9,41886.87,Luxury,376981.83,Premium (>100K),1
+ORD100510,2025-04-21,4,Apr,2,2025,CUST9282,Customer_322,58,Senior (55+),0,Female,Mumbai,0,Laptop,Electronics,10,7062.57,Mid-Range,70625.7,High (50K-100K),0
+ORD100511,2025-10-22,10,Oct,4,2025,CUST1565,Customer_353,27,Young Adult (25-34),0,Female,Delhi,0,Book,Education,10,8028.98,Mid-Range,80289.8,High (50K-100K),0
+ORD100512,2025-10-29,10,Oct,4,2025,CUST6704,Customer_335,24,Youth (18-24),0,Female,Mumbai,0,Chair,Furniture,7,49735.32,Luxury,348147.24,Premium (>100K),1
+ORD100513,2025-10-24,10,Oct,4,2025,CUST8023,Customer_118,50,Middle Age (45-54),0,Female,Mumbai,0,Shoes,Fashion,4,25461.32,Premium,101845.28,Premium (>100K),0
+ORD100514,2025-08-09,8,Aug,3,2025,CUST6860,Customer_168,30,Young Adult (25-34),0,Male,Bengaluru,0,Laptop,Electronics,1,30210.72,Premium,30210.72,Medium (10K-50K),0
+ORD100515,2025-02-12,2,Feb,1,2025,CUST2661,Customer_370,41,Adult (35-44),0,Male,Delhi,0,Mobile,Electronics,6,42150.74,Luxury,252904.44,Premium (>100K),1
+ORD100516,2025-05-12,5,May,2,2025,CUST1316,Customer_3,37,Adult (35-44),0,Female,Delhi,0,Mobile,Electronics,1,16249.69,Mid-Range,16249.69,Medium (10K-50K),0
+ORD100517,2025-05-09,5,May,2,2025,CUST7283,Customer_262,34,Young Adult (25-34),0,Male,Mumbai,0,Shoes,Fashion,6,16403.01,Mid-Range,98418.06,High (50K-100K),0
+ORD100518,2025-12-16,12,Dec,4,2025,CUST3089,Customer_339,35,Adult (35-44),0,Female,Kolkata,0,Laptop,Electronics,7,19933.44,Mid-Range,139534.08,Premium (>100K),0
+ORD100519,2025-12-19,12,Dec,4,2025,CUST8947,Customer_375,65,Senior (55+),0,Female,Patna,0,Rice,Grocery,3,48879.87,Luxury,146639.61,Premium (>100K),0
+ORD100520,2025-11-09,11,Nov,4,2025,CUST9042,Customer_354,31,Young Adult (25-34),0,Female,Hyderabad,0,Chair,Furniture,2,32458.06,Premium,64916.12,High (50K-100K),0
+ORD100521,2025-10-23,10,Oct,4,2025,CUST8907,Customer_51,47,Middle Age (45-54),0,Male,Hyderabad,0,Rice,Grocery,9,32104.55,Premium,288940.95,Premium (>100K),1
+ORD100522,2025-04-24,4,Apr,2,2025,CUST6260,Customer_455,37,Adult (35-44),0,Male,Gaya,0,Laptop,Electronics,3,35318.2,Premium,105954.6,Premium (>100K),0
+ORD100523,2025-07-05,7,Jul,3,2025,CUST9055,Customer_359,62,Senior (55+),0,Male,Gaya,0,Mobile,Electronics,1,47870.04,Luxury,47870.04,Medium (10K-50K),0
+ORD100524,2025-02-10,2,Feb,1,2025,CUST3778,Customer_96,39,Adult (35-44),0,Female,Bengaluru,0,Shoes,Fashion,1,47848.0,Luxury,47848.0,Medium (10K-50K),0
+ORD100525,2025-12-31,12,Dec,4,2025,CUST1090,Customer_316,45,Middle Age (45-54),0,Female,Unknown,1,Shoes,Fashion,7,751.97,Budget,5263.79,Low (<10K),0
+ORD100526,2025-02-14,2,Feb,1,2025,CUST6706,Customer_215,54,Middle Age (45-54),0,Male,Mumbai,0,Mobile,Electronics,2,22666.98,Premium,45333.96,Medium (10K-50K),0
+ORD100527,2025-03-27,3,Mar,1,2025,CUST8200,Customer_147,22,Youth (18-24),0,Female,Patna,0,Mobile,Electronics,8,12225.23,Mid-Range,97801.84,High (50K-100K),0
+ORD100528,2025-07-29,7,Jul,3,2025,CUST5010,Customer_46,41,Adult (35-44),0,Female,Pune,0,Rice,Grocery,7,17760.62,Mid-Range,124324.34,Premium (>100K),0
+ORD100529,2025-09-08,9,Sep,3,2025,CUST5233,Customer_108,26,Young Adult (25-34),0,Male,Mumbai,0,Book,Education,6,8151.02,Mid-Range,48906.12,Medium (10K-50K),0
+ORD100530,2025-12-18,12,Dec,4,2025,CUST4089,Customer_79,42,Adult (35-44),0,Male,Gaya,0,Shoes,Fashion,9,12514.53,Mid-Range,112630.77,Premium (>100K),0
+ORD100531,2025-05-15,5,May,2,2025,CUST7568,Customer_12,65,Senior (55+),0,Male,Gaya,0,Rice,Grocery,1,40250.63,Luxury,40250.63,Medium (10K-50K),0
+ORD100532,2025-09-20,9,Sep,3,2025,CUST3835,Customer_256,45,Middle Age (45-54),0,Male,Delhi,0,Book,Education,3,48031.9,Luxury,144095.7,Premium (>100K),0
+ORD100533,2025-06-08,6,Jun,2,2025,CUST1124,Customer_360,18,Youth (18-24),0,Female,Patna,0,Rice,Grocery,8,45296.32,Luxury,362370.56,Premium (>100K),1
+ORD100534,2025-07-16,7,Jul,3,2025,CUST8700,Customer_233,35,Adult (35-44),0,Female,Mumbai,0,Mobile,Electronics,5,25036.53,Premium,125182.65,Premium (>100K),0
+ORD100535,2025-04-05,4,Apr,2,2025,CUST2742,Customer_216,22,Youth (18-24),0,Female,Delhi,0,Rice,Grocery,5,21466.01,Premium,107330.05,Premium (>100K),0
+ORD100536,2025-12-14,12,Dec,4,2025,CUST6394,Customer_338,57,Senior (55+),0,Female,Bengaluru,0,Rice,Grocery,2,28506.81,Premium,57013.62,High (50K-100K),0
+ORD100537,2025-01-30,1,Jan,1,2025,CUST9469,Customer_154,37,Adult (35-44),0,Female,Mumbai,0,Chair,Furniture,6,30698.79,Premium,184192.74,Premium (>100K),0
+ORD100538,2025-08-09,8,Aug,3,2025,CUST5133,Customer_86,56,Senior (55+),0,Female,Pune,0,Laptop,Electronics,6,3230.47,Budget,19382.82,Medium (10K-50K),0
+ORD100539,2025-10-17,10,Oct,4,2025,CUST5535,Customer_146,28,Young Adult (25-34),0,Male,Gaya,0,Rice,Grocery,6,13606.65,Mid-Range,81639.9,High (50K-100K),0
+ORD100540,2025-06-12,6,Jun,2,2025,CUST1419,Customer_226,28,Young Adult (25-34),0,Male,Mumbai,0,Rice,Grocery,6,9146.39,Mid-Range,54878.34,High (50K-100K),0
+ORD100541,2025-11-17,11,Nov,4,2025,CUST3972,Customer_336,20,Youth (18-24),0,Male,Gaya,0,Rice,Grocery,9,26764.87,Premium,240883.83,Premium (>100K),1
+ORD100542,2025-09-16,9,Sep,3,2025,CUST2515,Customer_74,26,Young Adult (25-34),0,Female,Patna,0,Shoes,Fashion,7,6887.98,Mid-Range,48215.86,Medium (10K-50K),0
+ORD100543,2025-06-30,6,Jun,2,2025,CUST2394,Customer_293,27,Young Adult (25-34),0,Male,Patna,0,Rice,Grocery,6,49889.13,Luxury,299334.78,Premium (>100K),1
+ORD100544,2025-11-21,11,Nov,4,2025,CUST7033,Customer_359,33,Young Adult (25-34),0,Male,Gaya,0,Laptop,Electronics,4,39050.88,Premium,156203.52,Premium (>100K),0
+ORD100545,2025-02-19,2,Feb,1,2025,CUST7824,Customer_21,20,Youth (18-24),0,Male,Pune,0,Rice,Grocery,1,14634.25,Mid-Range,14634.25,Medium (10K-50K),0
+ORD100546,2025-02-24,2,Feb,1,2025,CUST2039,Customer_32,31,Young Adult (25-34),0,Male,Mumbai,0,Mobile,Electronics,7,33006.89,Premium,231048.23,Premium (>100K),1
+ORD100547,2025-12-25,12,Dec,4,2025,CUST4569,Customer_238,38,Adult (35-44),0,Male,Patna,0,Laptop,Electronics,9,46663.92,Luxury,419975.28,Premium (>100K),1
+ORD100548,2025-12-10,12,Dec,4,2025,CUST7568,Customer_212,37,Adult (35-44),0,Female,Pune,0,Shoes,Fashion,9,3626.27,Budget,32636.43,Medium (10K-50K),0
+ORD100549,2025-05-31,5,May,2,2025,CUST1780,Customer_250,64,Senior (55+),0,Male,Hyderabad,0,Book,Education,8,13184.14,Mid-Range,105473.12,Premium (>100K),0
+ORD100550,2025-03-27,3,Mar,1,2025,CUST5244,Customer_44,41,Adult (35-44),1,Male,Pune,0,Rice,Grocery,5,41509.54,Luxury,207547.7,Premium (>100K),1
+ORD100551,2025-09-26,9,Sep,3,2025,CUST7188,Customer_180,37,Adult (35-44),0,Male,Bengaluru,0,Laptop,Electronics,2,27044.74,Premium,54089.48,High (50K-100K),0
+ORD100552,2025-06-08,6,Jun,2,2025,CUST7042,Customer_137,60,Senior (55+),0,Male,Kolkata,0,Book,Education,2,35113.98,Premium,70227.96,High (50K-100K),0
+ORD100553,2025-12-25,12,Dec,4,2025,CUST4646,Customer_365,36,Adult (35-44),0,Female,Bengaluru,0,Rice,Grocery,5,38032.02,Premium,190160.1,Premium (>100K),0
+ORD100554,2025-07-03,7,Jul,3,2025,CUST3623,Customer_1,35,Adult (35-44),0,Male,Mumbai,0,Mobile,Electronics,9,37614.58,Premium,338531.22,Premium (>100K),1
+ORD100555,2025-01-28,1,Jan,1,2025,CUST1399,Customer_431,60,Senior (55+),0,Male,Gaya,0,Book,Education,4,18505.56,Mid-Range,74022.24,High (50K-100K),0
+ORD100556,2025-12-09,12,Dec,4,2025,CUST2515,Customer_219,21,Youth (18-24),0,Male,Hyderabad,0,Mobile,Electronics,6,21017.46,Premium,126104.76,Premium (>100K),0
+ORD100557,2025-03-05,3,Mar,1,2025,CUST7285,Customer_493,18,Youth (18-24),0,Female,Hyderabad,0,Book,Education,8,1204.93,Budget,9639.44,Low (<10K),0
+ORD100558,2025-10-02,10,Oct,4,2025,CUST1401,Customer_151,35,Adult (35-44),0,Male,Delhi,0,Rice,Grocery,7,36390.58,Premium,254734.06,Premium (>100K),1
+ORD100559,2025-05-09,5,May,2,2025,CUST9458,Customer_25,22,Youth (18-24),0,Male,Delhi,0,Mobile,Electronics,2,17302.3,Mid-Range,34604.6,Medium (10K-50K),0
+ORD100560,2025-10-22,10,Oct,4,2025,CUST9612,Customer_463,21,Youth (18-24),0,Male,Kolkata,0,Mobile,Electronics,10,6613.42,Mid-Range,66134.2,High (50K-100K),0
+ORD100561,2025-01-11,1,Jan,1,2025,CUST2520,Customer_93,34,Young Adult (25-34),0,Female,Kolkata,0,Mobile,Electronics,5,28280.37,Premium,141401.85,Premium (>100K),0
+ORD100562,2025-09-07,9,Sep,3,2025,CUST3001,Customer_327,56,Senior (55+),0,Female,Delhi,0,Book,Education,1,6150.86,Mid-Range,6150.86,Low (<10K),0
+ORD100563,2025-12-29,12,Dec,4,2025,CUST7491,Customer_139,46,Middle Age (45-54),0,Female,Bengaluru,0,Rice,Grocery,4,26924.41,Premium,107697.64,Premium (>100K),0
+ORD100564,2025-03-16,3,Mar,1,2025,CUST3473,Customer_20,56,Senior (55+),0,Male,Hyderabad,0,Book,Education,3,6301.32,Mid-Range,18903.96,Medium (10K-50K),0
+ORD100565,2025-10-12,10,Oct,4,2025,CUST6748,Customer_2,40,Adult (35-44),0,Female,Patna,0,Book,Education,10,39690.68,Premium,396906.8,Premium (>100K),1
+ORD100566,2025-10-23,10,Oct,4,2025,CUST4722,Customer_390,63,Senior (55+),0,Male,Bengaluru,0,Chair,Furniture,6,36327.94,Premium,217967.64,Premium (>100K),1
+ORD100567,2025-01-20,1,Jan,1,2025,CUST5431,Customer_396,60,Senior (55+),0,Female,Mumbai,0,Mobile,Electronics,10,21547.89,Premium,215478.9,Premium (>100K),1
+ORD100568,2025-04-13,4,Apr,2,2025,CUST3316,Customer_458,41,Adult (35-44),0,Female,Patna,0,Book,Education,8,32749.76,Premium,261998.08,Premium (>100K),1
+ORD100569,2025-03-17,3,Mar,1,2025,CUST9510,Customer_345,21,Youth (18-24),0,Female,Kolkata,0,Chair,Furniture,10,43251.3,Luxury,432513.0,Premium (>100K),1
+ORD100570,2025-03-08,3,Mar,1,2025,CUST9273,Customer_162,32,Young Adult (25-34),0,Female,Hyderabad,0,Chair,Furniture,3,47748.45,Luxury,143245.35,Premium (>100K),0
+ORD100571,2025-12-22,12,Dec,4,2025,CUST5206,Customer_327,52,Middle Age (45-54),0,Female,Patna,0,Book,Education,4,16276.94,Mid-Range,65107.76,High (50K-100K),0
+ORD100572,2025-05-10,5,May,2,2025,CUST3820,Customer_312,48,Middle Age (45-54),0,Female,Delhi,0,Rice,Grocery,9,11122.7,Mid-Range,100104.3,Premium (>100K),0
+ORD100573,2025-01-09,1,Jan,1,2025,CUST5791,Customer_113,62,Senior (55+),0,Male,Patna,0,Shoes,Fashion,2,39005.27,Premium,78010.54,High (50K-100K),0
+ORD100574,2026-01-01,1,Jan,1,2026,CUST2343,Customer_39,28,Young Adult (25-34),0,Male,Patna,0,Mobile,Electronics,6,16346.82,Mid-Range,98080.92,High (50K-100K),0
+ORD100575,2025-09-20,9,Sep,3,2025,CUST6654,Customer_66,38,Adult (35-44),0,Female,Pune,0,Mobile,Electronics,4,3859.9,Budget,15439.6,Medium (10K-50K),0
+ORD100576,2025-05-16,5,May,2,2025,CUST8820,Customer_339,39,Adult (35-44),0,Female,Kolkata,0,Laptop,Electronics,6,49058.94,Luxury,294353.64,Premium (>100K),1
+ORD100577,2025-06-18,6,Jun,2,2025,CUST9181,Customer_122,24,Youth (18-24),0,Female,Patna,0,Mobile,Electronics,7,413.2,Budget,2892.4,Low (<10K),0
+ORD100578,2025-03-09,3,Mar,1,2025,CUST8098,Customer_337,26,Young Adult (25-34),0,Female,Patna,0,Shoes,Fashion,5,21555.12,Premium,107775.6,Premium (>100K),0
+ORD100579,2025-04-19,4,Apr,2,2025,CUST6006,Customer_344,38,Adult (35-44),0,Male,Delhi,0,Chair,Furniture,5,37214.58,Premium,186072.9,Premium (>100K),0
+ORD100580,2025-06-20,6,Jun,2,2025,CUST1094,Customer_91,31,Young Adult (25-34),0,Female,Patna,0,Mobile,Electronics,10,21194.59,Premium,211945.9,Premium (>100K),1
+ORD100581,2025-07-07,7,Jul,3,2025,CUST1468,Customer_266,49,Middle Age (45-54),0,Female,Kolkata,0,Shoes,Fashion,8,44971.9,Luxury,359775.2,Premium (>100K),1
+ORD100582,2025-12-29,12,Dec,4,2025,CUST6704,Customer_141,39,Adult (35-44),0,Male,Pune,0,Shoes,Fashion,4,26046.5,Premium,104186.0,Premium (>100K),0
+ORD100583,2025-03-07,3,Mar,1,2025,CUST1936,Customer_15,59,Senior (55+),0,Male,Delhi,0,Mobile,Electronics,3,43567.37,Luxury,130702.11,Premium (>100K),0
+ORD100584,2025-09-24,9,Sep,3,2025,CUST8399,Customer_160,40,Adult (35-44),0,Male,Mumbai,0,Book,Education,5,19565.23,Mid-Range,97826.15,High (50K-100K),0
+ORD100585,2025-02-08,2,Feb,1,2025,CUST8075,Customer_401,62,Senior (55+),0,Female,Patna,0,Shoes,Fashion,5,7642.55,Mid-Range,38212.75,Medium (10K-50K),0
+ORD100586,2025-01-13,1,Jan,1,2025,CUST8826,Customer_206,20,Youth (18-24),0,Female,Gaya,0,Mobile,Electronics,7,22060.0,Premium,154420.0,Premium (>100K),0
+ORD100587,2025-09-04,9,Sep,3,2025,CUST9700,Customer_441,25,Young Adult (25-34),0,Female,Kolkata,0,Laptop,Electronics,2,20074.3,Premium,40148.6,Medium (10K-50K),0
+ORD100588,2025-03-20,3,Mar,1,2025,CUST8600,Customer_53,42,Adult (35-44),0,Male,Hyderabad,0,Book,Education,2,5442.06,Mid-Range,10884.12,Medium (10K-50K),0
+ORD100589,2025-12-17,12,Dec,4,2025,CUST8513,Customer_125,49,Middle Age (45-54),0,Female,Pune,0,Mobile,Electronics,6,38159.29,Premium,228955.74,Premium (>100K),1
+ORD100590,2025-12-19,12,Dec,4,2025,CUST8595,Customer_63,44,Adult (35-44),0,Female,Mumbai,0,Laptop,Electronics,1,18229.0,Mid-Range,18229.0,Medium (10K-50K),0
+ORD100591,2025-06-27,6,Jun,2,2025,CUST9489,Customer_385,61,Senior (55+),0,Male,Delhi,0,Book,Education,2,14656.73,Mid-Range,29313.46,Medium (10K-50K),0
+ORD100592,2025-08-08,8,Aug,3,2025,CUST7226,Customer_421,51,Middle Age (45-54),0,Male,Mumbai,0,Mobile,Electronics,3,1286.36,Budget,3859.08,Low (<10K),0
+ORD100593,2025-01-01,1,Jan,1,2025,CUST1840,Customer_90,43,Adult (35-44),0,Female,Kolkata,0,Laptop,Electronics,2,11893.8,Mid-Range,23787.6,Medium (10K-50K),0
+ORD100594,2025-08-06,8,Aug,3,2025,CUST9449,Customer_178,49,Middle Age (45-54),0,Female,Mumbai,0,Shoes,Fashion,2,11967.47,Mid-Range,23934.94,Medium (10K-50K),0
+ORD100595,2025-04-17,4,Apr,2,2025,CUST3537,Customer_377,24,Youth (18-24),0,Female,Pune,0,Chair,Furniture,4,35411.73,Premium,141646.92,Premium (>100K),0
+ORD100596,2025-10-12,10,Oct,4,2025,CUST4041,Customer_394,30,Young Adult (25-34),0,Female,Delhi,0,Rice,Grocery,1,15515.24,Mid-Range,15515.24,Medium (10K-50K),0
+ORD100597,2025-05-06,5,May,2,2025,CUST4417,Customer_234,52,Middle Age (45-54),0,Male,Mumbai,0,Mobile,Electronics,9,697.87,Budget,6280.83,Low (<10K),0
+ORD100598,2025-08-04,8,Aug,3,2025,CUST4099,Customer_377,55,Senior (55+),0,Female,Delhi,0,Shoes,Fashion,10,20857.23,Premium,208572.3,Premium (>100K),1
+ORD100599,2025-03-28,3,Mar,1,2025,CUST3107,Customer_99,21,Youth (18-24),0,Female,Kolkata,0,Mobile,Electronics,8,3595.82,Budget,28766.56,Medium (10K-50K),0
+ORD100050,2025-02-21,2,Feb,1,2025,CUST8859,Customer_53,41,Adult (35-44),1,Male,Unknown,1,Laptop,Electronics,7,20144.84,Premium,141013.88,Premium (>100K),0
+ORD100601,2025-04-02,4,Apr,2,2025,CUST9111,Customer_235,61,Senior (55+),0,Female,Kolkata,0,Shoes,Fashion,5,30620.75,Premium,153103.75,Premium (>100K),0
+ORD100602,2025-09-05,9,Sep,3,2025,CUST8813,Customer_83,54,Middle Age (45-54),0,Male,Bengaluru,0,Laptop,Electronics,9,38955.26,Premium,350597.34,Premium (>100K),1
+ORD100603,2025-08-04,8,Aug,3,2025,CUST7221,Customer_478,39,Adult (35-44),0,Male,Gaya,0,Laptop,Electronics,2,7534.68,Mid-Range,15069.36,Medium (10K-50K),0
+ORD100604,2025-07-28,7,Jul,3,2025,CUST5899,Customer_500,31,Young Adult (25-34),0,Female,Gaya,0,Laptop,Electronics,4,5789.5,Mid-Range,23158.0,Medium (10K-50K),0
+ORD100605,2025-07-27,7,Jul,3,2025,CUST4483,Customer_109,63,Senior (55+),0,Female,Patna,0,Book,Education,8,46278.59,Luxury,370228.72,Premium (>100K),1
+ORD100606,2025-02-20,2,Feb,1,2025,CUST4438,Customer_133,56,Senior (55+),0,Female,Kolkata,0,Chair,Furniture,2,14770.13,Mid-Range,29540.26,Medium (10K-50K),0
+ORD100607,2025-10-21,10,Oct,4,2025,CUST9123,Customer_395,27,Young Adult (25-34),0,Female,Mumbai,0,Rice,Grocery,6,45095.75,Luxury,270574.5,Premium (>100K),1
+ORD100608,2025-07-22,7,Jul,3,2025,CUST2364,Customer_290,34,Young Adult (25-34),0,Female,Hyderabad,0,Rice,Grocery,8,10393.69,Mid-Range,83149.52,High (50K-100K),0
+ORD100609,2025-02-20,2,Feb,1,2025,CUST6314,Customer_66,19,Youth (18-24),0,Female,Gaya,0,Rice,Grocery,4,38952.78,Premium,155811.12,Premium (>100K),0
+ORD100610,2025-11-23,11,Nov,4,2025,CUST8128,Customer_101,48,Middle Age (45-54),0,Male,Kolkata,0,Laptop,Electronics,5,3414.17,Budget,17070.85,Medium (10K-50K),0
+ORD100611,2025-12-21,12,Dec,4,2025,CUST8583,Customer_290,37,Adult (35-44),0,Female,Delhi,0,Laptop,Electronics,7,5129.02,Mid-Range,35903.14,Medium (10K-50K),0
+ORD100612,2025-04-09,4,Apr,2,2025,CUST4488,Customer_414,39,Adult (35-44),0,Female,Kolkata,0,Mobile,Electronics,3,15846.45,Mid-Range,47539.35,Medium (10K-50K),0
+ORD100613,2025-06-01,6,Jun,2,2025,CUST5178,Customer_170,23,Youth (18-24),0,Male,Mumbai,0,Book,Education,4,27448.01,Premium,109792.04,Premium (>100K),0
+ORD100614,2025-05-06,5,May,2,2025,CUST9217,Customer_448,39,Adult (35-44),0,Female,Delhi,0,Book,Education,4,5518.35,Mid-Range,22073.4,Medium (10K-50K),0
+ORD100615,2025-03-26,3,Mar,1,2025,CUST4150,Customer_415,31,Young Adult (25-34),0,Female,Delhi,0,Book,Education,9,39988.02,Premium,359892.18,Premium (>100K),1
+ORD100616,2025-12-10,12,Dec,4,2025,CUST3751,Customer_270,36,Adult (35-44),0,Male,Bengaluru,0,Shoes,Fashion,3,23079.96,Premium,69239.88,High (50K-100K),0
+ORD100617,2025-06-04,6,Jun,2,2025,CUST1991,Customer_359,41,Adult (35-44),0,Female,Kolkata,0,Book,Education,9,14044.67,Mid-Range,126402.03,Premium (>100K),0
+ORD100618,2025-07-14,7,Jul,3,2025,CUST8124,Customer_344,33,Young Adult (25-34),0,Female,Pune,0,Shoes,Fashion,2,43693.36,Luxury,87386.72,High (50K-100K),0
+ORD100619,2025-12-17,12,Dec,4,2025,CUST6678,Customer_241,41,Adult (35-44),0,Male,Kolkata,0,Rice,Grocery,2,14181.47,Mid-Range,28362.94,Medium (10K-50K),0
+ORD100620,2025-10-11,10,Oct,4,2025,CUST8268,Customer_18,47,Middle Age (45-54),0,Female,Kolkata,0,Shoes,Fashion,4,28783.13,Premium,115132.52,Premium (>100K),0
+ORD100621,2025-12-25,12,Dec,4,2025,CUST1835,Customer_81,61,Senior (55+),0,Female,Gaya,0,Chair,Furniture,2,32432.65,Premium,64865.3,High (50K-100K),0
+ORD100622,2025-05-11,5,May,2,2025,CUST3497,Customer_408,57,Senior (55+),0,Male,Patna,0,Laptop,Electronics,4,29976.58,Premium,119906.32,Premium (>100K),0
+ORD100623,2025-02-13,2,Feb,1,2025,CUST1452,Customer_68,62,Senior (55+),0,Female,Hyderabad,0,Shoes,Fashion,7,38029.64,Premium,266207.48,Premium (>100K),1
+ORD100624,2025-06-21,6,Jun,2,2025,CUST7416,Customer_191,54,Middle Age (45-54),0,Female,Hyderabad,0,Rice,Grocery,10,48255.19,Luxury,482551.9,Premium (>100K),1
+ORD100625,2025-06-19,6,Jun,2,2025,CUST4137,Customer_51,46,Middle Age (45-54),0,Male,Mumbai,0,Laptop,Electronics,9,27971.17,Premium,251740.53,Premium (>100K),1
+ORD100626,2025-11-26,11,Nov,4,2025,CUST8649,Customer_160,30,Young Adult (25-34),0,Male,Gaya,0,Rice,Grocery,9,46756.46,Luxury,420808.14,Premium (>100K),1
+ORD100627,2025-02-02,2,Feb,1,2025,CUST7361,Customer_159,20,Youth (18-24),0,Male,Hyderabad,0,Laptop,Electronics,3,47466.18,Luxury,142398.54,Premium (>100K),0
+ORD100628,2025-06-13,6,Jun,2,2025,CUST9567,Customer_218,38,Adult (35-44),0,Male,Delhi,0,Shoes,Fashion,1,33193.9,Premium,33193.9,Medium (10K-50K),0
+ORD100629,2025-05-16,5,May,2,2025,CUST6432,Customer_194,62,Senior (55+),0,Male,Mumbai,0,Book,Education,1,46021.88,Luxury,46021.88,Medium (10K-50K),0
+ORD100630,2025-03-12,3,Mar,1,2025,CUST4934,Customer_25,41,Adult (35-44),0,Male,Bengaluru,0,Rice,Grocery,7,45512.65,Luxury,318588.55,Premium (>100K),1
+ORD100631,2025-09-04,9,Sep,3,2025,CUST6845,Customer_337,34,Young Adult (25-34),0,Male,Hyderabad,0,Chair,Furniture,9,46924.58,Luxury,422321.22,Premium (>100K),1
+ORD100632,2025-03-02,3,Mar,1,2025,CUST1252,Customer_81,24,Youth (18-24),0,Male,Pune,0,Shoes,Fashion,3,37343.19,Premium,112029.57,Premium (>100K),0
+ORD100633,2025-07-20,7,Jul,3,2025,CUST1994,Customer_408,27,Young Adult (25-34),0,Female,Patna,0,Chair,Furniture,10,14175.96,Mid-Range,141759.6,Premium (>100K),0
+ORD100634,2025-03-13,3,Mar,1,2025,CUST9488,Customer_147,37,Adult (35-44),0,Male,Pune,0,Shoes,Fashion,8,7259.89,Mid-Range,58079.12,High (50K-100K),0
+ORD100635,2025-11-20,11,Nov,4,2025,CUST9421,Customer_213,58,Senior (55+),0,Male,Patna,0,Chair,Furniture,3,257.28,Budget,771.84,Low (<10K),0
+ORD100636,2025-05-10,5,May,2,2025,CUST4810,Customer_416,18,Youth (18-24),0,Male,Kolkata,0,Shoes,Fashion,4,24291.82,Premium,97167.28,High (50K-100K),0
+ORD100637,2025-03-10,3,Mar,1,2025,CUST1106,Customer_135,31,Young Adult (25-34),0,Male,Patna,0,Rice,Grocery,2,25919.18,Premium,51838.36,High (50K-100K),0
+ORD100638,2025-03-27,3,Mar,1,2025,CUST9693,Customer_267,19,Youth (18-24),0,Male,Bengaluru,0,Rice,Grocery,4,24382.42,Premium,97529.68,High (50K-100K),0
+ORD100639,2025-05-08,5,May,2,2025,CUST3004,Customer_162,46,Middle Age (45-54),0,Female,Pune,0,Shoes,Fashion,1,3971.35,Budget,3971.35,Low (<10K),0
+ORD100640,2025-10-13,10,Oct,4,2025,CUST6421,Customer_218,22,Youth (18-24),0,Male,Gaya,0,Laptop,Electronics,5,7739.33,Mid-Range,38696.65,Medium (10K-50K),0
+ORD100641,2025-06-14,6,Jun,2,2025,CUST6345,Customer_214,32,Young Adult (25-34),0,Female,Delhi,0,Book,Education,1,34302.92,Premium,34302.92,Medium (10K-50K),0
+ORD100642,2025-10-19,10,Oct,4,2025,CUST9384,Customer_230,28,Young Adult (25-34),0,Female,Mumbai,0,Rice,Grocery,1,20626.25,Premium,20626.25,Medium (10K-50K),0
+ORD100643,2025-05-12,5,May,2,2025,CUST9081,Customer_244,63,Senior (55+),0,Female,Mumbai,0,Laptop,Electronics,9,39545.61,Premium,355910.49,Premium (>100K),1
+ORD100644,2025-09-18,9,Sep,3,2025,CUST6589,Customer_367,30,Young Adult (25-34),0,Male,Kolkata,0,Chair,Furniture,3,23490.33,Premium,70470.99,High (50K-100K),0
+ORD100645,2025-05-04,5,May,2,2025,CUST7844,Customer_469,53,Middle Age (45-54),0,Male,Patna,0,Chair,Furniture,6,22343.44,Premium,134060.64,Premium (>100K),0
+ORD100646,2025-08-29,8,Aug,3,2025,CUST4673,Customer_386,42,Adult (35-44),0,Female,Delhi,0,Shoes,Fashion,5,16279.37,Mid-Range,81396.85,High (50K-100K),0
+ORD100647,2025-12-14,12,Dec,4,2025,CUST7504,Customer_183,52,Middle Age (45-54),0,Male,Pune,0,Laptop,Electronics,4,26566.32,Premium,106265.28,Premium (>100K),0
+ORD100648,2025-09-09,9,Sep,3,2025,CUST6921,Customer_68,62,Senior (55+),0,Female,Patna,0,Mobile,Electronics,6,1867.81,Budget,11206.86,Medium (10K-50K),0
+ORD100649,2025-01-06,1,Jan,1,2025,CUST4109,Customer_31,53,Middle Age (45-54),0,Female,Delhi,0,Rice,Grocery,10,22106.78,Premium,221067.8,Premium (>100K),1
+ORD100650,2025-09-22,9,Sep,3,2025,CUST2181,Customer_125,41,Adult (35-44),1,Female,Bengaluru,0,Rice,Grocery,3,7467.04,Mid-Range,22401.12,Medium (10K-50K),0
+ORD100651,2025-01-31,1,Jan,1,2025,CUST8708,Customer_293,59,Senior (55+),0,Male,Kolkata,0,Laptop,Electronics,7,27547.81,Premium,192834.67,Premium (>100K),0
+ORD100652,2025-02-03,2,Feb,1,2025,CUST7219,Customer_391,30,Young Adult (25-34),0,Male,Pune,0,Book,Education,10,22952.77,Premium,229527.7,Premium (>100K),1
+ORD100653,2025-04-21,4,Apr,2,2025,CUST5516,Customer_343,21,Youth (18-24),0,Male,Kolkata,0,Rice,Grocery,6,35222.23,Premium,211333.38,Premium (>100K),1
+ORD100654,2025-02-23,2,Feb,1,2025,CUST9562,Customer_162,39,Adult (35-44),0,Male,Mumbai,0,Chair,Furniture,8,16240.66,Mid-Range,129925.28,Premium (>100K),0
+ORD100655,2025-08-01,8,Aug,3,2025,CUST8347,Customer_236,55,Senior (55+),0,Male,Hyderabad,0,Book,Education,1,12255.87,Mid-Range,12255.87,Medium (10K-50K),0
+ORD100656,2025-07-09,7,Jul,3,2025,CUST3567,Customer_407,21,Youth (18-24),0,Male,Bengaluru,0,Chair,Furniture,7,42941.88,Luxury,300593.16,Premium (>100K),1
+ORD100657,2025-12-01,12,Dec,4,2025,CUST8110,Customer_268,54,Middle Age (45-54),0,Male,Delhi,0,Laptop,Electronics,10,10307.48,Mid-Range,103074.8,Premium (>100K),0
+ORD100658,2025-10-14,10,Oct,4,2025,CUST4584,Customer_138,18,Youth (18-24),0,Female,Pune,0,Shoes,Fashion,10,46270.13,Luxury,462701.3,Premium (>100K),1
+ORD100659,2025-09-02,9,Sep,3,2025,CUST4537,Customer_9,63,Senior (55+),0,Male,Gaya,0,Book,Education,5,33524.03,Premium,167620.15,Premium (>100K),0
+ORD100660,2025-01-13,1,Jan,1,2025,CUST5154,Customer_453,20,Youth (18-24),0,Male,Mumbai,0,Book,Education,2,38065.84,Premium,76131.68,High (50K-100K),0
+ORD100661,2025-09-13,9,Sep,3,2025,CUST9614,Customer_235,23,Youth (18-24),0,Male,Bengaluru,0,Shoes,Fashion,10,8465.62,Mid-Range,84656.2,High (50K-100K),0
+ORD100662,2025-09-17,9,Sep,3,2025,CUST8300,Customer_242,44,Adult (35-44),0,Female,Hyderabad,0,Rice,Grocery,9,1610.18,Budget,14491.62,Medium (10K-50K),0
+ORD100663,2025-07-20,7,Jul,3,2025,CUST1673,Customer_103,18,Youth (18-24),0,Male,Gaya,0,Rice,Grocery,5,35120.83,Premium,175604.15,Premium (>100K),0
+ORD100664,2025-07-07,7,Jul,3,2025,CUST7016,Customer_88,33,Young Adult (25-34),0,Female,Pune,0,Chair,Furniture,6,30775.74,Premium,184654.44,Premium (>100K),0
+ORD100665,2025-07-04,7,Jul,3,2025,CUST2672,Customer_324,27,Young Adult (25-34),0,Female,Pune,0,Laptop,Electronics,4,47796.53,Luxury,191186.12,Premium (>100K),0
+ORD100666,2025-12-15,12,Dec,4,2025,CUST3237,Customer_341,48,Middle Age (45-54),0,Female,Kolkata,0,Rice,Grocery,7,38583.88,Premium,270087.16,Premium (>100K),1
+ORD100667,2025-03-02,3,Mar,1,2025,CUST2794,Customer_219,39,Adult (35-44),0,Male,Mumbai,0,Laptop,Electronics,6,38368.41,Premium,230210.46,Premium (>100K),1
+ORD100668,2025-03-22,3,Mar,1,2025,CUST6684,Customer_426,59,Senior (55+),0,Male,Bengaluru,0,Chair,Furniture,4,48299.85,Luxury,193199.4,Premium (>100K),0
+ORD100669,2025-07-12,7,Jul,3,2025,CUST3321,Customer_151,20,Youth (18-24),0,Female,Bengaluru,0,Laptop,Electronics,9,6889.29,Mid-Range,62003.61,High (50K-100K),0
+ORD100670,2025-08-13,8,Aug,3,2025,CUST2904,Customer_269,60,Senior (55+),0,Female,Bengaluru,0,Shoes,Fashion,10,41268.06,Luxury,412680.6,Premium (>100K),1
+ORD100671,2025-07-16,7,Jul,3,2025,CUST1681,Customer_160,60,Senior (55+),0,Male,Delhi,0,Shoes,Fashion,5,28065.77,Premium,140328.85,Premium (>100K),0
+ORD100672,2025-12-22,12,Dec,4,2025,CUST7863,Customer_316,37,Adult (35-44),0,Female,Gaya,0,Chair,Furniture,8,25269.25,Premium,202154.0,Premium (>100K),0
+ORD100673,2025-05-26,5,May,2,2025,CUST2218,Customer_392,57,Senior (55+),0,Male,Delhi,0,Chair,Furniture,2,31615.64,Premium,63231.28,High (50K-100K),0
+ORD100674,2025-01-16,1,Jan,1,2025,CUST6288,Customer_407,55,Senior (55+),0,Male,Kolkata,0,Mobile,Electronics,1,17212.99,Mid-Range,17212.99,Medium (10K-50K),0
+ORD100675,2025-11-20,11,Nov,4,2025,CUST8502,Customer_220,47,Middle Age (45-54),0,Male,Unknown,1,Laptop,Electronics,1,14756.18,Mid-Range,14756.18,Medium (10K-50K),0
+ORD100676,2025-12-04,12,Dec,4,2025,CUST1433,Customer_391,47,Middle Age (45-54),0,Female,Mumbai,0,Shoes,Fashion,5,21694.12,Premium,108470.6,Premium (>100K),0
+ORD100677,2025-07-21,7,Jul,3,2025,CUST4997,Customer_371,31,Young Adult (25-34),0,Male,Hyderabad,0,Book,Education,8,5632.88,Mid-Range,45063.04,Medium (10K-50K),0
+ORD100678,2025-08-01,8,Aug,3,2025,CUST2827,Customer_287,35,Adult (35-44),0,Male,Hyderabad,0,Book,Education,5,16961.15,Mid-Range,84805.75,High (50K-100K),0
+ORD100679,2025-05-30,5,May,2,2025,CUST4559,Customer_466,57,Senior (55+),0,Female,Bengaluru,0,Mobile,Electronics,3,17500.41,Mid-Range,52501.23,High (50K-100K),0
+ORD100680,2025-07-04,7,Jul,3,2025,CUST7093,Customer_174,23,Youth (18-24),0,Male,Mumbai,0,Chair,Furniture,5,47401.02,Luxury,237005.1,Premium (>100K),1
+ORD100681,2025-07-07,7,Jul,3,2025,CUST8364,Customer_325,21,Youth (18-24),0,Male,Hyderabad,0,Mobile,Electronics,7,12194.92,Mid-Range,85364.44,High (50K-100K),0
+ORD100682,2025-06-03,6,Jun,2,2025,CUST3285,Customer_232,30,Young Adult (25-34),0,Female,Mumbai,0,Mobile,Electronics,8,49052.97,Luxury,392423.76,Premium (>100K),1
+ORD100683,2025-04-02,4,Apr,2,2025,CUST1104,Customer_328,64,Senior (55+),0,Female,Hyderabad,0,Book,Education,4,22686.59,Premium,90746.36,High (50K-100K),0
+ORD100684,2025-02-08,2,Feb,1,2025,CUST5155,Customer_165,57,Senior (55+),0,Male,Bengaluru,0,Laptop,Electronics,5,34508.6,Premium,172543.0,Premium (>100K),0
+ORD100685,2025-10-24,10,Oct,4,2025,CUST6082,Customer_105,53,Middle Age (45-54),0,Female,Mumbai,0,Laptop,Electronics,7,21599.35,Premium,151195.45,Premium (>100K),0
+ORD100686,2025-12-06,12,Dec,4,2025,CUST3966,Customer_338,47,Middle Age (45-54),0,Female,Hyderabad,0,Chair,Furniture,4,30019.56,Premium,120078.24,Premium (>100K),0
+ORD100687,2025-04-29,4,Apr,2,2025,CUST2093,Customer_428,38,Adult (35-44),0,Female,Mumbai,0,Laptop,Electronics,5,24358.21,Premium,121791.05,Premium (>100K),0
+ORD100688,2025-12-31,12,Dec,4,2025,CUST9957,Customer_116,29,Young Adult (25-34),0,Female,Pune,0,Chair,Furniture,6,16639.76,Mid-Range,99838.56,High (50K-100K),0
+ORD100689,2025-11-13,11,Nov,4,2025,CUST3682,Customer_132,56,Senior (55+),0,Female,Kolkata,0,Book,Education,3,48276.39,Luxury,144829.17,Premium (>100K),0
+ORD100690,2025-02-07,2,Feb,1,2025,CUST4110,Customer_73,59,Senior (55+),0,Female,Kolkata,0,Rice,Grocery,9,40069.01,Luxury,360621.09,Premium (>100K),1
+ORD100691,2025-08-03,8,Aug,3,2025,CUST2597,Customer_354,22,Youth (18-24),0,Male,Kolkata,0,Mobile,Electronics,9,31937.15,Premium,287434.35,Premium (>100K),1
+ORD100692,2025-02-22,2,Feb,1,2025,CUST8390,Customer_297,47,Middle Age (45-54),0,Female,Mumbai,0,Laptop,Electronics,7,40754.69,Luxury,285282.83,Premium (>100K),1
+ORD100693,2025-12-09,12,Dec,4,2025,CUST4270,Customer_266,30,Young Adult (25-34),0,Male,Kolkata,0,Book,Education,10,45877.49,Luxury,458774.9,Premium (>100K),1
+ORD100694,2025-06-22,6,Jun,2,2025,CUST3138,Customer_440,30,Young Adult (25-34),0,Female,Mumbai,0,Rice,Grocery,5,20994.21,Premium,104971.05,Premium (>100K),0
+ORD100695,2025-11-30,11,Nov,4,2025,CUST4602,Customer_150,26,Young Adult (25-34),0,Female,Pune,0,Chair,Furniture,2,3215.11,Budget,6430.22,Low (<10K),0
+ORD100696,2025-11-11,11,Nov,4,2025,CUST7631,Customer_115,62,Senior (55+),0,Female,Gaya,0,Shoes,Fashion,4,26936.34,Premium,107745.36,Premium (>100K),0
+ORD100697,2025-04-18,4,Apr,2,2025,CUST8708,Customer_462,51,Middle Age (45-54),0,Female,Pune,0,Laptop,Electronics,9,29470.1,Premium,265230.9,Premium (>100K),1
+ORD100698,2025-03-04,3,Mar,1,2025,CUST7317,Customer_70,54,Middle Age (45-54),0,Female,Delhi,0,Book,Education,4,31076.31,Premium,124305.24,Premium (>100K),0
+ORD100699,2025-07-06,7,Jul,3,2025,CUST2644,Customer_222,24,Youth (18-24),0,Male,Pune,0,Chair,Furniture,4,43864.35,Luxury,175457.4,Premium (>100K),0
+ORD100700,2025-05-20,5,May,2,2025,CUST9674,Customer_232,41,Adult (35-44),1,Female,Mumbai,0,Mobile,Electronics,9,11808.33,Mid-Range,106274.97,Premium (>100K),0
+ORD100701,2025-09-01,9,Sep,3,2025,CUST3078,Customer_230,22,Youth (18-24),0,Male,Gaya,0,Rice,Grocery,2,38128.32,Premium,76256.64,High (50K-100K),0
+ORD100702,2025-07-31,7,Jul,3,2025,CUST8962,Customer_440,30,Young Adult (25-34),0,Female,Kolkata,0,Book,Education,9,28222.97,Premium,254006.73,Premium (>100K),1
+ORD100703,2025-01-18,1,Jan,1,2025,CUST7236,Customer_366,38,Adult (35-44),0,Male,Gaya,0,Book,Education,6,21720.56,Premium,130323.36,Premium (>100K),0
+ORD100704,2025-08-18,8,Aug,3,2025,CUST4420,Customer_268,38,Adult (35-44),0,Male,Gaya,0,Chair,Furniture,3,4568.61,Budget,13705.83,Medium (10K-50K),0
+ORD100705,2025-05-14,5,May,2,2025,CUST6621,Customer_104,19,Youth (18-24),0,Female,Mumbai,0,Book,Education,3,11492.49,Mid-Range,34477.47,Medium (10K-50K),0
+ORD100706,2025-05-05,5,May,2,2025,CUST8532,Customer_323,43,Adult (35-44),0,Female,Delhi,0,Chair,Furniture,3,23252.08,Premium,69756.24,High (50K-100K),0
+ORD100707,2025-11-19,11,Nov,4,2025,CUST6658,Customer_274,60,Senior (55+),0,Male,Patna,0,Book,Education,9,31686.77,Premium,285180.93,Premium (>100K),1
+ORD100708,2025-10-06,10,Oct,4,2025,CUST4742,Customer_177,21,Youth (18-24),0,Male,Kolkata,0,Laptop,Electronics,2,37278.21,Premium,74556.42,High (50K-100K),0
+ORD100709,2025-04-23,4,Apr,2,2025,CUST2744,Customer_300,28,Young Adult (25-34),0,Male,Bengaluru,0,Laptop,Electronics,6,12680.8,Mid-Range,76084.8,High (50K-100K),0
+ORD100710,2025-05-24,5,May,2,2025,CUST6870,Customer_53,51,Middle Age (45-54),0,Female,Hyderabad,0,Rice,Grocery,4,17704.67,Mid-Range,70818.68,High (50K-100K),0
+ORD100711,2025-01-07,1,Jan,1,2025,CUST1175,Customer_472,20,Youth (18-24),0,Female,Gaya,0,Shoes,Fashion,5,22734.66,Premium,113673.3,Premium (>100K),0
+ORD100712,2025-09-04,9,Sep,3,2025,CUST3745,Customer_138,55,Senior (55+),0,Female,Hyderabad,0,Laptop,Electronics,6,36277.76,Premium,217666.56,Premium (>100K),1
+ORD100713,2025-12-14,12,Dec,4,2025,CUST6638,Customer_350,45,Middle Age (45-54),0,Male,Bengaluru,0,Shoes,Fashion,6,27885.58,Premium,167313.48,Premium (>100K),0
+ORD100714,2025-05-05,5,May,2,2025,CUST4037,Customer_205,30,Young Adult (25-34),0,Male,Kolkata,0,Mobile,Electronics,10,47079.86,Luxury,470798.6,Premium (>100K),1
+ORD100715,2025-01-06,1,Jan,1,2025,CUST8877,Customer_105,23,Youth (18-24),0,Female,Kolkata,0,Book,Education,2,30201.81,Premium,60403.62,High (50K-100K),0
+ORD100716,2025-02-08,2,Feb,1,2025,CUST6096,Customer_53,51,Middle Age (45-54),0,Female,Patna,0,Shoes,Fashion,6,32890.28,Premium,197341.68,Premium (>100K),0
+ORD100717,2025-02-24,2,Feb,1,2025,CUST7371,Customer_463,38,Adult (35-44),0,Female,Bengaluru,0,Mobile,Electronics,1,39342.98,Premium,39342.98,Medium (10K-50K),0
+ORD100718,2025-02-27,2,Feb,1,2025,CUST4532,Customer_68,52,Middle Age (45-54),0,Male,Pune,0,Shoes,Fashion,5,42114.22,Luxury,210571.1,Premium (>100K),1
+ORD100719,2025-09-13,9,Sep,3,2025,CUST6697,Customer_137,26,Young Adult (25-34),0,Male,Pune,0,Chair,Furniture,5,15011.99,Mid-Range,75059.95,High (50K-100K),0
+ORD100050,2025-11-06,11,Nov,4,2025,CUST7824,Customer_190,31,Young Adult (25-34),0,Female,Mumbai,0,Rice,Grocery,4,42642.59,Luxury,170570.36,Premium (>100K),0
+ORD100721,2025-09-14,9,Sep,3,2025,CUST7615,Customer_277,37,Adult (35-44),0,Male,Patna,0,Rice,Grocery,6,27168.79,Premium,163012.74,Premium (>100K),0
+ORD100722,2025-08-13,8,Aug,3,2025,CUST8431,Customer_90,28,Young Adult (25-34),0,Male,Delhi,0,Rice,Grocery,7,31567.62,Premium,220973.34,Premium (>100K),1
+ORD100723,2025-11-28,11,Nov,4,2025,CUST8657,Customer_495,58,Senior (55+),0,Female,Delhi,0,Laptop,Electronics,10,44401.64,Luxury,444016.4,Premium (>100K),1
+ORD100724,2025-01-28,1,Jan,1,2025,CUST6762,Customer_235,47,Middle Age (45-54),0,Male,Delhi,0,Rice,Grocery,2,5467.01,Mid-Range,10934.02,Medium (10K-50K),0
+ORD100725,2025-10-10,10,Oct,4,2025,CUST5477,Customer_249,37,Adult (35-44),0,Female,Kolkata,0,Laptop,Electronics,7,40635.52,Luxury,284448.64,Premium (>100K),1
+ORD100726,2025-07-06,7,Jul,3,2025,CUST8338,Customer_90,38,Adult (35-44),0,Male,Pune,0,Shoes,Fashion,7,26916.23,Premium,188413.61,Premium (>100K),0
+ORD100727,2025-09-29,9,Sep,3,2025,CUST3850,Customer_163,27,Young Adult (25-34),0,Female,Kolkata,0,Chair,Furniture,5,24409.5,Premium,122047.5,Premium (>100K),0
+ORD100728,2025-10-11,10,Oct,4,2025,CUST8017,Customer_371,37,Adult (35-44),0,Male,Patna,0,Chair,Furniture,10,19600.31,Mid-Range,196003.1,Premium (>100K),0
+ORD100729,2025-07-30,7,Jul,3,2025,CUST5295,Customer_223,58,Senior (55+),0,Female,Kolkata,0,Book,Education,3,40119.65,Luxury,120358.95,Premium (>100K),0
+ORD100730,2025-01-05,1,Jan,1,2025,CUST4553,Customer_489,44,Adult (35-44),0,Female,Kolkata,0,Chair,Furniture,5,33187.56,Premium,165937.8,Premium (>100K),0
+ORD100731,2025-06-30,6,Jun,2,2025,CUST1269,Customer_423,22,Youth (18-24),0,Female,Gaya,0,Book,Education,3,26807.04,Premium,80421.12,High (50K-100K),0
+ORD100732,2025-01-09,1,Jan,1,2025,CUST6578,Customer_194,64,Senior (55+),0,Female,Hyderabad,0,Shoes,Fashion,1,19202.88,Mid-Range,19202.88,Medium (10K-50K),0
+ORD100733,2025-02-13,2,Feb,1,2025,CUST2832,Customer_204,22,Youth (18-24),0,Male,Pune,0,Chair,Furniture,6,27085.46,Premium,162512.76,Premium (>100K),0
+ORD100734,2025-03-07,3,Mar,1,2025,CUST8314,Customer_440,28,Young Adult (25-34),0,Female,Gaya,0,Chair,Furniture,3,24462.54,Premium,73387.62,High (50K-100K),0
+ORD100735,2025-01-27,1,Jan,1,2025,CUST7026,Customer_317,28,Young Adult (25-34),0,Male,Bengaluru,0,Rice,Grocery,6,25359.39,Premium,152156.34,Premium (>100K),0
+ORD100736,2025-09-23,9,Sep,3,2025,CUST2793,Customer_462,32,Young Adult (25-34),0,Female,Gaya,0,Mobile,Electronics,6,19210.66,Mid-Range,115263.96,Premium (>100K),0
+ORD100737,2025-02-27,2,Feb,1,2025,CUST7522,Customer_322,53,Middle Age (45-54),0,Female,Kolkata,0,Rice,Grocery,5,414.13,Budget,2070.65,Low (<10K),0
+ORD100738,2025-12-29,12,Dec,4,2025,CUST1987,Customer_35,24,Youth (18-24),0,Male,Kolkata,0,Laptop,Electronics,6,9761.46,Mid-Range,58568.76,High (50K-100K),0
+ORD100739,2025-12-17,12,Dec,4,2025,CUST9414,Customer_359,61,Senior (55+),0,Female,Hyderabad,0,Rice,Grocery,4,19284.6,Mid-Range,77138.4,High (50K-100K),0
+ORD100740,2025-07-13,7,Jul,3,2025,CUST2589,Customer_426,49,Middle Age (45-54),0,Male,Delhi,0,Laptop,Electronics,4,21098.23,Premium,84392.92,High (50K-100K),0
+ORD100741,2025-09-30,9,Sep,3,2025,CUST8851,Customer_118,64,Senior (55+),0,Male,Kolkata,0,Chair,Furniture,2,1876.89,Budget,3753.78,Low (<10K),0
+ORD100742,2025-10-31,10,Oct,4,2025,CUST4103,Customer_454,33,Young Adult (25-34),0,Male,Pune,0,Rice,Grocery,7,9084.03,Mid-Range,63588.21,High (50K-100K),0
+ORD100743,2025-03-09,3,Mar,1,2025,CUST2138,Customer_303,42,Adult (35-44),0,Female,Gaya,0,Rice,Grocery,3,45959.58,Luxury,137878.74,Premium (>100K),0
+ORD100744,2025-09-11,9,Sep,3,2025,CUST9645,Customer_238,29,Young Adult (25-34),0,Male,Pune,0,Chair,Furniture,8,8692.39,Mid-Range,69539.12,High (50K-100K),0
+ORD100745,2025-11-27,11,Nov,4,2025,CUST5624,Customer_25,22,Youth (18-24),0,Male,Patna,0,Laptop,Electronics,7,45703.28,Luxury,319922.96,Premium (>100K),1
+ORD100746,2025-11-13,11,Nov,4,2025,CUST9518,Customer_192,22,Youth (18-24),0,Male,Pune,0,Mobile,Electronics,4,30973.53,Premium,123894.12,Premium (>100K),0
+ORD100747,2025-01-04,1,Jan,1,2025,CUST9339,Customer_127,55,Senior (55+),0,Male,Patna,0,Chair,Furniture,5,49147.41,Luxury,245737.05,Premium (>100K),1
+ORD100748,2025-04-22,4,Apr,2,2025,CUST9465,Customer_274,57,Senior (55+),0,Male,Gaya,0,Laptop,Electronics,10,17533.55,Mid-Range,175335.5,Premium (>100K),0
+ORD100749,2025-04-23,4,Apr,2,2025,CUST6348,Customer_412,22,Youth (18-24),0,Female,Kolkata,0,Laptop,Electronics,5,18457.22,Mid-Range,92286.1,High (50K-100K),0
+ORD100750,2025-07-18,7,Jul,3,2025,CUST3730,Customer_273,41,Adult (35-44),1,Female,Unknown,1,Chair,Furniture,10,43808.06,Luxury,438080.6,Premium (>100K),1
+ORD100751,2025-01-11,1,Jan,1,2025,CUST8058,Customer_273,60,Senior (55+),0,Female,Pune,0,Book,Education,6,24375.93,Premium,146255.58,Premium (>100K),0
+ORD100752,2025-03-12,3,Mar,1,2025,CUST2921,Customer_420,27,Young Adult (25-34),0,Male,Patna,0,Shoes,Fashion,4,34969.02,Premium,139876.08,Premium (>100K),0
+ORD100753,2025-09-19,9,Sep,3,2025,CUST9650,Customer_361,33,Young Adult (25-34),0,Female,Hyderabad,0,Book,Education,1,17299.04,Mid-Range,17299.04,Medium (10K-50K),0
+ORD100754,2025-01-24,1,Jan,1,2025,CUST2604,Customer_356,40,Adult (35-44),0,Male,Kolkata,0,Mobile,Electronics,5,10274.45,Mid-Range,51372.25,High (50K-100K),0
+ORD100755,2025-11-19,11,Nov,4,2025,CUST9651,Customer_461,60,Senior (55+),0,Female,Delhi,0,Book,Education,10,24270.17,Premium,242701.7,Premium (>100K),1
+ORD100756,2025-12-20,12,Dec,4,2025,CUST1637,Customer_70,59,Senior (55+),0,Male,Patna,0,Rice,Grocery,10,2066.93,Budget,20669.3,Medium (10K-50K),0
+ORD100757,2025-05-08,5,May,2,2025,CUST9515,Customer_52,29,Young Adult (25-34),0,Female,Kolkata,0,Chair,Furniture,10,13304.47,Mid-Range,133044.7,Premium (>100K),0
+ORD100758,2025-11-02,11,Nov,4,2025,CUST7173,Customer_44,21,Youth (18-24),0,Male,Hyderabad,0,Mobile,Electronics,5,9442.5,Mid-Range,47212.5,Medium (10K-50K),0
+ORD100759,2025-06-04,6,Jun,2,2025,CUST6279,Customer_97,21,Youth (18-24),0,Female,Kolkata,0,Mobile,Electronics,10,25698.62,Premium,256986.2,Premium (>100K),1
+ORD100760,2025-12-27,12,Dec,4,2025,CUST2867,Customer_221,61,Senior (55+),0,Male,Hyderabad,0,Shoes,Fashion,8,32219.95,Premium,257759.6,Premium (>100K),1
+ORD100761,2025-10-02,10,Oct,4,2025,CUST3851,Customer_487,59,Senior (55+),0,Male,Delhi,0,Laptop,Electronics,2,14931.2,Mid-Range,29862.4,Medium (10K-50K),0
+ORD100762,2025-12-07,12,Dec,4,2025,CUST8729,Customer_72,48,Middle Age (45-54),0,Male,Kolkata,0,Chair,Furniture,4,40783.14,Luxury,163132.56,Premium (>100K),0
+ORD100763,2025-05-01,5,May,2,2025,CUST3580,Customer_60,56,Senior (55+),0,Female,Gaya,0,Laptop,Electronics,5,17824.96,Mid-Range,89124.8,High (50K-100K),0
+ORD100764,2025-10-13,10,Oct,4,2025,CUST4706,Customer_200,32,Young Adult (25-34),0,Male,Bengaluru,0,Laptop,Electronics,10,49217.41,Luxury,492174.1,Premium (>100K),1
+ORD100765,2025-07-05,7,Jul,3,2025,CUST8834,Customer_413,61,Senior (55+),0,Female,Mumbai,0,Rice,Grocery,2,36631.23,Premium,73262.46,High (50K-100K),0
+ORD100766,2025-06-24,6,Jun,2,2025,CUST6815,Customer_295,43,Adult (35-44),0,Female,Patna,0,Chair,Furniture,3,5550.25,Mid-Range,16650.75,Medium (10K-50K),0
+ORD100767,2025-03-31,3,Mar,1,2025,CUST1790,Customer_12,43,Adult (35-44),0,Male,Hyderabad,0,Mobile,Electronics,1,12225.22,Mid-Range,12225.22,Medium (10K-50K),0
+ORD100768,2025-05-09,5,May,2,2025,CUST9952,Customer_453,30,Young Adult (25-34),0,Female,Bengaluru,0,Mobile,Electronics,10,19819.95,Mid-Range,198199.5,Premium (>100K),0
+ORD100769,2025-10-10,10,Oct,4,2025,CUST7600,Customer_208,23,Youth (18-24),0,Male,Pune,0,Laptop,Electronics,1,42736.43,Luxury,42736.43,Medium (10K-50K),0
+ORD100770,2025-01-08,1,Jan,1,2025,CUST9628,Customer_422,27,Young Adult (25-34),0,Male,Bengaluru,0,Chair,Furniture,2,36426.05,Premium,72852.1,High (50K-100K),0
+ORD100771,2025-10-31,10,Oct,4,2025,CUST5415,Customer_460,29,Young Adult (25-34),0,Female,Delhi,0,Shoes,Fashion,1,12121.61,Mid-Range,12121.61,Medium (10K-50K),0
+ORD100772,2025-10-16,10,Oct,4,2025,CUST6752,Customer_52,65,Senior (55+),0,Male,Kolkata,0,Rice,Grocery,5,11824.36,Mid-Range,59121.8,High (50K-100K),0
+ORD100773,2025-04-24,4,Apr,2,2025,CUST7110,Customer_176,60,Senior (55+),0,Male,Hyderabad,0,Mobile,Electronics,4,988.45,Budget,3953.8,Low (<10K),0
+ORD100774,2025-10-06,10,Oct,4,2025,CUST5240,Customer_379,43,Adult (35-44),0,Male,Patna,0,Mobile,Electronics,7,13263.83,Mid-Range,92846.81,High (50K-100K),0
+ORD100775,2025-01-10,1,Jan,1,2025,CUST5505,Customer_189,38,Adult (35-44),0,Female,Bengaluru,0,Book,Education,6,35023.55,Premium,210141.3,Premium (>100K),1
+ORD100776,2025-07-09,7,Jul,3,2025,CUST6116,Customer_343,32,Young Adult (25-34),0,Female,Gaya,0,Chair,Furniture,10,8630.9,Mid-Range,86309.0,High (50K-100K),0
+ORD100777,2025-02-16,2,Feb,1,2025,CUST3566,Customer_430,45,Middle Age (45-54),0,Female,Patna,0,Mobile,Electronics,6,29757.58,Premium,178545.48,Premium (>100K),0
+ORD100778,2025-12-04,12,Dec,4,2025,CUST3763,Customer_257,57,Senior (55+),0,Male,Hyderabad,0,Chair,Furniture,2,45538.2,Luxury,91076.4,High (50K-100K),0
+ORD100779,2025-04-18,4,Apr,2,2025,CUST3948,Customer_465,38,Adult (35-44),0,Male,Hyderabad,0,Chair,Furniture,6,19454.75,Mid-Range,116728.5,Premium (>100K),0
+ORD100780,2025-07-29,7,Jul,3,2025,CUST2369,Customer_259,56,Senior (55+),0,Male,Mumbai,0,Chair,Furniture,3,21435.84,Premium,64307.52,High (50K-100K),0
+ORD100781,2025-02-21,2,Feb,1,2025,CUST3542,Customer_156,51,Middle Age (45-54),0,Male,Patna,0,Laptop,Electronics,1,47618.43,Luxury,47618.43,Medium (10K-50K),0
+ORD100782,2025-12-23,12,Dec,4,2025,CUST7724,Customer_365,38,Adult (35-44),0,Male,Kolkata,0,Book,Education,4,25110.56,Premium,100442.24,Premium (>100K),0
+ORD100783,2025-09-20,9,Sep,3,2025,CUST5419,Customer_263,65,Senior (55+),0,Female,Patna,0,Book,Education,9,797.71,Budget,7179.39,Low (<10K),0
+ORD100784,2025-12-11,12,Dec,4,2025,CUST6571,Customer_156,43,Adult (35-44),0,Female,Pune,0,Chair,Furniture,3,25235.41,Premium,75706.23,High (50K-100K),0
+ORD100785,2025-01-18,1,Jan,1,2025,CUST7650,Customer_453,50,Middle Age (45-54),0,Male,Kolkata,0,Book,Education,8,43467.0,Luxury,347736.0,Premium (>100K),1
+ORD100786,2025-10-14,10,Oct,4,2025,CUST7445,Customer_233,60,Senior (55+),0,Female,Bengaluru,0,Shoes,Fashion,9,35691.39,Premium,321222.51,Premium (>100K),1
+ORD100787,2025-06-22,6,Jun,2,2025,CUST6565,Customer_431,50,Middle Age (45-54),0,Female,Gaya,0,Book,Education,6,28107.77,Premium,168646.62,Premium (>100K),0
+ORD100788,2025-05-04,5,May,2,2025,CUST2969,Customer_287,59,Senior (55+),0,Male,Kolkata,0,Rice,Grocery,6,39662.1,Premium,237972.6,Premium (>100K),1
+ORD100789,2025-07-13,7,Jul,3,2025,CUST3298,Customer_155,63,Senior (55+),0,Female,Kolkata,0,Rice,Grocery,5,14533.4,Mid-Range,72667.0,High (50K-100K),0
+ORD100790,2025-12-28,12,Dec,4,2025,CUST3260,Customer_237,55,Senior (55+),0,Male,Mumbai,0,Book,Education,9,12322.26,Mid-Range,110900.34,Premium (>100K),0
+ORD100791,2025-09-03,9,Sep,3,2025,CUST9962,Customer_161,45,Middle Age (45-54),0,Male,Mumbai,0,Chair,Furniture,10,18178.32,Mid-Range,181783.2,Premium (>100K),0
+ORD100792,2025-05-21,5,May,2,2025,CUST6814,Customer_70,62,Senior (55+),0,Male,Bengaluru,0,Shoes,Fashion,9,6282.93,Mid-Range,56546.37,High (50K-100K),0
+ORD100793,2025-12-11,12,Dec,4,2025,CUST2859,Customer_395,21,Youth (18-24),0,Female,Kolkata,0,Rice,Grocery,4,40391.3,Luxury,161565.2,Premium (>100K),0
+ORD100794,2025-05-24,5,May,2,2025,CUST7228,Customer_200,21,Youth (18-24),0,Female,Bengaluru,0,Shoes,Fashion,3,39157.52,Premium,117472.56,Premium (>100K),0
+ORD100795,2025-01-30,1,Jan,1,2025,CUST2551,Customer_343,19,Youth (18-24),0,Male,Patna,0,Book,Education,5,12334.78,Mid-Range,61673.9,High (50K-100K),0
+ORD100796,2026-01-01,1,Jan,1,2026,CUST6845,Customer_385,57,Senior (55+),0,Female,Mumbai,0,Shoes,Fashion,9,38573.17,Premium,347158.53,Premium (>100K),1
+ORD100797,2025-07-22,7,Jul,3,2025,CUST5806,Customer_167,48,Middle Age (45-54),0,Male,Bengaluru,0,Book,Education,6,18842.34,Mid-Range,113054.04,Premium (>100K),0
+ORD100798,2025-07-01,7,Jul,3,2025,CUST5718,Customer_251,62,Senior (55+),0,Female,Kolkata,0,Shoes,Fashion,4,20118.35,Premium,80473.4,High (50K-100K),0
+ORD100799,2025-11-07,11,Nov,4,2025,CUST8242,Customer_492,51,Middle Age (45-54),0,Male,Mumbai,0,Rice,Grocery,6,39243.45,Premium,235460.7,Premium (>100K),1
+ORD100800,2025-09-27,9,Sep,3,2025,CUST1618,Customer_166,41,Adult (35-44),1,Male,Patna,0,Rice,Grocery,10,15891.66,Mid-Range,158916.6,Premium (>100K),0
+ORD100801,2025-05-10,5,May,2,2025,CUST3297,Customer_465,47,Middle Age (45-54),0,Male,Gaya,0,Mobile,Electronics,1,40350.67,Luxury,40350.67,Medium (10K-50K),0
+ORD100802,2025-11-14,11,Nov,4,2025,CUST4901,Customer_327,29,Young Adult (25-34),0,Female,Mumbai,0,Rice,Grocery,1,47545.23,Luxury,47545.23,Medium (10K-50K),0
+ORD100803,2025-10-11,10,Oct,4,2025,CUST3189,Customer_384,30,Young Adult (25-34),0,Female,Kolkata,0,Book,Education,4,17304.91,Mid-Range,69219.64,High (50K-100K),0
+ORD100804,2025-12-11,12,Dec,4,2025,CUST3690,Customer_413,32,Young Adult (25-34),0,Female,Delhi,0,Book,Education,6,17079.99,Mid-Range,102479.94,Premium (>100K),0
+ORD100805,2025-05-22,5,May,2,2025,CUST7876,Customer_34,57,Senior (55+),0,Male,Bengaluru,0,Shoes,Fashion,9,44772.96,Luxury,402956.64,Premium (>100K),1
+ORD100806,2025-03-02,3,Mar,1,2025,CUST9089,Customer_303,50,Middle Age (45-54),0,Female,Gaya,0,Shoes,Fashion,10,32483.32,Premium,324833.2,Premium (>100K),1
+ORD100807,2025-10-05,10,Oct,4,2025,CUST6442,Customer_10,62,Senior (55+),0,Male,Kolkata,0,Chair,Furniture,9,47699.69,Luxury,429297.21,Premium (>100K),1
+ORD100808,2025-06-20,6,Jun,2,2025,CUST9514,Customer_180,28,Young Adult (25-34),0,Female,Patna,0,Chair,Furniture,2,23127.63,Premium,46255.26,Medium (10K-50K),0
+ORD100809,2025-06-02,6,Jun,2,2025,CUST7903,Customer_163,60,Senior (55+),0,Female,Bengaluru,0,Shoes,Fashion,6,16882.56,Mid-Range,101295.36,Premium (>100K),0
+ORD100810,2025-06-04,6,Jun,2,2025,CUST1658,Customer_324,52,Middle Age (45-54),0,Male,Hyderabad,0,Rice,Grocery,6,32296.32,Premium,193777.92,Premium (>100K),0
+ORD100811,2025-01-04,1,Jan,1,2025,CUST6719,Customer_394,30,Young Adult (25-34),0,Female,Patna,0,Book,Education,3,15090.15,Mid-Range,45270.45,Medium (10K-50K),0
+ORD100812,2025-01-31,1,Jan,1,2025,CUST4941,Customer_457,50,Middle Age (45-54),0,Female,Mumbai,0,Chair,Furniture,2,30197.53,Premium,60395.06,High (50K-100K),0
+ORD100813,2025-05-14,5,May,2,2025,CUST5851,Customer_418,50,Middle Age (45-54),0,Male,Patna,0,Mobile,Electronics,2,41544.45,Luxury,83088.9,High (50K-100K),0
+ORD100814,2025-09-17,9,Sep,3,2025,CUST1149,Customer_14,40,Adult (35-44),0,Female,Hyderabad,0,Laptop,Electronics,8,42593.69,Luxury,340749.52,Premium (>100K),1
+ORD100815,2025-09-08,9,Sep,3,2025,CUST6336,Customer_63,52,Middle Age (45-54),0,Male,Delhi,0,Mobile,Electronics,1,26771.99,Premium,26771.99,Medium (10K-50K),0
+ORD100816,2025-06-04,6,Jun,2,2025,CUST1960,Customer_367,44,Adult (35-44),0,Male,Kolkata,0,Rice,Grocery,9,31690.41,Premium,285213.69,Premium (>100K),1
+ORD100817,2025-03-29,3,Mar,1,2025,CUST6933,Customer_224,23,Youth (18-24),0,Female,Patna,0,Rice,Grocery,6,20913.85,Premium,125483.1,Premium (>100K),0
+ORD100818,2025-07-05,7,Jul,3,2025,CUST3006,Customer_343,49,Middle Age (45-54),0,Male,Hyderabad,0,Chair,Furniture,7,36034.1,Premium,252238.7,Premium (>100K),1
+ORD100819,2025-12-09,12,Dec,4,2025,CUST8754,Customer_77,28,Young Adult (25-34),0,Male,Kolkata,0,Mobile,Electronics,8,21646.64,Premium,173173.12,Premium (>100K),0
+ORD100820,2025-01-09,1,Jan,1,2025,CUST9458,Customer_391,60,Senior (55+),0,Male,Bengaluru,0,Laptop,Electronics,1,21553.66,Premium,21553.66,Medium (10K-50K),0
+ORD100821,2025-06-16,6,Jun,2,2025,CUST4979,Customer_273,45,Middle Age (45-54),0,Male,Mumbai,0,Book,Education,3,17152.2,Mid-Range,51456.6,High (50K-100K),0
+ORD100822,2025-09-15,9,Sep,3,2025,CUST6340,Customer_125,37,Adult (35-44),0,Female,Gaya,0,Rice,Grocery,1,21368.29,Premium,21368.29,Medium (10K-50K),0
+ORD100823,2025-07-21,7,Jul,3,2025,CUST7814,Customer_134,20,Youth (18-24),0,Female,Bengaluru,0,Shoes,Fashion,7,47413.32,Luxury,331893.24,Premium (>100K),1
+ORD100824,2025-03-30,3,Mar,1,2025,CUST8199,Customer_39,64,Senior (55+),0,Female,Gaya,0,Chair,Furniture,4,2716.24,Budget,10864.96,Medium (10K-50K),0
+ORD100825,2025-07-13,7,Jul,3,2025,CUST9718,Customer_11,57,Senior (55+),0,Female,Unknown,1,Laptop,Electronics,2,45863.13,Luxury,91726.26,High (50K-100K),0
+ORD100826,2025-04-05,4,Apr,2,2025,CUST7065,Customer_335,24,Youth (18-24),0,Female,Bengaluru,0,Shoes,Fashion,5,48228.96,Luxury,241144.8,Premium (>100K),1
+ORD100827,2025-06-19,6,Jun,2,2025,CUST6162,Customer_165,42,Adult (35-44),0,Male,Mumbai,0,Laptop,Electronics,1,31849.44,Premium,31849.44,Medium (10K-50K),0
+ORD100828,2025-11-03,11,Nov,4,2025,CUST6944,Customer_460,33,Young Adult (25-34),0,Male,Gaya,0,Book,Education,4,8685.69,Mid-Range,34742.76,Medium (10K-50K),0
+ORD100829,2025-02-27,2,Feb,1,2025,CUST8319,Customer_362,44,Adult (35-44),0,Male,Delhi,0,Rice,Grocery,2,49685.64,Luxury,99371.28,High (50K-100K),0
+ORD100830,2025-04-10,4,Apr,2,2025,CUST6540,Customer_230,19,Youth (18-24),0,Male,Kolkata,0,Shoes,Fashion,8,10921.12,Mid-Range,87368.96,High (50K-100K),0
+ORD100831,2025-01-09,1,Jan,1,2025,CUST8453,Customer_68,53,Middle Age (45-54),0,Female,Patna,0,Laptop,Electronics,3,33896.35,Premium,101689.05,Premium (>100K),0
+ORD100832,2025-08-16,8,Aug,3,2025,CUST5605,Customer_23,30,Young Adult (25-34),0,Female,Kolkata,0,Shoes,Fashion,4,31512.79,Premium,126051.16,Premium (>100K),0
+ORD100833,2025-11-05,11,Nov,4,2025,CUST8704,Customer_440,20,Youth (18-24),0,Female,Kolkata,0,Mobile,Electronics,6,17944.07,Mid-Range,107664.42,Premium (>100K),0
+ORD100834,2025-12-03,12,Dec,4,2025,CUST3264,Customer_227,51,Middle Age (45-54),0,Female,Gaya,0,Mobile,Electronics,3,14145.7,Mid-Range,42437.1,Medium (10K-50K),0
+ORD100835,2025-03-21,3,Mar,1,2025,CUST9364,Customer_352,62,Senior (55+),0,Female,Gaya,0,Book,Education,3,33186.38,Premium,99559.14,High (50K-100K),0
+ORD100836,2025-06-10,6,Jun,2,2025,CUST3366,Customer_47,23,Youth (18-24),0,Male,Patna,0,Mobile,Electronics,5,24537.11,Premium,122685.55,Premium (>100K),0
+ORD100837,2025-09-05,9,Sep,3,2025,CUST6067,Customer_499,26,Young Adult (25-34),0,Male,Kolkata,0,Mobile,Electronics,4,7989.47,Mid-Range,31957.88,Medium (10K-50K),0
+ORD100838,2025-11-27,11,Nov,4,2025,CUST5389,Customer_362,44,Adult (35-44),0,Female,Mumbai,0,Shoes,Fashion,6,9784.56,Mid-Range,58707.36,High (50K-100K),0
+ORD100839,2025-05-12,5,May,2,2025,CUST8766,Customer_140,47,Middle Age (45-54),0,Female,Hyderabad,0,Laptop,Electronics,5,47021.1,Luxury,235105.5,Premium (>100K),1
+ORD100050,2025-08-03,8,Aug,3,2025,CUST5585,Customer_289,35,Adult (35-44),0,Male,Kolkata,0,Chair,Furniture,9,28747.47,Premium,258727.23,Premium (>100K),1
+ORD100841,2025-04-16,4,Apr,2,2025,CUST7544,Customer_225,26,Young Adult (25-34),0,Male,Mumbai,0,Book,Education,10,35093.39,Premium,350933.9,Premium (>100K),1
+ORD100842,2025-11-06,11,Nov,4,2025,CUST8217,Customer_83,43,Adult (35-44),0,Female,Delhi,0,Book,Education,3,22843.06,Premium,68529.18,High (50K-100K),0
+ORD100843,2025-06-05,6,Jun,2,2025,CUST6780,Customer_262,42,Adult (35-44),0,Female,Hyderabad,0,Book,Education,7,38502.79,Premium,269519.53,Premium (>100K),1
+ORD100844,2025-08-22,8,Aug,3,2025,CUST9804,Customer_284,32,Young Adult (25-34),0,Male,Patna,0,Mobile,Electronics,5,45283.42,Luxury,226417.1,Premium (>100K),1
+ORD100845,2025-11-07,11,Nov,4,2025,CUST5876,Customer_389,42,Adult (35-44),0,Female,Patna,0,Mobile,Electronics,6,37149.97,Premium,222899.82,Premium (>100K),1
+ORD100846,2025-09-29,9,Sep,3,2025,CUST1026,Customer_445,65,Senior (55+),0,Female,Kolkata,0,Book,Education,7,23566.47,Premium,164965.29,Premium (>100K),0
+ORD100847,2025-11-08,11,Nov,4,2025,CUST5432,Customer_163,57,Senior (55+),0,Male,Patna,0,Shoes,Fashion,10,1557.12,Budget,15571.2,Medium (10K-50K),0
+ORD100848,2025-03-28,3,Mar,1,2025,CUST8575,Customer_481,21,Youth (18-24),0,Male,Patna,0,Book,Education,1,38929.37,Premium,38929.37,Medium (10K-50K),0
+ORD100849,2025-03-17,3,Mar,1,2025,CUST5455,Customer_287,26,Young Adult (25-34),0,Male,Bengaluru,0,Chair,Furniture,2,43357.83,Luxury,86715.66,High (50K-100K),0
+ORD100850,2025-04-12,4,Apr,2,2025,CUST2834,Customer_98,41,Adult (35-44),1,Male,Kolkata,0,Rice,Grocery,9,30091.26,Premium,270821.34,Premium (>100K),1
+ORD100851,2025-06-29,6,Jun,2,2025,CUST4431,Customer_177,19,Youth (18-24),0,Male,Gaya,0,Chair,Furniture,10,3051.95,Budget,30519.5,Medium (10K-50K),0
+ORD100852,2025-06-01,6,Jun,2,2025,CUST3744,Customer_2,20,Youth (18-24),0,Female,Mumbai,0,Shoes,Fashion,3,31063.57,Premium,93190.71,High (50K-100K),0
+ORD100853,2025-03-17,3,Mar,1,2025,CUST1962,Customer_116,23,Youth (18-24),0,Male,Delhi,0,Rice,Grocery,10,5580.23,Mid-Range,55802.3,High (50K-100K),0
+ORD100854,2025-06-25,6,Jun,2,2025,CUST7787,Customer_139,40,Adult (35-44),0,Male,Pune,0,Book,Education,8,35859.94,Premium,286879.52,Premium (>100K),1
+ORD100855,2025-05-19,5,May,2,2025,CUST3679,Customer_242,48,Middle Age (45-54),0,Male,Patna,0,Shoes,Fashion,5,47893.0,Luxury,239465.0,Premium (>100K),1
+ORD100856,2025-05-26,5,May,2,2025,CUST8455,Customer_468,37,Adult (35-44),0,Female,Bengaluru,0,Shoes,Fashion,2,47996.02,Luxury,95992.04,High (50K-100K),0
+ORD100857,2025-09-18,9,Sep,3,2025,CUST4973,Customer_443,24,Youth (18-24),0,Male,Kolkata,0,Shoes,Fashion,1,42500.65,Luxury,42500.65,Medium (10K-50K),0
+ORD100858,2025-12-20,12,Dec,4,2025,CUST7578,Customer_245,38,Adult (35-44),0,Female,Delhi,0,Rice,Grocery,8,7543.31,Mid-Range,60346.48,High (50K-100K),0
+ORD100859,2025-07-28,7,Jul,3,2025,CUST9287,Customer_281,54,Middle Age (45-54),0,Female,Bengaluru,0,Book,Education,4,7779.34,Mid-Range,31117.36,Medium (10K-50K),0
+ORD100860,2025-07-10,7,Jul,3,2025,CUST3430,Customer_184,51,Middle Age (45-54),0,Female,Kolkata,0,Mobile,Electronics,6,35959.07,Premium,215754.42,Premium (>100K),1
+ORD100861,2025-10-15,10,Oct,4,2025,CUST9817,Customer_388,45,Middle Age (45-54),0,Male,Patna,0,Mobile,Electronics,7,9471.49,Mid-Range,66300.43,High (50K-100K),0
+ORD100862,2025-09-28,9,Sep,3,2025,CUST7072,Customer_4,62,Senior (55+),0,Female,Gaya,0,Shoes,Fashion,8,26327.39,Premium,210619.12,Premium (>100K),1
+ORD100863,2025-05-10,5,May,2,2025,CUST9510,Customer_15,63,Senior (55+),0,Female,Delhi,0,Chair,Furniture,9,48313.36,Luxury,434820.24,Premium (>100K),1
+ORD100864,2025-11-20,11,Nov,4,2025,CUST3327,Customer_94,19,Youth (18-24),0,Female,Pune,0,Laptop,Electronics,2,45217.92,Luxury,90435.84,High (50K-100K),0
+ORD100865,2025-07-20,7,Jul,3,2025,CUST2202,Customer_26,26,Young Adult (25-34),0,Female,Patna,0,Chair,Furniture,2,40130.21,Luxury,80260.42,High (50K-100K),0
+ORD100866,2025-12-23,12,Dec,4,2025,CUST3767,Customer_470,49,Middle Age (45-54),0,Female,Hyderabad,0,Chair,Furniture,7,283.1,Budget,1981.7,Low (<10K),0
+ORD100867,2025-01-09,1,Jan,1,2025,CUST4947,Customer_352,58,Senior (55+),0,Male,Bengaluru,0,Chair,Furniture,5,7521.13,Mid-Range,37605.65,Medium (10K-50K),0
+ORD100868,2025-06-14,6,Jun,2,2025,CUST4888,Customer_13,38,Adult (35-44),0,Male,Pune,0,Shoes,Fashion,5,8055.03,Mid-Range,40275.15,Medium (10K-50K),0
+ORD100869,2025-12-21,12,Dec,4,2025,CUST4996,Customer_184,64,Senior (55+),0,Male,Delhi,0,Book,Education,4,28263.33,Premium,113053.32,Premium (>100K),0
+ORD100870,2025-09-12,9,Sep,3,2025,CUST4112,Customer_71,33,Young Adult (25-34),0,Female,Kolkata,0,Shoes,Fashion,4,12941.53,Mid-Range,51766.12,High (50K-100K),0
+ORD100871,2025-03-16,3,Mar,1,2025,CUST1442,Customer_371,22,Youth (18-24),0,Female,Pune,0,Book,Education,1,27918.98,Premium,27918.98,Medium (10K-50K),0
+ORD100872,2025-12-23,12,Dec,4,2025,CUST2757,Customer_366,55,Senior (55+),0,Male,Patna,0,Mobile,Electronics,3,21349.35,Premium,64048.05,High (50K-100K),0
+ORD100873,2025-11-18,11,Nov,4,2025,CUST5319,Customer_129,35,Adult (35-44),0,Female,Mumbai,0,Mobile,Electronics,5,27648.52,Premium,138242.6,Premium (>100K),0
+ORD100874,2025-12-12,12,Dec,4,2025,CUST4391,Customer_214,36,Adult (35-44),0,Male,Hyderabad,0,Mobile,Electronics,5,39484.31,Premium,197421.55,Premium (>100K),0
+ORD100875,2025-10-12,10,Oct,4,2025,CUST7317,Customer_304,25,Young Adult (25-34),0,Male,Delhi,0,Chair,Furniture,6,2417.66,Budget,14505.96,Medium (10K-50K),0
+ORD100876,2025-11-30,11,Nov,4,2025,CUST7473,Customer_372,36,Adult (35-44),0,Female,Mumbai,0,Rice,Grocery,5,40104.71,Luxury,200523.55,Premium (>100K),0
+ORD100877,2025-12-19,12,Dec,4,2025,CUST9104,Customer_443,37,Adult (35-44),0,Male,Bengaluru,0,Book,Education,4,22929.61,Premium,91718.44,High (50K-100K),0
+ORD100878,2025-11-25,11,Nov,4,2025,CUST7091,Customer_1,48,Middle Age (45-54),0,Female,Mumbai,0,Rice,Grocery,10,23757.31,Premium,237573.1,Premium (>100K),1
+ORD100879,2025-05-18,5,May,2,2025,CUST1258,Customer_443,40,Adult (35-44),0,Male,Hyderabad,0,Laptop,Electronics,7,6769.87,Mid-Range,47389.09,Medium (10K-50K),0
+ORD100880,2025-10-08,10,Oct,4,2025,CUST1691,Customer_177,55,Senior (55+),0,Male,Mumbai,0,Mobile,Electronics,2,7104.93,Mid-Range,14209.86,Medium (10K-50K),0
+ORD100881,2025-06-27,6,Jun,2,2025,CUST9404,Customer_463,19,Youth (18-24),0,Female,Gaya,0,Book,Education,2,35430.53,Premium,70861.06,High (50K-100K),0
+ORD100882,2025-08-22,8,Aug,3,2025,CUST6532,Customer_187,43,Adult (35-44),0,Female,Hyderabad,0,Rice,Grocery,8,44811.59,Luxury,358492.72,Premium (>100K),1
+ORD100883,2025-06-03,6,Jun,2,2025,CUST1779,Customer_378,65,Senior (55+),0,Female,Delhi,0,Shoes,Fashion,10,16661.37,Mid-Range,166613.7,Premium (>100K),0
+ORD100884,2025-03-07,3,Mar,1,2025,CUST4651,Customer_359,54,Middle Age (45-54),0,Male,Kolkata,0,Mobile,Electronics,7,14207.04,Mid-Range,99449.28,High (50K-100K),0
+ORD100885,2025-05-07,5,May,2,2025,CUST9027,Customer_153,43,Adult (35-44),0,Female,Mumbai,0,Shoes,Fashion,8,3220.99,Budget,25767.92,Medium (10K-50K),0
+ORD100886,2025-08-12,8,Aug,3,2025,CUST1396,Customer_479,34,Young Adult (25-34),0,Male,Pune,0,Chair,Furniture,1,21572.48,Premium,21572.48,Medium (10K-50K),0
+ORD100887,2025-01-15,1,Jan,1,2025,CUST9132,Customer_210,21,Youth (18-24),0,Female,Pune,0,Rice,Grocery,8,38808.88,Premium,310471.04,Premium (>100K),1
+ORD100888,2025-11-26,11,Nov,4,2025,CUST4926,Customer_102,45,Middle Age (45-54),0,Male,Delhi,0,Book,Education,2,6525.25,Mid-Range,13050.5,Medium (10K-50K),0
+ORD100889,2025-03-25,3,Mar,1,2025,CUST3987,Customer_126,55,Senior (55+),0,Female,Pune,0,Rice,Grocery,9,36721.83,Premium,330496.47,Premium (>100K),1
+ORD100890,2025-08-30,8,Aug,3,2025,CUST5136,Customer_257,30,Young Adult (25-34),0,Male,Mumbai,0,Rice,Grocery,1,16506.48,Mid-Range,16506.48,Medium (10K-50K),0
+ORD100891,2025-02-11,2,Feb,1,2025,CUST8849,Customer_380,19,Youth (18-24),0,Female,Patna,0,Book,Education,4,45273.26,Luxury,181093.04,Premium (>100K),0
+ORD100892,2025-04-26,4,Apr,2,2025,CUST3603,Customer_448,56,Senior (55+),0,Female,Delhi,0,Rice,Grocery,1,15061.67,Mid-Range,15061.67,Medium (10K-50K),0
+ORD100893,2025-05-18,5,May,2,2025,CUST4073,Customer_353,25,Young Adult (25-34),0,Female,Pune,0,Shoes,Fashion,3,30814.91,Premium,92444.73,High (50K-100K),0
+ORD100894,2025-12-01,12,Dec,4,2025,CUST7068,Customer_106,24,Youth (18-24),0,Male,Hyderabad,0,Book,Education,8,36507.56,Premium,292060.48,Premium (>100K),1
+ORD100895,2025-10-20,10,Oct,4,2025,CUST5762,Customer_404,20,Youth (18-24),0,Female,Mumbai,0,Book,Education,1,31247.14,Premium,31247.14,Medium (10K-50K),0
+ORD100896,2025-11-05,11,Nov,4,2025,CUST1611,Customer_451,49,Middle Age (45-54),0,Male,Patna,0,Rice,Grocery,3,15350.0,Mid-Range,46050.0,Medium (10K-50K),0
+ORD100897,2025-06-07,6,Jun,2,2025,CUST1806,Customer_354,58,Senior (55+),0,Male,Patna,0,Chair,Furniture,9,7148.05,Mid-Range,64332.45,High (50K-100K),0
+ORD100898,2025-11-02,11,Nov,4,2025,CUST4730,Customer_484,20,Youth (18-24),0,Female,Patna,0,Laptop,Electronics,8,25411.08,Premium,203288.64,Premium (>100K),0
+ORD100899,2025-12-15,12,Dec,4,2025,CUST7164,Customer_251,64,Senior (55+),0,Male,Pune,0,Shoes,Fashion,10,28254.51,Premium,282545.1,Premium (>100K),1
+ORD100900,2025-04-27,4,Apr,2,2025,CUST3867,Customer_54,41,Adult (35-44),1,Female,Unknown,1,Laptop,Electronics,5,5069.79,Mid-Range,25348.95,Medium (10K-50K),0
+ORD100901,2025-10-21,10,Oct,4,2025,CUST6152,Customer_438,39,Adult (35-44),0,Female,Bengaluru,0,Mobile,Electronics,3,39619.15,Premium,118857.45,Premium (>100K),0
+ORD100902,2025-11-19,11,Nov,4,2025,CUST6881,Customer_158,41,Adult (35-44),0,Female,Delhi,0,Laptop,Electronics,7,42494.73,Luxury,297463.11,Premium (>100K),1
+ORD100903,2025-11-12,11,Nov,4,2025,CUST3438,Customer_98,56,Senior (55+),0,Male,Patna,0,Shoes,Fashion,6,24739.29,Premium,148435.74,Premium (>100K),0
+ORD100904,2025-03-25,3,Mar,1,2025,CUST1890,Customer_277,21,Youth (18-24),0,Male,Gaya,0,Chair,Furniture,3,43166.95,Luxury,129500.85,Premium (>100K),0
+ORD100905,2025-01-11,1,Jan,1,2025,CUST9994,Customer_13,49,Middle Age (45-54),0,Male,Delhi,0,Chair,Furniture,6,43613.07,Luxury,261678.42,Premium (>100K),1
+ORD100906,2025-12-01,12,Dec,4,2025,CUST1906,Customer_76,36,Adult (35-44),0,Male,Hyderabad,0,Chair,Furniture,2,20357.35,Premium,40714.7,Medium (10K-50K),0
+ORD100907,2025-01-19,1,Jan,1,2025,CUST4977,Customer_359,33,Young Adult (25-34),0,Male,Mumbai,0,Chair,Furniture,5,40193.89,Luxury,200969.45,Premium (>100K),0
+ORD100908,2025-02-14,2,Feb,1,2025,CUST6241,Customer_242,55,Senior (55+),0,Male,Hyderabad,0,Chair,Furniture,2,9063.83,Mid-Range,18127.66,Medium (10K-50K),0
+ORD100909,2025-08-13,8,Aug,3,2025,CUST1759,Customer_71,64,Senior (55+),0,Female,Delhi,0,Laptop,Electronics,5,21830.06,Premium,109150.3,Premium (>100K),0
+ORD100910,2025-07-28,7,Jul,3,2025,CUST4515,Customer_281,48,Middle Age (45-54),0,Female,Hyderabad,0,Rice,Grocery,2,39424.04,Premium,78848.08,High (50K-100K),0
+ORD100911,2025-06-06,6,Jun,2,2025,CUST6309,Customer_345,55,Senior (55+),0,Female,Mumbai,0,Rice,Grocery,2,30743.1,Premium,61486.2,High (50K-100K),0
+ORD100912,2025-02-10,2,Feb,1,2025,CUST2384,Customer_365,49,Middle Age (45-54),0,Male,Gaya,0,Laptop,Electronics,3,10131.58,Mid-Range,30394.74,Medium (10K-50K),0
+ORD100913,2025-05-04,5,May,2,2025,CUST5025,Customer_159,28,Young Adult (25-34),0,Female,Patna,0,Book,Education,1,20875.52,Premium,20875.52,Medium (10K-50K),0
+ORD100914,2025-07-28,7,Jul,3,2025,CUST5363,Customer_86,22,Youth (18-24),0,Female,Pune,0,Shoes,Fashion,3,43152.69,Luxury,129458.07,Premium (>100K),0
+ORD100915,2025-05-21,5,May,2,2025,CUST1753,Customer_493,58,Senior (55+),0,Female,Hyderabad,0,Shoes,Fashion,1,3239.94,Budget,3239.94,Low (<10K),0
+ORD100916,2025-02-27,2,Feb,1,2025,CUST7186,Customer_150,36,Adult (35-44),0,Female,Mumbai,0,Shoes,Fashion,1,10625.65,Mid-Range,10625.65,Medium (10K-50K),0
+ORD100917,2025-04-03,4,Apr,2,2025,CUST2804,Customer_115,32,Young Adult (25-34),0,Female,Pune,0,Mobile,Electronics,3,30169.38,Premium,90508.14,High (50K-100K),0
+ORD100918,2025-11-06,11,Nov,4,2025,CUST1997,Customer_219,29,Young Adult (25-34),0,Female,Patna,0,Mobile,Electronics,2,29914.46,Premium,59828.92,High (50K-100K),0
+ORD100919,2025-11-19,11,Nov,4,2025,CUST7609,Customer_327,41,Adult (35-44),0,Female,Pune,0,Shoes,Fashion,5,30991.63,Premium,154958.15,Premium (>100K),0
+ORD100920,2025-12-08,12,Dec,4,2025,CUST7026,Customer_105,36,Adult (35-44),0,Female,Bengaluru,0,Mobile,Electronics,7,15799.46,Mid-Range,110596.22,Premium (>100K),0
+ORD100921,2025-05-06,5,May,2,2025,CUST6414,Customer_82,30,Young Adult (25-34),0,Male,Delhi,0,Mobile,Electronics,6,10404.98,Mid-Range,62429.88,High (50K-100K),0
+ORD100922,2025-10-19,10,Oct,4,2025,CUST3652,Customer_436,59,Senior (55+),0,Male,Hyderabad,0,Book,Education,1,21496.95,Premium,21496.95,Medium (10K-50K),0
+ORD100923,2025-10-08,10,Oct,4,2025,CUST4106,Customer_226,33,Young Adult (25-34),0,Male,Gaya,0,Rice,Grocery,7,42785.56,Luxury,299498.92,Premium (>100K),1
+ORD100924,2025-11-13,11,Nov,4,2025,CUST7933,Customer_232,50,Middle Age (45-54),0,Male,Bengaluru,0,Rice,Grocery,10,9123.6,Mid-Range,91236.0,High (50K-100K),0
+ORD100925,2025-06-10,6,Jun,2,2025,CUST9299,Customer_13,62,Senior (55+),0,Female,Delhi,0,Mobile,Electronics,6,35834.15,Premium,215004.9,Premium (>100K),1
+ORD100926,2025-12-24,12,Dec,4,2025,CUST5160,Customer_144,52,Middle Age (45-54),0,Female,Delhi,0,Book,Education,3,653.97,Budget,1961.91,Low (<10K),0
+ORD100927,2025-01-31,1,Jan,1,2025,CUST2260,Customer_325,54,Middle Age (45-54),0,Male,Kolkata,0,Mobile,Electronics,3,3846.65,Budget,11539.95,Medium (10K-50K),0
+ORD100928,2025-08-03,8,Aug,3,2025,CUST7676,Customer_42,39,Adult (35-44),0,Female,Bengaluru,0,Rice,Grocery,10,40522.56,Luxury,405225.6,Premium (>100K),1
+ORD100929,2025-08-29,8,Aug,3,2025,CUST7405,Customer_15,57,Senior (55+),0,Male,Mumbai,0,Shoes,Fashion,4,39917.24,Premium,159668.96,Premium (>100K),0
+ORD100930,2025-12-07,12,Dec,4,2025,CUST4565,Customer_359,65,Senior (55+),0,Female,Delhi,0,Rice,Grocery,1,23886.69,Premium,23886.69,Medium (10K-50K),0
+ORD100931,2025-01-18,1,Jan,1,2025,CUST6319,Customer_393,32,Young Adult (25-34),0,Female,Bengaluru,0,Shoes,Fashion,1,46629.03,Luxury,46629.03,Medium (10K-50K),0
+ORD100932,2025-08-04,8,Aug,3,2025,CUST4077,Customer_138,50,Middle Age (45-54),0,Male,Mumbai,0,Laptop,Electronics,4,27478.45,Premium,109913.8,Premium (>100K),0
+ORD100933,2025-01-21,1,Jan,1,2025,CUST8537,Customer_494,50,Middle Age (45-54),0,Female,Hyderabad,0,Laptop,Electronics,8,4925.05,Budget,39400.4,Medium (10K-50K),0
+ORD100934,2025-04-02,4,Apr,2,2025,CUST6407,Customer_107,63,Senior (55+),0,Male,Kolkata,0,Shoes,Fashion,8,35023.64,Premium,280189.12,Premium (>100K),1
+ORD100935,2025-11-01,11,Nov,4,2025,CUST2025,Customer_239,37,Adult (35-44),0,Female,Delhi,0,Chair,Furniture,2,49387.2,Luxury,98774.4,High (50K-100K),0
+ORD100936,2025-11-10,11,Nov,4,2025,CUST1122,Customer_447,65,Senior (55+),0,Female,Kolkata,0,Rice,Grocery,4,30607.95,Premium,122431.8,Premium (>100K),0
+ORD100937,2025-10-22,10,Oct,4,2025,CUST1997,Customer_437,40,Adult (35-44),0,Male,Patna,0,Chair,Furniture,10,7627.77,Mid-Range,76277.7,High (50K-100K),0
+ORD100938,2025-09-28,9,Sep,3,2025,CUST9287,Customer_420,30,Young Adult (25-34),0,Male,Pune,0,Shoes,Fashion,3,44146.06,Luxury,132438.18,Premium (>100K),0
+ORD100939,2025-12-13,12,Dec,4,2025,CUST5413,Customer_20,62,Senior (55+),0,Male,Bengaluru,0,Laptop,Electronics,7,31015.64,Premium,217109.48,Premium (>100K),1
+ORD100940,2025-08-22,8,Aug,3,2025,CUST8466,Customer_66,43,Adult (35-44),0,Male,Hyderabad,0,Laptop,Electronics,1,47743.08,Luxury,47743.08,Medium (10K-50K),0
+ORD100941,2025-06-11,6,Jun,2,2025,CUST9493,Customer_34,35,Adult (35-44),0,Male,Gaya,0,Laptop,Electronics,10,12754.35,Mid-Range,127543.5,Premium (>100K),0
+ORD100942,2025-04-02,4,Apr,2,2025,CUST3576,Customer_397,53,Middle Age (45-54),0,Male,Hyderabad,0,Laptop,Electronics,7,45883.95,Luxury,321187.65,Premium (>100K),1
+ORD100943,2025-07-27,7,Jul,3,2025,CUST2586,Customer_386,64,Senior (55+),0,Male,Pune,0,Laptop,Electronics,5,16990.85,Mid-Range,84954.25,High (50K-100K),0
+ORD100944,2025-07-13,7,Jul,3,2025,CUST3499,Customer_139,20,Youth (18-24),0,Male,Mumbai,0,Chair,Furniture,2,20191.53,Premium,40383.06,Medium (10K-50K),0
+ORD100945,2025-08-12,8,Aug,3,2025,CUST7718,Customer_293,26,Young Adult (25-34),0,Male,Delhi,0,Mobile,Electronics,8,46866.95,Luxury,374935.6,Premium (>100K),1
+ORD100946,2025-06-28,6,Jun,2,2025,CUST3330,Customer_450,62,Senior (55+),0,Female,Hyderabad,0,Mobile,Electronics,8,20319.29,Premium,162554.32,Premium (>100K),0
+ORD100947,2025-08-04,8,Aug,3,2025,CUST9113,Customer_175,61,Senior (55+),0,Male,Hyderabad,0,Book,Education,6,31857.18,Premium,191143.08,Premium (>100K),0
+ORD100948,2025-02-24,2,Feb,1,2025,CUST1004,Customer_191,64,Senior (55+),0,Female,Bengaluru,0,Mobile,Electronics,2,4160.77,Budget,8321.54,Low (<10K),0
+ORD100949,2025-05-17,5,May,2,2025,CUST8381,Customer_112,40,Adult (35-44),0,Male,Kolkata,0,Book,Education,10,47314.42,Luxury,473144.2,Premium (>100K),1
+ORD100950,2025-11-01,11,Nov,4,2025,CUST6316,Customer_59,41,Adult (35-44),1,Male,Pune,0,Laptop,Electronics,9,34569.56,Premium,311126.04,Premium (>100K),1
+ORD100951,2025-05-17,5,May,2,2025,CUST2403,Customer_258,22,Youth (18-24),0,Male,Pune,0,Mobile,Electronics,8,29747.29,Premium,237978.32,Premium (>100K),1
+ORD100952,2025-02-13,2,Feb,1,2025,CUST1357,Customer_361,48,Middle Age (45-54),0,Male,Delhi,0,Shoes,Fashion,8,24450.18,Premium,195601.44,Premium (>100K),0
+ORD100953,2025-04-16,4,Apr,2,2025,CUST4337,Customer_269,53,Middle Age (45-54),0,Female,Kolkata,0,Mobile,Electronics,4,13994.12,Mid-Range,55976.48,High (50K-100K),0
+ORD100954,2025-08-11,8,Aug,3,2025,CUST9175,Customer_441,36,Adult (35-44),0,Male,Mumbai,0,Shoes,Fashion,9,23583.66,Premium,212252.94,Premium (>100K),1
+ORD100955,2025-06-16,6,Jun,2,2025,CUST7177,Customer_40,21,Youth (18-24),0,Male,Hyderabad,0,Shoes,Fashion,3,25138.65,Premium,75415.95,High (50K-100K),0
+ORD100956,2025-12-10,12,Dec,4,2025,CUST9009,Customer_424,43,Adult (35-44),0,Male,Mumbai,0,Mobile,Electronics,3,25618.42,Premium,76855.26,High (50K-100K),0
+ORD100957,2025-03-07,3,Mar,1,2025,CUST8996,Customer_165,59,Senior (55+),0,Male,Hyderabad,0,Shoes,Fashion,3,42044.69,Luxury,126134.07,Premium (>100K),0
+ORD100958,2025-04-10,4,Apr,2,2025,CUST3759,Customer_313,65,Senior (55+),0,Female,Mumbai,0,Rice,Grocery,9,33475.97,Premium,301283.73,Premium (>100K),1
+ORD100959,2025-01-09,1,Jan,1,2025,CUST9966,Customer_455,46,Middle Age (45-54),0,Female,Kolkata,0,Rice,Grocery,5,29215.06,Premium,146075.3,Premium (>100K),0
+ORD100050,2025-02-09,2,Feb,1,2025,CUST7188,Customer_89,62,Senior (55+),0,Male,Bengaluru,0,Mobile,Electronics,1,34619.77,Premium,34619.77,Medium (10K-50K),0
+ORD100961,2025-10-31,10,Oct,4,2025,CUST6311,Customer_257,65,Senior (55+),0,Female,Mumbai,0,Book,Education,9,33480.07,Premium,301320.63,Premium (>100K),1
+ORD100962,2025-04-20,4,Apr,2,2025,CUST8525,Customer_126,40,Adult (35-44),0,Female,Gaya,0,Shoes,Fashion,10,8532.9,Mid-Range,85329.0,High (50K-100K),0
+ORD100963,2025-12-09,12,Dec,4,2025,CUST9285,Customer_452,49,Middle Age (45-54),0,Female,Gaya,0,Laptop,Electronics,7,31899.76,Premium,223298.32,Premium (>100K),1
+ORD100964,2025-12-08,12,Dec,4,2025,CUST8387,Customer_133,48,Middle Age (45-54),0,Female,Bengaluru,0,Chair,Furniture,5,30847.69,Premium,154238.45,Premium (>100K),0
+ORD100965,2025-09-02,9,Sep,3,2025,CUST5726,Customer_192,20,Youth (18-24),0,Male,Pune,0,Mobile,Electronics,2,39578.6,Premium,79157.2,High (50K-100K),0
+ORD100966,2025-05-13,5,May,2,2025,CUST7238,Customer_335,54,Middle Age (45-54),0,Female,Delhi,0,Mobile,Electronics,8,35028.53,Premium,280228.24,Premium (>100K),1
+ORD100967,2025-07-05,7,Jul,3,2025,CUST3843,Customer_209,44,Adult (35-44),0,Female,Bengaluru,0,Mobile,Electronics,6,6287.85,Mid-Range,37727.1,Medium (10K-50K),0
+ORD100968,2025-02-15,2,Feb,1,2025,CUST7185,Customer_285,61,Senior (55+),0,Female,Delhi,0,Chair,Furniture,3,32751.77,Premium,98255.31,High (50K-100K),0
+ORD100969,2025-07-21,7,Jul,3,2025,CUST7757,Customer_494,58,Senior (55+),0,Male,Mumbai,0,Laptop,Electronics,9,24421.73,Premium,219795.57,Premium (>100K),1
+ORD100970,2025-08-08,8,Aug,3,2025,CUST1713,Customer_457,27,Young Adult (25-34),0,Female,Bengaluru,0,Shoes,Fashion,1,31739.18,Premium,31739.18,Medium (10K-50K),0
+ORD100971,2025-02-22,2,Feb,1,2025,CUST6987,Customer_107,31,Young Adult (25-34),0,Female,Gaya,0,Rice,Grocery,1,6976.56,Mid-Range,6976.56,Low (<10K),0
+ORD100972,2025-09-05,9,Sep,3,2025,CUST5829,Customer_37,32,Young Adult (25-34),0,Male,Delhi,0,Book,Education,4,9989.04,Mid-Range,39956.16,Medium (10K-50K),0
+ORD100973,2025-11-05,11,Nov,4,2025,CUST2542,Customer_219,43,Adult (35-44),0,Male,Hyderabad,0,Laptop,Electronics,10,43146.39,Luxury,431463.9,Premium (>100K),1
+ORD100974,2025-07-28,7,Jul,3,2025,CUST4869,Customer_392,37,Adult (35-44),0,Male,Kolkata,0,Laptop,Electronics,10,48566.78,Luxury,485667.8,Premium (>100K),1
+ORD100975,2025-10-15,10,Oct,4,2025,CUST2870,Customer_311,25,Young Adult (25-34),0,Female,Unknown,1,Book,Education,6,6189.16,Mid-Range,37134.96,Medium (10K-50K),0
+ORD100976,2025-05-29,5,May,2,2025,CUST5338,Customer_269,22,Youth (18-24),0,Female,Patna,0,Shoes,Fashion,3,46910.35,Luxury,140731.05,Premium (>100K),0
+ORD100977,2025-10-16,10,Oct,4,2025,CUST5373,Customer_256,24,Youth (18-24),0,Male,Delhi,0,Shoes,Fashion,1,25737.43,Premium,25737.43,Medium (10K-50K),0
+ORD100978,2025-02-20,2,Feb,1,2025,CUST2256,Customer_284,50,Middle Age (45-54),0,Male,Hyderabad,0,Shoes,Fashion,3,38656.45,Premium,115969.35,Premium (>100K),0
+ORD100979,2025-06-13,6,Jun,2,2025,CUST7388,Customer_6,48,Middle Age (45-54),0,Male,Hyderabad,0,Rice,Grocery,6,44566.74,Luxury,267400.44,Premium (>100K),1
+ORD100980,2025-11-22,11,Nov,4,2025,CUST1159,Customer_492,30,Young Adult (25-34),0,Male,Pune,0,Laptop,Electronics,5,16513.54,Mid-Range,82567.7,High (50K-100K),0
+ORD100981,2025-08-03,8,Aug,3,2025,CUST9081,Customer_448,24,Youth (18-24),0,Male,Hyderabad,0,Book,Education,6,5066.44,Mid-Range,30398.64,Medium (10K-50K),0
+ORD100982,2025-03-30,3,Mar,1,2025,CUST4003,Customer_305,54,Middle Age (45-54),0,Female,Bengaluru,0,Rice,Grocery,10,46852.2,Luxury,468522.0,Premium (>100K),1
+ORD100983,2025-09-03,9,Sep,3,2025,CUST6511,Customer_15,54,Middle Age (45-54),0,Male,Mumbai,0,Shoes,Fashion,3,18013.26,Mid-Range,54039.78,High (50K-100K),0
+ORD100984,2025-11-07,11,Nov,4,2025,CUST2836,Customer_434,46,Middle Age (45-54),0,Female,Patna,0,Shoes,Fashion,4,36188.72,Premium,144754.88,Premium (>100K),0
+ORD100985,2025-05-19,5,May,2,2025,CUST3730,Customer_397,58,Senior (55+),0,Female,Gaya,0,Chair,Furniture,3,33517.79,Premium,100553.37,Premium (>100K),0
+ORD100986,2025-03-27,3,Mar,1,2025,CUST9945,Customer_495,24,Youth (18-24),0,Male,Hyderabad,0,Rice,Grocery,1,3375.35,Budget,3375.35,Low (<10K),0
+ORD100987,2025-03-16,3,Mar,1,2025,CUST1603,Customer_434,37,Adult (35-44),0,Female,Mumbai,0,Mobile,Electronics,4,34140.07,Premium,136560.28,Premium (>100K),0
+ORD100988,2025-12-16,12,Dec,4,2025,CUST9871,Customer_187,27,Young Adult (25-34),0,Female,Pune,0,Mobile,Electronics,2,17345.15,Mid-Range,34690.3,Medium (10K-50K),0
+ORD100989,2025-10-18,10,Oct,4,2025,CUST2418,Customer_425,57,Senior (55+),0,Male,Gaya,0,Chair,Furniture,2,46527.93,Luxury,93055.86,High (50K-100K),0
+ORD100990,2025-04-14,4,Apr,2,2025,CUST2126,Customer_385,34,Young Adult (25-34),0,Male,Patna,0,Rice,Grocery,1,21819.5,Premium,21819.5,Medium (10K-50K),0
+ORD100991,2025-02-28,2,Feb,1,2025,CUST1284,Customer_375,31,Young Adult (25-34),0,Male,Bengaluru,0,Mobile,Electronics,4,26365.27,Premium,105461.08,Premium (>100K),0
+ORD100992,2025-08-20,8,Aug,3,2025,CUST6389,Customer_484,27,Young Adult (25-34),0,Male,Kolkata,0,Chair,Furniture,9,34835.55,Premium,313519.95,Premium (>100K),1
+ORD100993,2025-06-16,6,Jun,2,2025,CUST9381,Customer_10,52,Middle Age (45-54),0,Male,Patna,0,Book,Education,8,44625.98,Luxury,357007.84,Premium (>100K),1
+ORD100994,2025-07-11,7,Jul,3,2025,CUST2967,Customer_483,52,Middle Age (45-54),0,Female,Mumbai,0,Chair,Furniture,5,7279.34,Mid-Range,36396.7,Medium (10K-50K),0
+ORD100995,2025-07-30,7,Jul,3,2025,CUST9092,Customer_97,64,Senior (55+),0,Male,Mumbai,0,Chair,Furniture,1,37930.19,Premium,37930.19,Medium (10K-50K),0
+ORD100996,2025-06-12,6,Jun,2,2025,CUST9351,Customer_352,36,Adult (35-44),0,Male,Pune,0,Book,Education,9,44322.64,Luxury,398903.76,Premium (>100K),1
+ORD100997,2025-11-07,11,Nov,4,2025,CUST6410,Customer_301,61,Senior (55+),0,Male,Gaya,0,Laptop,Electronics,9,35405.54,Premium,318649.86,Premium (>100K),1
+ORD100998,2025-09-03,9,Sep,3,2025,CUST7618,Customer_154,25,Young Adult (25-34),0,Male,Gaya,0,Shoes,Fashion,5,18454.65,Mid-Range,92273.25,High (50K-100K),0
+ORD100999,2025-09-30,9,Sep,3,2025,CUST9544,Customer_140,62,Senior (55+),0,Female,Hyderabad,0,Laptop,Electronics,9,12971.59,Mid-Range,116744.31,Premium (>100K),0
+ORD101000,2025-02-21,2,Feb,1,2025,CUST9501,Customer_241,41,Adult (35-44),1,Male,Delhi,0,Mobile,Electronics,9,2879.01,Budget,25911.09,Medium (10K-50K),0
+ORD101001,2025-04-23,4,Apr,2,2025,CUST2714,Customer_98,58,Senior (55+),0,Female,Gaya,0,Chair,Furniture,9,22493.87,Premium,202444.83,Premium (>100K),0
